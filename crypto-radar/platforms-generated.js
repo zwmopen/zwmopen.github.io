@@ -1,389 +1,119 @@
 // Auto-generated public leaderboard snapshot.
 window.PLATFORM_GENERATED={
-  "generatedAt": "2026-12-05T20:33:43.737Z",
+  "generatedAt": "2026-12-06T07:39:39.131Z",
   "platforms": {
     "binance": {
       "copy": {
         "users": [
           {
-            "name": "btc吧",
+            "name": "Square-Creator-7a7438032",
             "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/pgc/202403/95165382d6a25eb4fc9c9950bc5cd4c4.png",
+            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1698378318390_kguqgyid9d2x39htj5qrsdi0q6hciyan.png",
             "rawId": null,
             "metrics": {
-              "aum": 181567.25523603,
-              "days": 750,
-              "pnl": 13510.6855166,
-              "roi": 206.82699459,
-              "mdd": 7.6536676,
-              "followerPnl": -10716.64313746,
-              "sharpe": 0.89263757
+              "aum": 657236.51947856,
+              "days": 944,
+              "pnl": -198783.07995489,
+              "roi": -27.58022491,
+              "mdd": 29.738743,
+              "followerPnl": -187222.53985032,
+              "sharpe": 0.48946082
             },
             "source": "runtime-public"
           },
           {
-            "name": "Mahmoud_AH",
+            "name": "48ClubIan",
             "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202508/e02aae3bbb99164718e5e552054d8cf5.jpg",
+            "avatarUrl": "https://public-1306379396.file.myqcloud.com/image/pgc/202412/3c25ce453a0bbdca7e00add8b69461c7.png",
             "rawId": null,
             "metrics": {
-              "aum": 2730.09,
-              "days": 14,
-              "pnl": 500,
-              "roi": 100,
-              "mdd": 0,
-              "followerPnl": 0
+              "aum": 1258226.11460471,
+              "days": 712,
+              "pnl": -284140.63889599,
+              "roi": -29.80574444,
+              "mdd": 31.014115,
+              "followerPnl": -423286.57522902,
+              "sharpe": -1.5970757
             },
             "source": "runtime-public"
           },
           {
-            "name": "MubeenTradingSystem",
+            "name": "Crypto Lama",
             "profileUrl": null,
-            "avatarUrl": "https://bin.bnbstatic.com/static/content/static-sources/square-default-avatar.png",
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202411/61bc6831e4e4d165c8a1ad1e4171b266.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 4322.14352188,
-              "days": 14,
-              "pnl": 1308.54857127,
-              "roi": 81.17748401,
-              "mdd": 13.620032,
-              "followerPnl": -115.33213591
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Ibrahim-1-",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202411/ee7b483cd5c3085ed87b6cc2a6f042e3.jpg",
-            "rawId": null,
-            "metrics": {
-              "aum": 355.64988447,
-              "days": 743,
-              "pnl": 118.96068027,
-              "roi": 53.2496281,
-              "mdd": 31.008491,
-              "followerPnl": -7009.99048795,
-              "sharpe": -1.25625418
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "狗狗币宣传大使",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/pgc/202411/305184fd0b9d3992ce22c212b9858a38.png",
-            "rawId": null,
-            "metrics": {
-              "aum": 2472.15448715,
-              "days": 47,
-              "pnl": 722.11119749,
-              "roi": 49.53553872,
-              "mdd": 20.748421,
-              "followerPnl": -20.77320154,
-              "sharpe": 1.24474694
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "黄sir爱大饼",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/pgc/20260530/92b537a2240d46e698c33817d2954de8.jpg",
-            "rawId": null,
-            "metrics": {
-              "aum": 18088.48682388,
-              "days": 197,
-              "pnl": 4205.71534885,
-              "roi": 42.0628796,
-              "mdd": 25.108086,
-              "followerPnl": -709.45736321,
-              "sharpe": 0.55612776
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Spring-YYL",
-            "profileUrl": null,
-            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1695716378565_p7gg128kqzin6mp0ezo3tlwjbbmqblp9.png",
-            "rawId": null,
-            "metrics": {
-              "aum": 9155.82483249,
-              "days": 725,
-              "pnl": 2371.32571991,
-              "roi": 38.11345526,
-              "mdd": 23.238521,
-              "followerPnl": -12754.19612211,
-              "sharpe": -0.29952412
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "daddy J",
-            "profileUrl": null,
-            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1695716378565_p7gg128kqzin6mp0ezo3tlwjbbmqblp9.png",
-            "rawId": null,
-            "metrics": {
-              "aum": 167.6857282,
-              "days": 723,
-              "pnl": 45.139815,
-              "roi": 38.03592635,
-              "mdd": 23.193065,
-              "followerPnl": 0,
-              "sharpe": -0.38236176
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Spring-666",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202408/c4a2e8f687ad985a11238a1427ed7335.jpg",
-            "rawId": null,
-            "metrics": {
-              "aum": 88864.7804521,
-              "days": 267,
-              "pnl": 23111.79822257,
-              "roi": 37.79801185,
-              "mdd": 23.245174,
-              "followerPnl": -170.24276839,
-              "sharpe": -1.04669306
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "White Rck Capital",
-            "profileUrl": null,
-            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1695716378565_p7gg128kqzin6mp0ezo3tlwjbbmqblp9.png",
-            "rawId": null,
-            "metrics": {
-              "aum": 2785.42547154,
-              "days": 558,
-              "pnl": 242.97619673,
-              "roi": 37.7946851,
-              "mdd": 23.246386,
-              "followerPnl": -13913.12997564,
-              "sharpe": -1.13901374
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "神算树林",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/common_notification/20211230/fe45acbe-4cb8-4d78-b426-07f3402e285c.png",
-            "rawId": null,
-            "metrics": {
-              "aum": 1004.43817314,
-              "days": 727,
-              "pnl": 145.54501029,
-              "roi": 27.61938266,
-              "mdd": 38.990735,
-              "followerPnl": -664.2089902,
-              "sharpe": -0.95817399
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "FpCapital88",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202412/8d44a52921dd764d6312b72c09420549.jpg",
-            "rawId": null,
-            "metrics": {
-              "aum": 1576.58006977,
-              "days": 785,
-              "pnl": 13.50815032,
-              "roi": 27.26300591,
-              "mdd": 38.990286,
-              "followerPnl": -234.01878671,
-              "sharpe": -0.95729759
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Jesse Livermore successor",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202503/d34119be784089961a960104eff4ec90.jpg",
-            "rawId": null,
-            "metrics": {
-              "aum": 77278.61751677,
-              "days": 683,
-              "pnl": -66.44057148,
-              "roi": -2.50170196,
-              "mdd": 2.5019622,
-              "followerPnl": 93169.43876156,
-              "sharpe": -0.09438001
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "星辰大海嗨",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/common_notification/20211230/fe45acbe-4cb8-4d78-b426-07f3402e285c.png",
-            "rawId": null,
-            "metrics": {
-              "aum": 21077.08852111,
-              "days": 450,
-              "pnl": -4757.44201728,
-              "roi": -34.77680267,
-              "mdd": 36.13153,
-              "followerPnl": 17821.00367217,
-              "sharpe": 0.2095044
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "六度",
-            "profileUrl": null,
-            "avatarUrl": "https://public-1306379396.file.myqcloud.com/image/pgc/202407/2b08d1afbb05a7de820b008205e15606.png",
-            "rawId": null,
-            "metrics": {
-              "aum": 2096.80753568,
+              "aum": 307671.3810521,
               "days": 852,
-              "pnl": -811.23546957,
-              "roi": -42.8681718,
-              "mdd": 42.926114,
-              "followerPnl": 12520.63536606,
-              "sharpe": -2.00463137
+              "pnl": -74189.89409399,
+              "roi": -37.6990283,
+              "mdd": 38.218898,
+              "followerPnl": -582877.47866769,
+              "sharpe": -1.60832458
             },
             "source": "runtime-public"
           },
           {
-            "name": "Ethogos",
+            "name": "360易贝",
             "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202511/802381952e3ec69d2208ec81638cf51e.jpg",
+            "avatarUrl": "https://public.bscdnweb.com/image/avatar/202601/3545b2cf05f4fbcbaef3a934d22a0c31.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 121127.24586966,
-              "days": 672,
-              "pnl": -47934.37810714,
-              "roi": -30.76905439,
-              "mdd": 30.625675,
-              "followerPnl": 12193.66250705,
-              "sharpe": -2.07503055
+              "aum": 676864.53831321,
+              "days": 866,
+              "pnl": -21455.9588402,
+              "roi": -26.07103655,
+              "mdd": 27.532021,
+              "followerPnl": -275839.22882738,
+              "sharpe": -1.13729086
             },
             "source": "runtime-public"
           },
           {
-            "name": "航特123",
+            "name": "长期稳健盈利账户",
             "profileUrl": null,
-            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1695716378565_p7gg128kqzin6mp0ezo3tlwjbbmqblp9.png",
+            "avatarUrl": "https://bin.bnbstatic.com/static/images/profile/default_avatar_02.png",
             "rawId": null,
             "metrics": {
-              "aum": 71263.63904224,
-              "days": 645,
-              "pnl": -1.11911922,
-              "roi": -0.22212583,
-              "mdd": 0.22374929,
-              "followerPnl": 7482.60306069,
-              "sharpe": -1.52335738
+              "aum": 286677.69211494,
+              "days": 871,
+              "pnl": -51528.03691727,
+              "roi": -20.69233105,
+              "mdd": 20.663396,
+              "followerPnl": -106627.10845865,
+              "sharpe": -0.57257963
             },
             "source": "runtime-public"
           },
           {
-            "name": "pgermang",
+            "name": "Auto Bot",
             "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202411/d15677f3c623da35c4fde47aeb164407.jpeg",
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202508/33ca060507ca01065cfe0e9a05d1dd54.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 121407.14020638,
-              "days": 843,
-              "pnl": -6480.26192509,
-              "roi": -17.34607166,
-              "mdd": 17.960067,
-              "followerPnl": 2411.33001994,
-              "sharpe": -0.72983119
+              "aum": 82001.39516801,
+              "days": 935,
+              "pnl": -483.73927098,
+              "roi": -33.52643882,
+              "mdd": 33.751321,
+              "followerPnl": -1025749.48695064,
+              "sharpe": -0.91927067
             },
             "source": "runtime-public"
           },
           {
-            "name": "缘起哈希",
+            "name": "颜驰Bit",
             "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/pgc/202502/e9906ee58b85133d798999520b167ffb.jpeg",
+            "avatarUrl": "https://bin.bnbstatic.com/static/content/live-admin-api/images/jSmsCdJa2ciaE7DAPPEw9u.png",
             "rawId": null,
             "metrics": {
-              "aum": 1397.25310232,
-              "days": 589,
-              "pnl": -595.38537819,
-              "roi": -34.87384528,
-              "mdd": 35.001534,
-              "followerPnl": 2114.14946761,
-              "sharpe": -1.34784958
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Evolver Trading  Bot",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202503/55b6449f1e2c7acca5ad7cbbd5349ff0.jpeg",
-            "rawId": null,
-            "metrics": {
-              "aum": 14658.24151092,
-              "days": 638,
-              "pnl": -41.10006202,
-              "roi": -10.8570615,
-              "mdd": 27.360381,
-              "followerPnl": 2096.74287621,
-              "sharpe": 1.40767438
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Valdarr",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202409/688d827e899d873115b4dbde393937d4.jpeg",
-            "rawId": null,
-            "metrics": {
-              "aum": 1185.9175964,
-              "days": 814,
-              "pnl": -286.14400141,
-              "roi": -21.28273653,
-              "mdd": 21.931763,
-              "followerPnl": 2032.79825397,
-              "sharpe": -0.96521299
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "lion of dubai",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/pgc/202602/43f10a421c338afdae33e52a1aaf630e.jpg",
-            "rawId": null,
-            "metrics": {
-              "aum": 9998.83014031,
-              "days": 444,
-              "pnl": -4.34922757,
-              "roi": -0.4054792,
-              "mdd": 5.0492127,
-              "followerPnl": 1787.69990215,
-              "sharpe": 1.09999873
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "littlethings",
-            "profileUrl": null,
-            "avatarUrl": "https://bin.bnbstatic.com/static/images/copytrading/default-avatar.png",
-            "rawId": null,
-            "metrics": {
-              "aum": 14563.32261418,
-              "days": 348,
-              "pnl": 457.95377172,
-              "roi": 5.76652122,
-              "mdd": 15.750311,
-              "followerPnl": 1601.43276887,
-              "sharpe": 0.60397919
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Redington77",
-            "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202505/3f15203548a2ea7ebcaad31f1062ba6e.jpg",
-            "rawId": null,
-            "metrics": {
-              "aum": 682.23087985,
-              "days": 925,
-              "pnl": -359.17864212,
-              "roi": -42.60700173,
-              "mdd": 44.414062,
-              "followerPnl": 1469.9506436,
-              "sharpe": -1.178866
+              "aum": 968891.32710806,
+              "days": 304,
+              "pnl": -202352.77338231,
+              "roi": -19.34547454,
+              "mdd": 22.541122,
+              "followerPnl": -25567.28672769,
+              "sharpe": -0.40019739
             },
             "source": "runtime-public"
           },
@@ -393,13 +123,93 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.bscdnweb.com/image/avatar/202601/b9e05f72b93bd65e1cd8104f38ade626.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 111053.09723086,
-              "days": 479,
-              "pnl": 4733.81954468,
-              "roi": 13.82344126,
-              "mdd": 10.070165,
-              "followerPnl": -24600.83283483,
-              "sharpe": 0.76299007
+              "aum": 112799.51312504,
+              "days": 480,
+              "pnl": 4880.54172881,
+              "roi": 14.25291119,
+              "mdd": 10.240116,
+              "followerPnl": -24196.4397465,
+              "sharpe": 0.7503733
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Jesse Livermore successor",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202503/d34119be784089961a960104eff4ec90.jpg",
+            "rawId": null,
+            "metrics": {
+              "aum": 78247.44870173,
+              "days": 684,
+              "pnl": -48.50729475,
+              "roi": -1.82645133,
+              "mdd": 2.9240741,
+              "followerPnl": 93999.92563525,
+              "sharpe": -0.10191127
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Price_action_trade",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/pgc/20260922/6cd8fd3fd51c433ca263f2be1e54a4b5.jpg",
+            "rawId": null,
+            "metrics": {
+              "aum": 66444.55080359,
+              "days": 743,
+              "pnl": -7185.83517153,
+              "roi": -36.53069996,
+              "mdd": 37.298427,
+              "followerPnl": -311599.37045615,
+              "sharpe": -0.45588702
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Good days are coming",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/pgc/20261014/369a13b5b8cd4eb88b3c56ca65303282.jpg",
+            "rawId": null,
+            "metrics": {
+              "aum": 71742.77503352,
+              "days": 53,
+              "pnl": -47.63979842,
+              "roi": -1.83757944,
+              "mdd": 1.8022171,
+              "followerPnl": -4697.77785575,
+              "sharpe": -4.09178387
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "vexuae",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/pgc/202501/e202d583cb18153d26153eb36217ff8f.png",
+            "rawId": null,
+            "metrics": {
+              "aum": 61912.60368648,
+              "days": 769,
+              "pnl": -9098.13610641,
+              "roi": -36.22868956,
+              "mdd": 46.214239,
+              "followerPnl": -514259.36059551,
+              "sharpe": -0.48406738
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Spring-666",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202408/c4a2e8f687ad985a11238a1427ed7335.jpg",
+            "rawId": null,
+            "metrics": {
+              "aum": 83364.57121722,
+              "days": 268,
+              "pnl": 17450.40413019,
+              "roi": 27.43346714,
+              "mdd": 23.245173,
+              "followerPnl": -295.02266263,
+              "sharpe": -0.94466817
             },
             "source": "runtime-public"
           },
@@ -409,13 +219,29 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.bnbstatic.com/image/avatar/202504/de178000980da2dbdacb6d2a41d38404.jpeg",
             "rawId": null,
             "metrics": {
-              "aum": 120854.68221169,
-              "days": 605,
-              "pnl": 4674.37059958,
-              "roi": 4.0940255,
-              "mdd": 2.2392348,
-              "followerPnl": -49.71373518,
-              "sharpe": 0.68519321
+              "aum": 125732.28561644,
+              "days": 606,
+              "pnl": 9203.67293247,
+              "roi": 8.06056647,
+              "mdd": 1.6992973,
+              "followerPnl": -35.84682449,
+              "sharpe": 0.70572889
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "黄sir爱大饼",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/pgc/20260530/92b537a2240d46e698c33817d2954de8.jpg",
+            "rawId": null,
+            "metrics": {
+              "aum": 18456.47704703,
+              "days": 198,
+              "pnl": 4533.79561035,
+              "roi": 45.08718549,
+              "mdd": 24.869462,
+              "followerPnl": -700.59620656,
+              "sharpe": 0.52889019
             },
             "source": "runtime-public"
           },
@@ -425,10 +251,10 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public-1306379396.file.myqcloud.com/image/common_notification/20211230/9fcca2a6-6c68-41dc-9d50-10efe1a3d710.png",
             "rawId": null,
             "metrics": {
-              "aum": 97829.54251368,
-              "days": 0,
-              "pnl": 3345.62944976,
-              "roi": 3.55636241,
+              "aum": 98084.59587857,
+              "days": 1,
+              "pnl": 3977.5039328,
+              "roi": 4.22803711,
               "mdd": 0,
               "followerPnl": 0
             },
@@ -440,10 +266,10 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.bnbstatic.com/image/pgc/20260522/225f50d56fe146a1b0f306b50f91cb0f.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 40811.22058942,
-              "days": 13,
-              "pnl": 2310.46045832,
-              "roi": 4.18533168,
+              "aum": 40811.22154645,
+              "days": 14,
+              "pnl": 2310.46137165,
+              "roi": 4.18533333,
               "mdd": 0.18890161,
               "followerPnl": 0
             },
@@ -455,29 +281,44 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.bnbstatic.com/image/pgc/20261009/fe0035d4c5b74cdf9c5f6632a55fb3de.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 18419.41964559,
-              "days": 105,
-              "pnl": 1821.51243504,
-              "roi": 20.06991195,
-              "mdd": 15.767641,
-              "followerPnl": -44.45489279,
-              "sharpe": 0.56963757
+              "aum": 18768.86087598,
+              "days": 106,
+              "pnl": 1974.88063668,
+              "roi": 21.67117789,
+              "mdd": 15.376792,
+              "followerPnl": 64.58901415,
+              "sharpe": 0.6037323
             },
             "source": "runtime-public"
           },
           {
-            "name": "持续复利滚雪球",
+            "name": "Spring-YYL",
             "profileUrl": null,
-            "avatarUrl": "https://public-1306379396.file.myqcloud.com/image/avatar/202503/39bcb4c3ca2ea9347cc9ae11917a1dc1.jpg",
+            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1695716378565_p7gg128kqzin6mp0ezo3tlwjbbmqblp9.png",
             "rawId": null,
             "metrics": {
-              "aum": 15384.78934377,
-              "days": 376,
-              "pnl": 964.0737612,
-              "roi": 7.39141246,
-              "mdd": 4.678445,
-              "followerPnl": -182.53331174,
-              "sharpe": -0.38813639
+              "aum": 8558.87925245,
+              "days": 726,
+              "pnl": 1781.88174506,
+              "roi": 27.53030284,
+              "mdd": 23.238521,
+              "followerPnl": -12768.4729745,
+              "sharpe": -0.08905758
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "MubeenTradingSystem",
+            "profileUrl": null,
+            "avatarUrl": "https://bin.bnbstatic.com/static/content/static-sources/square-default-avatar.png",
+            "rawId": null,
+            "metrics": {
+              "aum": 5062.02986601,
+              "days": 15,
+              "pnl": 1347.04572118,
+              "roi": 83.56570393,
+              "mdd": 13.499829,
+              "followerPnl": -99.65495508
             },
             "source": "runtime-public"
           },
@@ -487,171 +328,377 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.bnbstatic.com/image/avatar/202611/9cc29f7b8110252a52d30f69531bbef0.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 31208.37858162,
-              "days": 28,
-              "pnl": 894.10444795,
-              "roi": 2.98034815,
+              "aum": 31108.03325775,
+              "days": 29,
+              "pnl": 894.09318411,
+              "roi": 2.98031061,
               "mdd": 0.04506131,
-              "followerPnl": 42.64961883
+              "followerPnl": 42.31380728
             },
             "source": "runtime-public"
           },
           {
-            "name": "Square-Creator-7a7438032",
+            "name": "Theb0oos",
             "profileUrl": null,
-            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1698378318390_kguqgyid9d2x39htj5qrsdi0q6hciyan.png",
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202409/486fcf978cad2dad4a0e0c64da9a755a.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 629012.4219206,
-              "days": 943,
-              "pnl": -188465.3370526,
-              "roi": -27.1613366,
-              "mdd": 30.395337,
-              "followerPnl": -193528.58977304,
-              "sharpe": 0.7062452
+              "aum": 4561.9341128,
+              "days": 487,
+              "pnl": 886.23334304,
+              "roi": 24.3519149,
+              "mdd": 18.427995,
+              "followerPnl": -2.27703803,
+              "sharpe": -1.37570687
             },
             "source": "runtime-public"
           },
           {
-            "name": "48ClubIan",
+            "name": "狗狗币宣传大使",
             "profileUrl": null,
-            "avatarUrl": "https://public-1306379396.file.myqcloud.com/image/pgc/202412/3c25ce453a0bbdca7e00add8b69461c7.png",
+            "avatarUrl": "https://public.bnbstatic.com/image/pgc/202411/305184fd0b9d3992ce22c212b9858a38.png",
             "rawId": null,
             "metrics": {
-              "aum": 1229531.93022043,
-              "days": 711,
-              "pnl": -291685.4924454,
-              "roi": -30.8539808,
-              "mdd": 31.726999,
-              "followerPnl": -436701.39318799,
-              "sharpe": -1.5992597
+              "aum": 2474.08701526,
+              "days": 48,
+              "pnl": 743.08324348,
+              "roi": 50.82386169,
+              "mdd": 20.50808,
+              "followerPnl": -19.3096332,
+              "sharpe": 1.2204116
             },
             "source": "runtime-public"
           },
           {
-            "name": "Crypto Lama",
+            "name": "Mahmoud_AH",
             "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202411/61bc6831e4e4d165c8a1ad1e4171b266.jpg",
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202508/e02aae3bbb99164718e5e552054d8cf5.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 304466.61655186,
-              "days": 851,
-              "pnl": -72666.04336005,
-              "roi": -37.60868144,
-              "mdd": 38.743388,
-              "followerPnl": -584774.35472297,
-              "sharpe": -1.58012723
+              "aum": 6534.02,
+              "days": 15,
+              "pnl": 500,
+              "roi": 100,
+              "mdd": 0,
+              "followerPnl": 0
             },
             "source": "runtime-public"
           },
           {
-            "name": "360易贝",
+            "name": "神算树林",
             "profileUrl": null,
-            "avatarUrl": "https://public.bscdnweb.com/image/avatar/202601/3545b2cf05f4fbcbaef3a934d22a0c31.jpg",
+            "avatarUrl": "https://public.bnbstatic.com/image/common_notification/20211230/fe45acbe-4cb8-4d78-b426-07f3402e285c.png",
             "rawId": null,
             "metrics": {
-              "aum": 657762.36815073,
-              "days": 865,
-              "pnl": -22701.56668927,
-              "roi": -27.7281941,
-              "mdd": 28.102544,
-              "followerPnl": -293211.71176075,
-              "sharpe": -1.14182602
+              "aum": 1203.94336675,
+              "days": 728,
+              "pnl": 259.05939678,
+              "roi": 47.34239363,
+              "mdd": 38.1116,
+              "followerPnl": -653.53705581,
+              "sharpe": -0.60339634
             },
             "source": "runtime-public"
           },
           {
-            "name": "长期稳健盈利账户",
+            "name": "Ibrahim-1-",
             "profileUrl": null,
-            "avatarUrl": "https://bin.bnbstatic.com/static/images/profile/default_avatar_02.png",
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202411/ee7b483cd5c3085ed87b6cc2a6f042e3.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 282768.07289448,
-              "days": 870,
-              "pnl": -51261.24118277,
-              "roi": -20.88640454,
-              "mdd": 22.027336,
-              "followerPnl": -108756.8574101,
-              "sharpe": -0.57571966
+              "aum": 336.75714753,
+              "days": 744,
+              "pnl": 105.25807198,
+              "roi": 46.51083281,
+              "mdd": 27.131191,
+              "followerPnl": -7009.99048795,
+              "sharpe": -0.58617068
             },
             "source": "runtime-public"
           },
           {
-            "name": "Auto Bot",
+            "name": "FpCapital88",
             "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202508/33ca060507ca01065cfe0e9a05d1dd54.jpg",
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202412/8d44a52921dd764d6312b72c09420549.jpg",
             "rawId": null,
             "metrics": {
-              "aum": 80301.25747957,
-              "days": 934,
-              "pnl": -473.12794943,
-              "roi": -33.52266925,
-              "mdd": 34.973607,
-              "followerPnl": -1027428.13471528,
-              "sharpe": -0.93696834
+              "aum": 1595.67596296,
+              "days": 786,
+              "pnl": 23.77787282,
+              "roi": 46.21524511,
+              "mdd": 38.111155,
+              "followerPnl": -232.69014348,
+              "sharpe": -0.60779288
             },
             "source": "runtime-public"
           },
           {
-            "name": "颜驰Bit",
+            "name": "Kamawiwo",
             "profileUrl": null,
-            "avatarUrl": "https://bin.bnbstatic.com/static/content/live-admin-api/images/jSmsCdJa2ciaE7DAPPEw9u.png",
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202407/61dd5bd53053a02ece4694dc1c0f561b.jpeg",
             "rawId": null,
             "metrics": {
-              "aum": 940578.19103335,
-              "days": 303,
-              "pnl": -225020.67056555,
-              "roi": -21.53149396,
-              "mdd": 22.921205,
-              "followerPnl": -29124.36513871,
-              "sharpe": -0.33170854
+              "aum": 1340.10449092,
+              "days": 887,
+              "pnl": 369.59377702,
+              "roi": 45.97167317,
+              "mdd": 38.108296,
+              "followerPnl": -611.96671227,
+              "sharpe": -0.6071257
             },
             "source": "runtime-public"
           },
           {
-            "name": "Price_action_trade",
+            "name": "加密研究僧",
             "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/pgc/20260922/6cd8fd3fd51c433ca263f2be1e54a4b5.jpg",
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202511/158e906cb85949e0909b50cab333eda0.jpeg",
             "rawId": null,
             "metrics": {
-              "aum": 67010.5711861,
-              "days": 742,
-              "pnl": -6543.53114964,
-              "roi": -34.10052842,
-              "mdd": 36.491995,
-              "followerPnl": -311167.1612597,
-              "sharpe": -0.45765539
+              "aum": 5390.71299459,
+              "days": 905,
+              "pnl": 37.05461678,
+              "roi": 45.11435178,
+              "mdd": 37.972365,
+              "followerPnl": -84247.72343806,
+              "sharpe": -0.61002521
             },
             "source": "runtime-public"
           },
           {
-            "name": "Good days are coming",
+            "name": "daddy J",
             "profileUrl": null,
-            "avatarUrl": "https://public.bnbstatic.com/image/pgc/20261014/369a13b5b8cd4eb88b3c56ca65303282.jpg",
+            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1695716378565_p7gg128kqzin6mp0ezo3tlwjbbmqblp9.png",
             "rawId": null,
             "metrics": {
-              "aum": 71743.25271148,
-              "days": 52,
-              "pnl": -37.83772848,
-              "roi": -1.46502785,
-              "mdd": 1.888003,
-              "followerPnl": -4697.30611542,
-              "sharpe": -4.09321724
+              "aum": 156.5942308,
+              "days": 724,
+              "pnl": 33.9193467,
+              "roi": 27.47646924,
+              "mdd": 23.193065,
+              "followerPnl": 0,
+              "sharpe": -0.04600891
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "White Rck Capital",
+            "profileUrl": null,
+            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1695716378565_p7gg128kqzin6mp0ezo3tlwjbbmqblp9.png",
+            "rawId": null,
+            "metrics": {
+              "aum": 2631.9873389,
+              "days": 559,
+              "pnl": 183.56418991,
+              "roi": 27.44846843,
+              "mdd": 23.245636,
+              "followerPnl": -14009.95466697,
+              "sharpe": -1.11494477
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "星辰大海嗨",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/common_notification/20211230/fe45acbe-4cb8-4d78-b426-07f3402e285c.png",
+            "rawId": null,
+            "metrics": {
+              "aum": 20636.12619519,
+              "days": 451,
+              "pnl": -4874.54826328,
+              "roi": -34.89273006,
+              "mdd": 33.005205,
+              "followerPnl": 18050.86982985,
+              "sharpe": 0.20540824
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "六度",
+            "profileUrl": null,
+            "avatarUrl": "https://public-1306379396.file.myqcloud.com/image/pgc/202407/2b08d1afbb05a7de820b008205e15606.png",
+            "rawId": null,
+            "metrics": {
+              "aum": 2135.53183913,
+              "days": 853,
+              "pnl": -786.75180847,
+              "roi": -41.64579588,
+              "mdd": 42.901839,
+              "followerPnl": 12536.22890608,
+              "sharpe": -2.02861637
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Ethogos",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202511/802381952e3ec69d2208ec81638cf51e.jpg",
+            "rawId": null,
+            "metrics": {
+              "aum": 121891.04573803,
+              "days": 673,
+              "pnl": -47140.44873432,
+              "roi": -30.32881465,
+              "mdd": 30.801998,
+              "followerPnl": 12314.63072057,
+              "sharpe": -2.08421562
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "航特123",
+            "profileUrl": null,
+            "avatarUrl": "https://public.nftstatic.com/static/nft/res/nft-cex/S3/1695716378565_p7gg128kqzin6mp0ezo3tlwjbbmqblp9.png",
+            "rawId": null,
+            "metrics": {
+              "aum": 71263.70714137,
+              "days": 646,
+              "pnl": -1.0958785,
+              "roi": -0.21751014,
+              "mdd": 0.22356178,
+              "followerPnl": 7482.63737835,
+              "sharpe": -1.53526367
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "pgermang",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202411/d15677f3c623da35c4fde47aeb164407.jpeg",
+            "rawId": null,
+            "metrics": {
+              "aum": 125109.03899002,
+              "days": 844,
+              "pnl": -5765.35127121,
+              "roi": -15.3177913,
+              "mdd": 16.655491,
+              "followerPnl": 5175.5074521,
+              "sharpe": -0.73279348
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "缘起哈希",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/pgc/202502/e9906ee58b85133d798999520b167ffb.jpeg",
+            "rawId": null,
+            "metrics": {
+              "aum": 1426.26093738,
+              "days": 590,
+              "pnl": -572.59526513,
+              "roi": -33.47318916,
+              "mdd": 34.719801,
+              "followerPnl": 2116.02885816,
+              "sharpe": -1.35953604
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Evolver Trading  Bot",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202503/55b6449f1e2c7acca5ad7cbbd5349ff0.jpeg",
+            "rawId": null,
+            "metrics": {
+              "aum": 16676.00535917,
+              "days": 639,
+              "pnl": -82.67778839,
+              "roi": -19.67809553,
+              "mdd": 27.358317,
+              "followerPnl": 2097.12008988,
+              "sharpe": 1.40767428
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Valdarr",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202409/688d827e899d873115b4dbde393937d4.jpeg",
+            "rawId": null,
+            "metrics": {
+              "aum": 1214.87092346,
+              "days": 815,
+              "pnl": -269.85458921,
+              "roi": -19.90567991,
+              "mdd": 20.731896,
+              "followerPnl": 2036.8848573,
+              "sharpe": -0.93974113
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "lion of dubai",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/pgc/202602/43f10a421c338afdae33e52a1aaf630e.jpg",
+            "rawId": null,
+            "metrics": {
+              "aum": 10008.01625912,
+              "days": 445,
+              "pnl": -3.21579466,
+              "roi": -0.29980892,
+              "mdd": 5.0492127,
+              "followerPnl": 1795.91543645,
+              "sharpe": 1.09776382
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "鸡父",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/pgc/202409/b7aa73e1a6c3a0ee3f86764907de07cf.png",
+            "rawId": null,
+            "metrics": {
+              "aum": 36582.8809639,
+              "days": 184,
+              "pnl": -4776.42324288,
+              "roi": -23.4754778,
+              "mdd": 24.706532,
+              "followerPnl": 1711.04884464,
+              "sharpe": 0.14427211
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "littlethings",
+            "profileUrl": null,
+            "avatarUrl": "https://bin.bnbstatic.com/static/images/copytrading/default-avatar.png",
+            "rawId": null,
+            "metrics": {
+              "aum": 15411.34210189,
+              "days": 349,
+              "pnl": 587.80077474,
+              "roi": 7.31298039,
+              "mdd": 15.430832,
+              "followerPnl": 1706.78439501,
+              "sharpe": 0.67767606
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "BuySellVN",
+            "profileUrl": null,
+            "avatarUrl": "https://public.bnbstatic.com/image/avatar/202612/be55598c6508a14ba2b26dffad0e35e7.jpg",
+            "rawId": null,
+            "metrics": {
+              "aum": 7509.22351562,
+              "days": 62,
+              "pnl": 249.89532846,
+              "roi": 30.1541838,
+              "mdd": 29.294933,
+              "followerPnl": -1366.84525088,
+              "sharpe": 0.17126551
             },
             "source": "runtime-public"
           }
         ],
         "title": "binance copy",
         "sourceUrl": "https://www.binance.com/en/copy-trading",
-        "generatedAt": "2026-12-05T20:31:55.725Z",
+        "generatedAt": "2026-12-06T07:37:52.431Z",
         "apiSources": [
           "https://www.binance.com/bapi/futures/v1/friendly/future/spot-copy-trade/common/recommend-lead-item"
         ],
         "domAvatarHints": 16,
-        "avatarUsers": 40,
+        "avatarUsers": 43,
         "profileUsers": 0,
         "errors": [
-          "Error: response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is",
           "Error: response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is",
           "Error: response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is"
         ]
@@ -660,7 +707,7 @@ window.PLATFORM_GENERATED={
         "title": "Binance Web3 链上交易员榜",
         "period": "30D",
         "sourceUrl": "https://www.binance.com/zh-TC/skills/detail/binance-web3/crypto-market-rank",
-        "generatedAt": "2026-12-05T20:33:43.737Z",
+        "generatedAt": "2026-12-06T07:39:39.131Z",
         "users": [
           {
             "name": "AntPositions(蚂蚁仓）☄️",
@@ -669,28 +716,12 @@ window.PLATFORM_GENERATED={
             "rawId": "0xa83b73f5644cde337b61da79589f10ea15548811",
             "profileUrl": null,
             "metrics": {
-              "pnl": 114794.17188149848,
-              "roi": 0.08939184429966171,
-              "winRate": 0.4192,
-              "volume": 2799561.6400199565,
-              "trades": 9761,
-              "assets": 55.633261929483474
-            },
-            "source": "binance-official-web3"
-          },
-          {
-            "name": "yukaz",
-            "wallet": "0xa05ec35f7d1eba823cff2ed26aeaed419683742f",
-            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/1459875403418726402_58cb183e0e41.jpg",
-            "rawId": "0xa05ec35f7d1eba823cff2ed26aeaed419683742f",
-            "profileUrl": null,
-            "metrics": {
-              "pnl": 80278.3011123291,
-              "roi": 0.658667086413128,
-              "winRate": 0.5841,
-              "volume": 368120.53350773343,
-              "trades": 1188,
-              "assets": 38.93922514485338
+              "pnl": 103564.60013341268,
+              "roi": 0.08288792166692491,
+              "winRate": 0.4164,
+              "volume": 2716946.763250893,
+              "trades": 9538,
+              "assets": 54.563323247329976
             },
             "source": "binance-official-web3"
           },
@@ -717,12 +748,28 @@ window.PLATFORM_GENERATED={
             "rawId": "0xbf004bff64725914ee36d03b87d6965b0ced4903",
             "profileUrl": null,
             "metrics": {
-              "pnl": 77454.56023070465,
-              "roi": 0.0783554253965669,
-              "winRate": 0.6873,
-              "volume": 2323144.3794634296,
-              "trades": 6686,
+              "pnl": 75018.80478203762,
+              "roi": 0.07882287989310559,
+              "winRate": 0.6919,
+              "volume": 2243914.608244193,
+              "trades": 6474,
               "assets": 25.775573264247488
+            },
+            "source": "binance-official-web3"
+          },
+          {
+            "name": "yukaz",
+            "wallet": "0xa05ec35f7d1eba823cff2ed26aeaed419683742f",
+            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/1459875403418726402_58cb183e0e41.jpg",
+            "rawId": "0xa05ec35f7d1eba823cff2ed26aeaed419683742f",
+            "profileUrl": null,
+            "metrics": {
+              "pnl": 67060.39644151842,
+              "roi": 0.576111387310425,
+              "winRate": 0.5845,
+              "volume": 334547.14164757903,
+              "trades": 1113,
+              "assets": 38.15221320217385
             },
             "source": "binance-official-web3"
           },
@@ -733,12 +780,12 @@ window.PLATFORM_GENERATED={
             "rawId": "0xe04723b83fc521a5bc5b707ca0f15e2108c448b3",
             "profileUrl": null,
             "metrics": {
-              "pnl": 69567.29563502247,
-              "roi": 0.04011329839886098,
+              "pnl": 54381.153738047964,
+              "roi": 0.035429546707644206,
               "winRate": 0.84,
-              "volume": 3622614.747695542,
-              "trades": 1158,
-              "assets": 75.5632053373215
+              "volume": 3191086.3125829073,
+              "trades": 1092,
+              "assets": 91.37381560076005
             },
             "source": "binance-official-web3"
           },
@@ -749,11 +796,11 @@ window.PLATFORM_GENERATED={
             "rawId": "0x2ce9d43d1cba6ae31d7f07bfe0098dfa2d833373",
             "profileUrl": null,
             "metrics": {
-              "pnl": 52866.06719509326,
-              "roi": 0.5406223832167113,
-              "winRate": 0.6381,
-              "volume": 261246.11835785015,
-              "trades": 704,
+              "pnl": 47543.00586328306,
+              "roi": 0.5195452899561941,
+              "winRate": 0.6386,
+              "volume": 239974.85486592902,
+              "trades": 660,
               "assets": 55.81815211408383
             },
             "source": "binance-official-web3"
@@ -765,28 +812,12 @@ window.PLATFORM_GENERATED={
             "rawId": "0x877af245c61289b24f0c619a4346cdbc68f1aaac",
             "profileUrl": null,
             "metrics": {
-              "pnl": 50190.334755244956,
-              "roi": 0.13353450813109743,
-              "winRate": 0.493,
-              "volume": 824483.4581504855,
-              "trades": 2463,
-              "assets": 23.165049524188298
-            },
-            "source": "binance-official-web3"
-          },
-          {
-            "name": "0x8837…b63c",
-            "wallet": "0x8837ccb0b698b546e7809a4d45cbf5cc8d3cb63c",
-            "avatarUrl": null,
-            "rawId": "0x8837ccb0b698b546e7809a4d45cbf5cc8d3cb63c",
-            "profileUrl": null,
-            "metrics": {
-              "pnl": 47673.449187895836,
-              "roi": 1.5458257594046025,
-              "winRate": 0.5714,
-              "volume": 113882.97973777732,
-              "trades": 90,
-              "assets": 0.06609964935365069
+              "pnl": 41792.81230804561,
+              "roi": 0.1196727931134762,
+              "winRate": 0.5009,
+              "volume": 761342.6452371412,
+              "trades": 2322,
+              "assets": 22.535573623054876
             },
             "source": "binance-official-web3"
           },
@@ -799,26 +830,10 @@ window.PLATFORM_GENERATED={
             "metrics": {
               "pnl": 33600.49731271894,
               "roi": 0.40776191485618596,
-              "winRate": 0.2222,
-              "volume": 267363.78138754296,
-              "trades": 333,
+              "winRate": 0.1923,
+              "volume": 267362.7400879398,
+              "trades": 332,
               "assets": 0.544239613261148
-            },
-            "source": "binance-official-web3"
-          },
-          {
-            "name": "clukz",
-            "wallet": "0x077b9981bc8a2ca417cea41861111da63266988b",
-            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/1837745938506579968_20ee40e551c2.jpg",
-            "rawId": "0x077b9981bc8a2ca417cea41861111da63266988b",
-            "profileUrl": null,
-            "metrics": {
-              "pnl": 31113.80698539968,
-              "roi": 0.6135887280075317,
-              "winRate": 0.6885,
-              "volume": 152021.70748071643,
-              "trades": 480,
-              "assets": 43.22633172279969
             },
             "source": "binance-official-web3"
           },
@@ -829,28 +844,12 @@ window.PLATFORM_GENERATED={
             "rawId": "0x3c5083022114ea14fb3d8d06f5931c629c2bedd6",
             "profileUrl": null,
             "metrics": {
-              "pnl": 31097.6976601946,
-              "roi": 2.358855501407116,
-              "winRate": 0.7273,
-              "volume": 84577.3988319799,
-              "trades": 83,
-              "assets": 58.507494637484456
-            },
-            "source": "binance-official-web3"
-          },
-          {
-            "name": "0xLuck",
-            "wallet": "0xffbd5a03e1e936bfae82c567f8b41e0a95296dcc",
-            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/1941563216636858368_6ac37ee8549e.jpg",
-            "rawId": "0xffbd5a03e1e936bfae82c567f8b41e0a95296dcc",
-            "profileUrl": null,
-            "metrics": {
-              "pnl": 30150.90193416074,
-              "roi": 0.053650574737563815,
-              "winRate": 0.3244,
-              "volume": 1172395.9833689914,
-              "trades": 7983,
-              "assets": 20.7034475424302
+              "pnl": 31285.73379776953,
+              "roi": 2.6501406201407356,
+              "winRate": 0.8,
+              "volume": 83723.16459997953,
+              "trades": 82,
+              "assets": 54.50743212600445
             },
             "source": "binance-official-web3"
           },
@@ -871,18 +870,34 @@ window.PLATFORM_GENERATED={
             "source": "binance-official-web3"
           },
           {
+            "name": "0xLuck",
+            "wallet": "0xffbd5a03e1e936bfae82c567f8b41e0a95296dcc",
+            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/1941563216636858368_6ac37ee8549e.jpg",
+            "rawId": "0xffbd5a03e1e936bfae82c567f8b41e0a95296dcc",
+            "profileUrl": null,
+            "metrics": {
+              "pnl": 28443.12276933625,
+              "roi": 0.052979104022830924,
+              "winRate": 0.3249,
+              "volume": 1119877.4859647837,
+              "trades": 7555,
+              "assets": 20.7034475424302
+            },
+            "source": "binance-official-web3"
+          },
+          {
             "name": "0x974a…87ed",
             "wallet": "0x974aba711600d31efc64a5d0cc2b726dd36c87ed",
             "avatarUrl": null,
             "rawId": "0x974aba711600d31efc64a5d0cc2b726dd36c87ed",
             "profileUrl": null,
             "metrics": {
-              "pnl": 24683.617180685444,
-              "roi": 0.5847667617438185,
-              "winRate": 0.4545,
-              "volume": 140220.1349297395,
-              "trades": 79,
-              "assets": 41.65479921769938
+              "pnl": 24410.098195080926,
+              "roi": 0.5751769116353939,
+              "winRate": 0.4091,
+              "volume": 133976.6050712231,
+              "trades": 75,
+              "assets": 46.142773943210855
             },
             "source": "binance-official-web3"
           },
@@ -893,28 +908,28 @@ window.PLATFORM_GENERATED={
             "rawId": "0xf3bf7a73d7899229039087a50406bafabfac536f",
             "profileUrl": null,
             "metrics": {
-              "pnl": 23993.48809757396,
-              "roi": 0.2500582077060414,
-              "winRate": 0.5139,
-              "volume": 246058.28405745034,
-              "trades": 441,
+              "pnl": 24166.108981702517,
+              "roi": 0.25385364069677496,
+              "winRate": 0.5211,
+              "volume": 240698.7748643576,
+              "trades": 430,
               "assets": 0.012182256198601958
             },
             "source": "binance-official-web3"
           },
           {
-            "name": "888UP",
-            "wallet": "0x94cf7ed19901eb7d487c779e6d1baa87157b2d01",
-            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/3292428876_52aea698ead8.jpg",
-            "rawId": "0x94cf7ed19901eb7d487c779e6d1baa87157b2d01",
+            "name": "0x8837…b63c",
+            "wallet": "0x8837ccb0b698b546e7809a4d45cbf5cc8d3cb63c",
+            "avatarUrl": null,
+            "rawId": "0x8837ccb0b698b546e7809a4d45cbf5cc8d3cb63c",
             "profileUrl": null,
             "metrics": {
-              "pnl": 23215.48755538684,
-              "roi": 0.2468351181347179,
-              "winRate": 0.7443,
-              "volume": 216947.79136230607,
-              "trades": 5850,
-              "assets": 19.181016742916174
+              "pnl": 23383.97591690748,
+              "roi": 1.5039505704339133,
+              "winRate": 0.5,
+              "volume": 58945.75734964667,
+              "trades": 69,
+              "assets": 0.06609964935365069
             },
             "source": "binance-official-web3"
           },
@@ -925,60 +940,12 @@ window.PLATFORM_GENERATED={
             "rawId": "0xa1426c6f65fe804e05ce3c07a42412d735ef78bc",
             "profileUrl": null,
             "metrics": {
-              "pnl": 23146.91128706032,
-              "roi": 0.11283141552508798,
-              "winRate": 0.3964,
-              "volume": 458116.34001180046,
-              "trades": 4367,
+              "pnl": 22886.98698386957,
+              "roi": 0.12039454571322476,
+              "winRate": 0.4024,
+              "volume": 426951.06397010165,
+              "trades": 4200,
               "assets": 3.5982390554998998
-            },
-            "source": "binance-official-web3"
-          },
-          {
-            "name": "0x3150…f535",
-            "wallet": "0x3150390b894742ca9b5f02e4528d8ded77a6f535",
-            "avatarUrl": null,
-            "rawId": "0x3150390b894742ca9b5f02e4528d8ded77a6f535",
-            "profileUrl": null,
-            "metrics": {
-              "pnl": 23116.36215636888,
-              "roi": 0.4252545421808969,
-              "winRate": 0.275,
-              "volume": 171518.38267226363,
-              "trades": 572,
-              "assets": 0.05529614635251126
-            },
-            "source": "binance-official-web3"
-          },
-          {
-            "name": "Cowboy🔶BNB ｜版本之牛",
-            "wallet": "0xe1e3252b8b2f9bf2a8335389ba8ee62e6ea29407",
-            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/1877978075557945344_f3a04d2c6e9d.jpg",
-            "rawId": "0xe1e3252b8b2f9bf2a8335389ba8ee62e6ea29407",
-            "profileUrl": null,
-            "metrics": {
-              "pnl": 22564.17291254978,
-              "roi": 0.0426272209381797,
-              "winRate": 0.469,
-              "volume": 1158798.6462771844,
-              "trades": 4138,
-              "assets": 21.12746759228961
-            },
-            "source": "binance-official-web3"
-          },
-          {
-            "name": "0x1b06…8000",
-            "wallet": "0x1b06efe70205df4aa08c2fec1043d88d0fe18000",
-            "avatarUrl": null,
-            "rawId": "0x1b06efe70205df4aa08c2fec1043d88d0fe18000",
-            "profileUrl": null,
-            "metrics": {
-              "pnl": 21628.520543682505,
-              "roi": 0.30300994118188795,
-              "winRate": 0.5,
-              "volume": 149033.74020595453,
-              "trades": 199,
-              "assets": 0.013075757308024929
             },
             "source": "binance-official-web3"
           },
@@ -989,12 +956,60 @@ window.PLATFORM_GENERATED={
             "rawId": "0x7f282a3313bc8e375f2f0893a8518b4b00ed6e55",
             "profileUrl": null,
             "metrics": {
-              "pnl": 20724.12873604666,
-              "roi": 0.05413333809467861,
-              "winRate": 0.4705,
-              "volume": 844921.6525859504,
-              "trades": 4467,
-              "assets": 1.4030387830691025
+              "pnl": 22670.239547719033,
+              "roi": 0.06444180008704806,
+              "winRate": 0.4692,
+              "volume": 786770.556425356,
+              "trades": 4310,
+              "assets": 1.4029312187691023
+            },
+            "source": "binance-official-web3"
+          },
+          {
+            "name": "Cowboy🔶BNB ｜版本之牛",
+            "wallet": "0xe1e3252b8b2f9bf2a8335389ba8ee62e6ea29407",
+            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/1877978075557945344_f3a04d2c6e9d.jpg",
+            "rawId": "0xe1e3252b8b2f9bf2a8335389ba8ee62e6ea29407",
+            "profileUrl": null,
+            "metrics": {
+              "pnl": 22383.342922626965,
+              "roi": 0.043878408726715626,
+              "winRate": 0.4688,
+              "volume": 1113292.8718781278,
+              "trades": 4042,
+              "assets": 21.296024349991157
+            },
+            "source": "binance-official-web3"
+          },
+          {
+            "name": "0x3150…f535",
+            "wallet": "0x3150390b894742ca9b5f02e4528d8ded77a6f535",
+            "avatarUrl": null,
+            "rawId": "0x3150390b894742ca9b5f02e4528d8ded77a6f535",
+            "profileUrl": null,
+            "metrics": {
+              "pnl": 22352.828476724935,
+              "roi": 0.43953088581436306,
+              "winRate": 0.2466,
+              "volume": 159336.7100797865,
+              "trades": 523,
+              "assets": 0.05529614635251126
+            },
+            "source": "binance-official-web3"
+          },
+          {
+            "name": "888UP",
+            "wallet": "0x94cf7ed19901eb7d487c779e6d1baa87157b2d01",
+            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/3292428876_52aea698ead8.jpg",
+            "rawId": "0x94cf7ed19901eb7d487c779e6d1baa87157b2d01",
+            "profileUrl": null,
+            "metrics": {
+              "pnl": 20707.55402174713,
+              "roi": 0.230476163944794,
+              "winRate": 0.7381,
+              "volume": 205460.5420735439,
+              "trades": 5437,
+              "assets": 18.179937917345647
             },
             "source": "binance-official-web3"
           },
@@ -1005,12 +1020,12 @@ window.PLATFORM_GENERATED={
             "rawId": "0x174e016b6c1bf2bd610eb33b2a2c213a89e46ea1",
             "profileUrl": null,
             "metrics": {
-              "pnl": 20572.333397609087,
-              "roi": 0.3604592778628136,
-              "winRate": 0.2718,
-              "volume": 142246.93266336017,
-              "trades": 619,
-              "assets": 17.93857846132211
+              "pnl": 20594.457251885968,
+              "roi": 0.36172029272311723,
+              "winRate": 0.2745,
+              "volume": 142433.48024891064,
+              "trades": 618,
+              "assets": 16.938156981926365
             },
             "source": "binance-official-web3"
           },
@@ -1053,12 +1068,44 @@ window.PLATFORM_GENERATED={
             "rawId": "0xe3577dd395e5adf2b0ffac3b2f0efa47c6bb77c3",
             "profileUrl": null,
             "metrics": {
-              "pnl": 18361.85445372105,
-              "roi": 0.12742240055063192,
-              "winRate": 0.5805,
-              "volume": 319478.04525669117,
-              "trades": 3016,
-              "assets": 2.0433690548627292
+              "pnl": 18429.880099823105,
+              "roi": 0.12929501143954727,
+              "winRate": 0.5825,
+              "volume": 315962.2360423724,
+              "trades": 3002,
+              "assets": 2.1384267529397545
+            },
+            "source": "binance-official-web3"
+          },
+          {
+            "name": "Fluke | 侥幸哥",
+            "wallet": "0xda8e6446c8e2c55a43599cf4f461adbfff56b311",
+            "avatarUrl": "https://bin.bnbstatic.com/images/web3-data/public/social_tracker/user_images/1806508121986314240_0bf6e1b97e37.jpg",
+            "rawId": "0xda8e6446c8e2c55a43599cf4f461adbfff56b311",
+            "profileUrl": null,
+            "metrics": {
+              "pnl": 18181.65307814655,
+              "roi": 0.6328261640539865,
+              "winRate": 0.6667,
+              "volume": 91657.33866056013,
+              "trades": 110,
+              "assets": 8.739800004661717
+            },
+            "source": "binance-official-web3"
+          },
+          {
+            "name": "0xc318…2839",
+            "wallet": "0xc31834ddc2e8556f59d0523adc1dfe6fd45d2839",
+            "avatarUrl": null,
+            "rawId": "0xc31834ddc2e8556f59d0523adc1dfe6fd45d2839",
+            "profileUrl": null,
+            "metrics": {
+              "pnl": 17597.829200161774,
+              "roi": 1.2959199619647486,
+              "winRate": 0.5,
+              "volume": 62454.28252938619,
+              "trades": 66,
+              "assets": 7.214802637097501
             },
             "source": "binance-official-web3"
           }
@@ -1074,9 +1121,9 @@ window.PLATFORM_GENERATED={
             "avatarUrl": null,
             "rawId": "beb04a778bb53c51a59c",
             "metrics": {
-              "aum": 179105.16,
-              "pnl": 221303.99,
-              "roi": 510.48
+              "aum": 187803.13,
+              "pnl": 227630.98,
+              "roi": 514.74
             },
             "source": "runtime-public"
           },
@@ -1086,9 +1133,9 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://img.bgstatic.com/otc/images/20230723/1690078445696.png?w=98&h=98&f=webp",
             "rawId": "bcb4467089bb3157a695",
             "metrics": {
-              "aum": 542.95,
-              "pnl": 118130.05,
-              "roi": 69.63
+              "aum": 317.69,
+              "pnl": 117073.55,
+              "roi": 68.87
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1099,7 +1146,7 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://img.bgstatic.com/otc/images/20251222/1766388540233.png?w=98&h=98&f=webp",
             "rawId": "b9b04a7586b43853a69d",
             "metrics": {
-              "aum": 22928.3,
+              "aum": 24730.38,
               "pnl": 42052.72,
               "roi": 25.89
             },
@@ -1113,8 +1160,8 @@ window.PLATFORM_GENERATED={
             "rawId": "beb14f7f87b43a55ad94",
             "metrics": {
               "aum": 0,
-              "pnl": 14070.24,
-              "roi": 59.55
+              "pnl": 13798.92,
+              "roi": 57.57
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1126,8 +1173,8 @@ window.PLATFORM_GENERATED={
             "rawId": "bbb448768cb7385fa793",
             "metrics": {
               "aum": 0,
-              "pnl": 11986.93,
-              "roi": 164.15
+              "pnl": 11933.83,
+              "roi": 162.21
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1138,9 +1185,9 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://img.bgstatic.com/otc/images/20251128/1764263713662.png?w=56&h=56&f=webp",
             "rawId": "b1b648748fb23d57a292",
             "metrics": {
-              "aum": 239006.66,
-              "pnl": 7082.64,
-              "roi": 22.58
+              "aum": 240161.83,
+              "pnl": 7228.43,
+              "roi": 23.21
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1152,21 +1199,8 @@ window.PLATFORM_GENERATED={
             "rawId": "bbb248738bb63b55a09d",
             "metrics": {
               "aum": 0,
-              "pnl": 5955.52,
-              "roi": 142.04
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "老道的号",
-            "profileUrl": null,
-            "avatarUrl": "https://img.bgstatic.com/otc/images/20230812/1691831741746.png?w=56&h=56&f=webp",
-            "rawId": "bfbd4f728bb1385ea794",
-            "metrics": {
-              "aum": 52.56,
-              "pnl": 3277.56,
-              "roi": 10.72
+              "pnl": 5855.37,
+              "roi": 140.15
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1177,74 +1211,22 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://img.bgstatic.com/otc/images/20250903/1756878976377.jpg?w=56&h=56&f=webp",
             "rawId": "bfb34e718db73153a291",
             "metrics": {
-              "aum": 34173.6,
-              "pnl": 2086.34,
-              "roi": 5.12
+              "aum": 34902.36,
+              "pnl": 3711.19,
+              "roi": 7.47
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
           },
           {
-            "name": "Soboro(chartkey)",
+            "name": "老道的号",
             "profileUrl": null,
-            "avatarUrl": "https://img.bgstatic.com/otc/images/20220930/26f25f1c-c4d8-4be1-a657-6b03ed8f747b.png?w=56&h=56&f=webp",
-            "rawId": "bcb24a728ab13e53a191",
+            "avatarUrl": "https://img.bgstatic.com/otc/images/20230812/1691831741746.png?w=56&h=56&f=webp",
+            "rawId": "bfbd4f728bb1385ea794",
             "metrics": {
-              "aum": 3561.97,
-              "pnl": 1351,
-              "roi": 45.13
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "ppppp",
-            "profileUrl": null,
-            "avatarUrl": "https://img.bgstatic.com/otc/images/20231202/1701479405987.png?w=56&h=56&f=webp",
-            "rawId": "b1b749708cb43a5fa792",
-            "metrics": {
-              "aum": 62411.45,
-              "pnl": 1275.23,
-              "roi": 23.1
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "KISHU_crypto",
-            "profileUrl": null,
-            "avatarUrl": "https://img.bgstatic.com/otc/images/20250723/1753264611767.png?w=56&h=56&f=webp",
-            "rawId": "bfb648728ab1305ead95",
-            "metrics": {
-              "aum": 0,
-              "pnl": 614.84,
-              "roi": 53.65
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "VANTRADER",
-            "profileUrl": null,
-            "avatarUrl": "https://img.bgstatic.com/otc/images/20241213/1734055798865.png?w=56&h=56&f=webp",
-            "rawId": "b0b74d748ab43e53a490",
-            "metrics": {
-              "aum": 0,
-              "pnl": 538.86,
-              "roi": 3.42
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "搬砖小甘",
-            "profileUrl": null,
-            "avatarUrl": "https://img.bgstatic.com/otc/images/20241201/1733021798847.png?w=56&h=56&f=webp",
-            "rawId": "bdb34f748ab73956a193",
-            "metrics": {
-              "aum": 1820.71,
-              "pnl": 498.16,
-              "roi": 37.9
+              "aum": 52.59,
+              "pnl": 3223.95,
+              "roi": 10.04
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1256,8 +1238,73 @@ window.PLATFORM_GENERATED={
             "rawId": "bdb44d7f8ab63f55a490",
             "metrics": {
               "aum": 0,
-              "pnl": 491.64,
-              "roi": 4.19
+              "pnl": 2556.6,
+              "roi": 11.88
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "ppppp",
+            "profileUrl": null,
+            "avatarUrl": "https://img.bgstatic.com/otc/images/20231202/1701479405987.png?w=56&h=56&f=webp",
+            "rawId": "b1b749708cb43a5fa792",
+            "metrics": {
+              "aum": 57559.61,
+              "pnl": 1377.87,
+              "roi": 24.93
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "Soboro(chartkey)",
+            "profileUrl": null,
+            "avatarUrl": "https://img.bgstatic.com/otc/images/20220930/26f25f1c-c4d8-4be1-a657-6b03ed8f747b.png?w=56&h=56&f=webp",
+            "rawId": "bcb24a728ab13e53a191",
+            "metrics": {
+              "aum": 3550.08,
+              "pnl": 1337.41,
+              "roi": 44.6
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "KISHU_crypto",
+            "profileUrl": null,
+            "avatarUrl": "https://img.bgstatic.com/otc/images/20250723/1753264611767.png?w=56&h=56&f=webp",
+            "rawId": "bfb648728ab1305ead95",
+            "metrics": {
+              "aum": 0,
+              "pnl": 619.49,
+              "roi": 54
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "搬砖小甘",
+            "profileUrl": null,
+            "avatarUrl": "https://img.bgstatic.com/otc/images/20241201/1733021798847.png?w=56&h=56&f=webp",
+            "rawId": "bdb34f748ab73956a193",
+            "metrics": {
+              "aum": 1904.91,
+              "pnl": 608.26,
+              "roi": 41.41
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "VANTRADER",
+            "profileUrl": null,
+            "avatarUrl": "https://img.bgstatic.com/otc/images/20241213/1734055798865.png?w=56&h=56&f=webp",
+            "rawId": "b0b74d748ab43e53a490",
+            "metrics": {
+              "aum": 0,
+              "pnl": 526.93,
+              "roi": 3.32
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1269,8 +1316,8 @@ window.PLATFORM_GENERATED={
             "rawId": "bdb546748ab1315fac97",
             "metrics": {
               "aum": 0,
-              "pnl": 463.04,
-              "roi": 50.6
+              "pnl": 450.2,
+              "roi": 48.64
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1282,8 +1329,8 @@ window.PLATFORM_GENERATED={
             "rawId": "bfb74a7089b23b53a190",
             "metrics": {
               "aum": 0,
-              "pnl": 319.35,
-              "roi": 8.63
+              "pnl": 317.9,
+              "roi": 8.42
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1295,8 +1342,8 @@ window.PLATFORM_GENERATED={
             "rawId": "b9b0487087b13853a590",
             "metrics": {
               "aum": 0,
-              "pnl": 263.64,
-              "roi": 135.13
+              "pnl": 245.24,
+              "roi": 125.75
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1307,9 +1354,9 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://img.bgstatic.com/otc/images/20260503/1777759118129.png?w=56&h=56&f=webp",
             "rawId": "bdbc4d718eb43d50a09d",
             "metrics": {
-              "aum": 1326.06,
-              "pnl": 204.73,
-              "roi": 105.36
+              "aum": 1316.65,
+              "pnl": 201.71,
+              "roi": 104.03
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1321,8 +1368,8 @@ window.PLATFORM_GENERATED={
             "rawId": "bbb447738cb53f51ac94",
             "metrics": {
               "aum": 0,
-              "pnl": 180.95,
-              "roi": 35.61
+              "pnl": 175.25,
+              "roi": 32.34
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -1330,7 +1377,7 @@ window.PLATFORM_GENERATED={
         ],
         "title": "bitget copy",
         "sourceUrl": "https://www.bitget.com/copy-trading/leaderboard-ranking/futures-pnl",
-        "generatedAt": "2026-12-05T20:31:55.725Z",
+        "generatedAt": "2026-12-06T07:37:52.431Z",
         "apiSources": [
           "https://www.bitget.com/v1/trigger/trace/public/traderRankingList"
         ],
@@ -1349,11 +1396,25 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
             "rawId": "85907331",
             "metrics": {
-              "followers": 4,
-              "pnl": 2244.5478999999996,
-              "roi": 779.09,
+              "followers": 5,
+              "pnl": 2076.9318999999996,
+              "roi": 720.91,
               "mdd": 0,
               "winRate": 100
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "AZZURRAIRA",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "69125237",
+            "metrics": {
+              "followers": 2,
+              "pnl": 1005.9868,
+              "roi": 554.9,
+              "mdd": 0,
+              "winRate": 77.77
             },
             "source": "runtime-public"
           },
@@ -1364,24 +1425,10 @@ window.PLATFORM_GENERATED={
             "rawId": "30001419",
             "metrics": {
               "followers": 25,
-              "pnl": 30449.36583,
-              "roi": 308.78,
-              "mdd": 0,
+              "pnl": 30304.15899,
+              "roi": 306.91,
+              "mdd": 22.22,
               "winRate": 64.7
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Mexctrader-37Xelg",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "21948965",
-            "metrics": {
-              "followers": 7,
-              "pnl": 13359.2293,
-              "roi": 157.75,
-              "mdd": 0,
-              "winRate": 92.85
             },
             "source": "runtime-public"
           },
@@ -1391,10 +1438,10 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
             "rawId": "15554562",
             "metrics": {
-              "followers": 83,
-              "pnl": 847664.3912,
-              "roi": 78.28,
-              "mdd": 33.33,
+              "followers": 87,
+              "pnl": 820429.3912,
+              "roi": 75.14,
+              "mdd": 24.13,
               "winRate": 92.59
             },
             "source": "runtime-public"
@@ -1405,10 +1452,10 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.mocortech.com/banner/F202606261033364363NblnfnDx4gjfB.png",
             "rawId": "35857837",
             "metrics": {
-              "followers": 7,
-              "pnl": 488.447658,
-              "roi": 12.45,
-              "mdd": 0,
+              "followers": 6,
+              "pnl": 472.972245,
+              "roi": 11.96,
+              "mdd": 0.17,
               "winRate": 100
             },
             "source": "runtime-public"
@@ -1420,8 +1467,8 @@ window.PLATFORM_GENERATED={
             "rawId": "74785697",
             "metrics": {
               "followers": 133,
-              "pnl": 38343.9722,
-              "roi": 10.29,
+              "pnl": 40593.4461,
+              "roi": 10.62,
               "mdd": 0,
               "winRate": 65
             },
@@ -1434,9 +1481,9 @@ window.PLATFORM_GENERATED={
             "rawId": "21000490",
             "metrics": {
               "followers": 5,
-              "pnl": 6320.30941,
-              "roi": 6.28,
-              "mdd": 1.12,
+              "pnl": 6329.43397,
+              "roi": 6.17,
+              "mdd": 0.83,
               "winRate": 91.3
             },
             "source": "runtime-public"
@@ -1448,10 +1495,10 @@ window.PLATFORM_GENERATED={
             "rawId": "02857938",
             "metrics": {
               "followers": 0,
-              "pnl": 32051.045486208193,
-              "roi": 39.14,
-              "mdd": 0,
-              "winRate": 59.15
+              "pnl": 27117.35958320823,
+              "roi": 23.26,
+              "mdd": 100,
+              "winRate": 58.51
             },
             "source": "runtime-public"
           },
@@ -1462,10 +1509,10 @@ window.PLATFORM_GENERATED={
             "rawId": "25216017",
             "metrics": {
               "followers": 0,
-              "pnl": 23760.6398,
-              "roi": 4.79,
+              "pnl": 24344.89563,
+              "roi": 4.64,
               "mdd": 100,
-              "winRate": 87.32
+              "winRate": 84.81
             },
             "source": "runtime-public"
           },
@@ -1475,9 +1522,9 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180904410BHxvrgvENoNoUk.png",
             "rawId": "11673755",
             "metrics": {
-              "followers": 15,
-              "pnl": 22950.92166,
-              "roi": 1888.52,
+              "followers": 18,
+              "pnl": 22308.20742,
+              "roi": 1835.63,
               "mdd": 0,
               "winRate": 75
             },
@@ -1489,9 +1536,9 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.mocortech.com/banner/F20260626103335668K4uGcgGFkr7lIr.png",
             "rawId": "60533639",
             "metrics": {
-              "followers": 9,
-              "pnl": 21520.94813,
-              "roi": 4743.54,
+              "followers": 8,
+              "pnl": 21170.83,
+              "roi": 4625.9,
               "mdd": 37.6,
               "winRate": 100
             },
@@ -1504,8 +1551,8 @@ window.PLATFORM_GENERATED={
             "rawId": "59152250",
             "metrics": {
               "followers": 1,
-              "pnl": 17999.57615,
-              "roi": 71.73,
+              "pnl": 20460.54705,
+              "roi": 69.43,
               "mdd": 0,
               "winRate": 100
             },
@@ -1518,10 +1565,24 @@ window.PLATFORM_GENERATED={
             "rawId": "48686515",
             "metrics": {
               "followers": 0,
-              "pnl": 15593.345950000015,
-              "roi": 3.86,
+              "pnl": 14727.550818000025,
+              "roi": 3.54,
               "mdd": 100,
-              "winRate": 46.75
+              "winRate": 50.29
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Mexctrader-VzGK6B",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "63066029",
+            "metrics": {
+              "followers": 1,
+              "pnl": 14607.315265665573,
+              "roi": 3.16,
+              "mdd": 0,
+              "winRate": 39.84
             },
             "source": "runtime-public"
           },
@@ -1532,24 +1593,10 @@ window.PLATFORM_GENERATED={
             "rawId": "26541193",
             "metrics": {
               "followers": 1,
-              "pnl": 15097.2112,
-              "roi": 362.68,
+              "pnl": 13281.5437,
+              "roi": 291.06,
               "mdd": 0,
-              "winRate": 59.52
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Mexctrader-VzGK6B",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "63066029",
-            "metrics": {
-              "followers": 0,
-              "pnl": 14607.315265665573,
-              "roi": 3.16,
-              "mdd": 0,
-              "winRate": 39.84
+              "winRate": 54.16
             },
             "source": "runtime-public"
           },
@@ -1573,9 +1620,9 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
             "rawId": "45791202",
             "metrics": {
-              "followers": 1,
-              "pnl": 12540.52369,
-              "roi": 557.19,
+              "followers": 2,
+              "pnl": 11475.33244,
+              "roi": 509.86,
               "mdd": 0,
               "winRate": 7.14
             },
@@ -1596,86 +1643,16 @@ window.PLATFORM_GENERATED={
             "source": "runtime-public"
           },
           {
-            "name": "Mexctrader-1XYQwT",
-            "profileUrl": null,
-            "avatarUrl": "https://public.p2primeglobal.com/banner/F20260626103336388bQnTA1f5VSAip5.png",
-            "rawId": "96582266",
-            "metrics": {
-              "followers": 0,
-              "pnl": 7000.402465,
-              "roi": 17.87,
-              "mdd": 100,
-              "winRate": 60.78
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Mexctrader-I0bQgm",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20260626103335668K4uGcgGFkr7lIr.png",
-            "rawId": "52743999",
-            "metrics": {
-              "followers": 0,
-              "pnl": 6634.89484,
-              "roi": 13.56,
-              "mdd": 99.99,
-              "winRate": 38.2
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "YUIHighRisk02",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F2026120202513478726DoxsNhIMTTkk.png",
-            "rawId": "94220028",
-            "metrics": {
-              "followers": 17,
-              "pnl": 1697.86414,
-              "roi": 461.21,
-              "mdd": 100,
-              "winRate": 90
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Mexctrader-3yycfT",
+            "name": "Mexctrader-4fX311",
             "profileUrl": null,
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "74900210",
+            "rawId": "21476357",
             "metrics": {
               "followers": 0,
-              "pnl": 3181.06467,
-              "roi": 1008.43,
-              "mdd": 6.52,
-              "winRate": 33.33
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Mexctrader-ncG6Au",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "29906832",
-            "metrics": {
-              "followers": 0,
-              "pnl": 2289.14515,
-              "roi": 77.79,
+              "pnl": 7072.172220000035,
+              "roi": 4.46,
               "mdd": 0,
-              "winRate": 69.81
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Mexctrader-quZfQi",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20260626103336202501HZ7VSEDOmpk.png",
-            "rawId": "12533793",
-            "metrics": {
-              "followers": 1,
-              "pnl": 4103.10296,
-              "roi": 179.91,
-              "mdd": 88.88,
-              "winRate": 22.22
+              "winRate": 46.97
             },
             "source": "runtime-public"
           },
@@ -1699,25 +1676,67 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
             "rawId": "85878543",
             "metrics": {
-              "followers": 5,
-              "pnl": 1877.26,
-              "roi": 1321.6,
+              "followers": 4,
+              "pnl": 1798.21,
+              "roi": 1265.95,
               "mdd": 0,
               "winRate": 100
             },
             "source": "runtime-public"
           },
           {
-            "name": "Mexctrader-awFyjw",
+            "name": "Mexctrader-3yycfT",
             "profileUrl": null,
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "83436650",
+            "rawId": "74900210",
             "metrics": {
               "followers": 0,
-              "pnl": 9983.0135,
-              "roi": 2.45,
+              "pnl": 3812.4716200000003,
+              "roi": 889.12,
+              "mdd": 6.52,
+              "winRate": 33.33
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Mexctrader-37Xelg",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "21948965",
+            "metrics": {
+              "followers": 8,
+              "pnl": 8576.0037,
+              "roi": 98.72,
               "mdd": 0,
-              "winRate": 23.73
+              "winRate": 92.85
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Mexctrader-JXwO4n",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "63268720",
+            "metrics": {
+              "followers": 0,
+              "pnl": 14179.319,
+              "roi": 132.21,
+              "mdd": 0,
+              "winRate": 0
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Mexctrader-ncG6Au",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "29906832",
+            "metrics": {
+              "followers": 1,
+              "pnl": 2287.81603,
+              "roi": 77.75,
+              "mdd": 0,
+              "winRate": 69.81
             },
             "source": "runtime-public"
           },
@@ -1728,10 +1747,10 @@ window.PLATFORM_GENERATED={
             "rawId": "62159141",
             "metrics": {
               "followers": 0,
-              "pnl": 7760.004895207073,
-              "roi": 1.09,
+              "pnl": 6586.121545207074,
+              "roi": 0.85,
               "mdd": 0,
-              "winRate": 70.34
+              "winRate": 69.91
             },
             "source": "runtime-public"
           },
@@ -1764,16 +1783,30 @@ window.PLATFORM_GENERATED={
             "source": "runtime-public"
           },
           {
+            "name": "Mexctrader-OLzBjn",
+            "profileUrl": null,
+            "avatarUrl": "https://public.p2primeglobal.com/banner/F20260626103336388bQnTA1f5VSAip5.png",
+            "rawId": "75234456",
+            "metrics": {
+              "followers": 0,
+              "pnl": 4170.384016297556,
+              "roi": 43,
+              "mdd": 100,
+              "winRate": 51.16
+            },
+            "source": "runtime-public"
+          },
+          {
             "name": "Mexctrader-o5oD8e",
             "profileUrl": null,
             "avatarUrl": "https://public.p2primeglobal.com/banner/F20260626103336339wf0gB5QNtBZEmB.png",
             "rawId": "36196105",
             "metrics": {
               "followers": 0,
-              "pnl": 4303.21888683686,
-              "roi": 2.02,
+              "pnl": 3544.2188568368592,
+              "roi": 1.61,
               "mdd": 100,
-              "winRate": 34.73
+              "winRate": 34.82
             },
             "source": "runtime-public"
           },
@@ -1784,8 +1817,8 @@ window.PLATFORM_GENERATED={
             "rawId": "65384002",
             "metrics": {
               "followers": 0,
-              "pnl": 3171.32074,
-              "roi": 10.98,
+              "pnl": 3241.21892,
+              "roi": 11.03,
               "mdd": 0,
               "winRate": 42.66
             },
@@ -1826,10 +1859,10 @@ window.PLATFORM_GENERATED={
             "rawId": "19962998",
             "metrics": {
               "followers": 0,
-              "pnl": 18885.72509,
-              "roi": 15.99,
-              "mdd": 49.79,
-              "winRate": 56.87
+              "pnl": 17634.07829,
+              "roi": 14.69,
+              "mdd": 40.22,
+              "winRate": 55.75
             },
             "source": "runtime-public"
           },
@@ -1840,24 +1873,24 @@ window.PLATFORM_GENERATED={
             "rawId": "87009624",
             "metrics": {
               "followers": 0,
-              "pnl": 6357.29671,
-              "roi": 64.33,
+              "pnl": 6348.00961,
+              "roi": 62.56,
               "mdd": 0,
-              "winRate": 76.47
+              "winRate": 75
             },
             "source": "runtime-public"
           },
           {
-            "name": "Mexctrader-3b3zgM",
+            "name": "Mexctrader-XHrmWz",
             "profileUrl": null,
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "15347805",
+            "rawId": "12121734",
             "metrics": {
               "followers": 0,
-              "pnl": 2578.72752,
-              "roi": 30.05,
+              "pnl": 2785.72393,
+              "roi": 76.4,
               "mdd": 0,
-              "winRate": 61.01
+              "winRate": 60
             },
             "source": "runtime-public"
           },
@@ -1876,30 +1909,30 @@ window.PLATFORM_GENERATED={
             "source": "runtime-public"
           },
           {
+            "name": "Mexctrader-3b3zgM",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "15347805",
+            "metrics": {
+              "followers": 0,
+              "pnl": 2466.54725,
+              "roi": 28.25,
+              "mdd": 0,
+              "winRate": 61.66
+            },
+            "source": "runtime-public"
+          },
+          {
             "name": "48*****6",
             "profileUrl": null,
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
             "rawId": "48095706",
             "metrics": {
               "followers": 0,
-              "pnl": 1582.553216,
-              "roi": 49.88,
+              "pnl": 1592.347916,
+              "roi": 26.53,
               "mdd": 0,
-              "winRate": 85.71
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Mexctrader-XHrmWz",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "12121734",
-            "metrics": {
-              "followers": 0,
-              "pnl": 1558.78957,
-              "roi": 65.51,
-              "mdd": 0,
-              "winRate": 0
+              "winRate": 79.66
             },
             "source": "runtime-public"
           },
@@ -1910,8 +1943,8 @@ window.PLATFORM_GENERATED={
             "rawId": "25094027",
             "metrics": {
               "followers": 0,
-              "pnl": 1187.30064,
-              "roi": 105,
+              "pnl": 1255.85214,
+              "roi": 111.06,
               "mdd": 0,
               "winRate": 72.41
             },
@@ -1924,10 +1957,10 @@ window.PLATFORM_GENERATED={
             "rawId": "03051358",
             "metrics": {
               "followers": 0,
-              "pnl": 999.25196,
-              "roi": 26.3,
+              "pnl": 1005.71568,
+              "roi": 26.38,
               "mdd": 0,
-              "winRate": 66.98
+              "winRate": 67.39
             },
             "source": "runtime-public"
           },
@@ -1938,10 +1971,10 @@ window.PLATFORM_GENERATED={
             "rawId": "93232637",
             "metrics": {
               "followers": 0,
-              "pnl": 1939.6573120583566,
-              "roi": 75.83,
-              "mdd": 26.53,
-              "winRate": 90
+              "pnl": 1997.1363020583544,
+              "roi": 73.73,
+              "mdd": 21.88,
+              "winRate": 90.47
             },
             "source": "runtime-public"
           },
@@ -1960,16 +1993,16 @@ window.PLATFORM_GENERATED={
             "source": "runtime-public"
           },
           {
-            "name": "Mexctrader-hDMEnK",
+            "name": "44*****9",
             "profileUrl": null,
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "68712170",
+            "rawId": "44348199",
             "metrics": {
               "followers": 0,
-              "pnl": 948.6063,
-              "roi": 7.5,
+              "pnl": 832.0546399999992,
+              "roi": 2.29,
               "mdd": 0,
-              "winRate": 44.77
+              "winRate": 63.63
             },
             "source": "runtime-public"
           },
@@ -1980,24 +2013,24 @@ window.PLATFORM_GENERATED={
             "rawId": "59471206",
             "metrics": {
               "followers": 0,
-              "pnl": 747.91795,
-              "roi": 14.11,
+              "pnl": 768.9745,
+              "roi": 13.87,
               "mdd": 0,
-              "winRate": 77.31
+              "winRate": 77.33
             },
             "source": "runtime-public"
           },
           {
-            "name": "Mexctrader-RAUqa1",
+            "name": "Cryptowinner",
             "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20260626103335668K4uGcgGFkr7lIr.png",
-            "rawId": "40192029",
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "29732429",
             "metrics": {
-              "followers": 0,
-              "pnl": 716.53967,
-              "roi": 14.95,
-              "mdd": 15.42,
-              "winRate": 58.69
+              "followers": 4,
+              "pnl": 752.8764999999999,
+              "roi": 12.98,
+              "mdd": 0,
+              "winRate": 92.3
             },
             "source": "runtime-public"
           },
@@ -2008,10 +2041,24 @@ window.PLATFORM_GENERATED={
             "rawId": "48110648",
             "metrics": {
               "followers": 4,
-              "pnl": 77794.10301,
-              "roi": 3.34,
+              "pnl": 146617.30681,
+              "roi": 5.82,
               "mdd": 0,
-              "winRate": 51.47
+              "winRate": 53.94
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "KriptoChef",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "66236288",
+            "metrics": {
+              "followers": 4,
+              "pnl": 177512.9277,
+              "roi": 39.59,
+              "mdd": 0,
+              "winRate": 40.47
             },
             "source": "runtime-public"
           },
@@ -2022,10 +2069,24 @@ window.PLATFORM_GENERATED={
             "rawId": "91718879",
             "metrics": {
               "followers": 15,
-              "pnl": 9673.8912,
-              "roi": 8.15,
+              "pnl": 9815.7537,
+              "roi": 8.06,
               "mdd": 0,
               "winRate": 54.83
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "DEAN",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "41348997",
+            "metrics": {
+              "followers": 0,
+              "pnl": 8727.8851,
+              "roi": 5.76,
+              "mdd": 0,
+              "winRate": 53
             },
             "source": "runtime-public"
           },
@@ -2044,30 +2105,30 @@ window.PLATFORM_GENERATED={
             "source": "runtime-public"
           },
           {
-            "name": "Mexctrader-XZKoSk",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F202606261033364892epZgfBrIw7s7d.png",
-            "rawId": "68496758",
-            "metrics": {
-              "followers": 0,
-              "pnl": 5265.4313,
-              "roi": 34.14,
-              "mdd": 100,
-              "winRate": 38.57
-            },
-            "source": "runtime-public"
-          },
-          {
             "name": "Mexctrader-5iLfKp",
             "profileUrl": null,
             "avatarUrl": "https://public.mocortech.com/banner/F20260626103336272Y7Q5V54cprXLQS.png",
             "rawId": "56949804",
             "metrics": {
               "followers": 0,
-              "pnl": 3415.69209,
-              "roi": 5.8,
+              "pnl": 3800.08968,
+              "roi": 6.09,
               "mdd": 97.42,
-              "winRate": 50.31
+              "winRate": 51.51
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Mexctrader-XZKoSk",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F202606261033364892epZgfBrIw7s7d.png",
+            "rawId": "68496758",
+            "metrics": {
+              "followers": 0,
+              "pnl": 4429.803100000001,
+              "roi": 21.84,
+              "mdd": 100,
+              "winRate": 34.69
             },
             "source": "runtime-public"
           },
@@ -2078,38 +2139,10 @@ window.PLATFORM_GENERATED={
             "rawId": "22809100",
             "metrics": {
               "followers": 1,
-              "pnl": 4040.4454700000074,
-              "roi": 2.59,
+              "pnl": 3178.5748300000078,
+              "roi": 2.03,
               "mdd": 100,
-              "winRate": 32.21
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Mexctrader-LsLd4Y",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20260626103336202501HZ7VSEDOmpk.png",
-            "rawId": "49982073",
-            "metrics": {
-              "followers": 0,
-              "pnl": 3652,
-              "roi": 21.14,
-              "mdd": 0,
-              "winRate": 100
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "02*****4",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "02955104",
-            "metrics": {
-              "followers": 5,
-              "pnl": 3478.3396,
-              "roi": 36.71,
-              "mdd": 0,
-              "winRate": 100
+              "winRate": 32.05
             },
             "source": "runtime-public"
           },
@@ -2119,11 +2152,11 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://public.mocortech.com/banner/F20260211111154518wZbvdYXm0h2jnL.png",
             "rawId": "41215988",
             "metrics": {
-              "followers": 16,
-              "pnl": 446.41238,
-              "roi": 0.88,
-              "mdd": 1.37,
-              "winRate": 93.02
+              "followers": 17,
+              "pnl": 450.50688,
+              "roi": 0.87,
+              "mdd": 1.2,
+              "winRate": 93.18
             },
             "source": "runtime-public"
           },
@@ -2142,28 +2175,14 @@ window.PLATFORM_GENERATED={
             "source": "runtime-public"
           },
           {
-            "name": "Greed_Ninja",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20260211111351404vcEFUpTHHKP9Vy.png",
-            "rawId": "09233380",
-            "metrics": {
-              "followers": 3,
-              "pnl": 141.5743,
-              "roi": 0.86,
-              "mdd": 39.82,
-              "winRate": 76.19
-            },
-            "source": "runtime-public"
-          },
-          {
             "name": "Trend_Hunter",
             "profileUrl": null,
             "avatarUrl": "https://public.mocortech.com/banner/F202602111112361771aAo4YV9tfsqRv.png",
             "rawId": "07877722",
             "metrics": {
               "followers": 17,
-              "pnl": 110.25673,
-              "roi": 2.21,
+              "pnl": 103.69043,
+              "roi": 2.08,
               "mdd": 3.13,
               "winRate": 33.33
             },
@@ -2176,10 +2195,24 @@ window.PLATFORM_GENERATED={
             "rawId": "05293797",
             "metrics": {
               "followers": 0,
-              "pnl": 68.74006,
-              "roi": 3.76,
+              "pnl": 73.28716,
+              "roi": 3.84,
               "mdd": 8.46,
-              "winRate": 45.65
+              "winRate": 45.83
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "StormFlow",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "62088865",
+            "metrics": {
+              "followers": 0,
+              "pnl": 54.03047,
+              "roi": 12.36,
+              "mdd": 2.82,
+              "winRate": 72.72
             },
             "source": "runtime-public"
           },
@@ -2190,10 +2223,10 @@ window.PLATFORM_GENERATED={
             "rawId": "98904802",
             "metrics": {
               "followers": 0,
-              "pnl": 56.69021,
-              "roi": 12.99,
-              "mdd": 4.66,
-              "winRate": 81.81
+              "pnl": 48.81638,
+              "roi": 10.26,
+              "mdd": 4.49,
+              "winRate": 75
             },
             "source": "runtime-public"
           },
@@ -2204,10 +2237,10 @@ window.PLATFORM_GENERATED={
             "rawId": "90369237",
             "metrics": {
               "followers": 0,
-              "pnl": 56.67405,
-              "roi": 12.99,
+              "pnl": 48.80022,
+              "roi": 10.25,
               "mdd": 4.3,
-              "winRate": 81.81
+              "winRate": 75
             },
             "source": "runtime-public"
           },
@@ -2218,10 +2251,10 @@ window.PLATFORM_GENERATED={
             "rawId": "13718505",
             "metrics": {
               "followers": 0,
-              "pnl": 56.43328,
-              "roi": 12.94,
+              "pnl": 48.6084,
+              "roi": 10.21,
               "mdd": 3.3,
-              "winRate": 81.81
+              "winRate": 75
             },
             "source": "runtime-public"
           },
@@ -2232,10 +2265,10 @@ window.PLATFORM_GENERATED={
             "rawId": "73192565",
             "metrics": {
               "followers": 0,
-              "pnl": 56.26161,
-              "roi": 12.9,
+              "pnl": 48.43762,
+              "roi": 10.18,
               "mdd": 3.76,
-              "winRate": 81.81
+              "winRate": 75
             },
             "source": "runtime-public"
           },
@@ -2246,52 +2279,10 @@ window.PLATFORM_GENERATED={
             "rawId": "59512329",
             "metrics": {
               "followers": 0,
-              "pnl": 56.21467,
-              "roi": 12.88,
-              "mdd": 3.87,
-              "winRate": 81.81
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Momentum Chaser23697515",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "23697515",
-            "metrics": {
-              "followers": 0,
-              "pnl": 55.91945,
-              "roi": 12.82,
-              "mdd": 3.62,
-              "winRate": 81.81
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Momentum Lancer97772701",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "97772701",
-            "metrics": {
-              "followers": 0,
-              "pnl": 55.87181,
-              "roi": 12.81,
-              "mdd": 3.86,
-              "winRate": 81.81
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Momentum Drifter12585271",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "12585271",
-            "metrics": {
-              "followers": 0,
-              "pnl": 55.82964,
-              "roi": 12.8,
-              "mdd": 3.91,
-              "winRate": 81.81
+              "pnl": 48.38979,
+              "roi": 10.17,
+              "mdd": 3.82,
+              "winRate": 75
             },
             "source": "runtime-public"
           },
@@ -2302,24 +2293,52 @@ window.PLATFORM_GENERATED={
             "rawId": "10347080",
             "metrics": {
               "followers": 3,
-              "pnl": 48.41987,
-              "roi": 0.99,
-              "mdd": 1.11,
-              "winRate": 52.94
+              "pnl": 48.18179,
+              "roi": 0.93,
+              "mdd": 0.91,
+              "winRate": 51.35
             },
             "source": "runtime-public"
           },
           {
-            "name": "Echo_Agent",
+            "name": "Momentum Chaser23697515",
             "profileUrl": null,
-            "avatarUrl": "https://public.p2primeglobal.com/banner/F202605251420598863IBdeVNWLADtr7.png",
-            "rawId": "35158194",
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "23697515",
             "metrics": {
-              "followers": 3,
-              "pnl": 45.437,
-              "roi": 0.81,
-              "mdd": 2.1,
-              "winRate": 56.66
+              "followers": 0,
+              "pnl": 48.04562,
+              "roi": 10.1,
+              "mdd": 3.46,
+              "winRate": 75
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Momentum Drifter12585271",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "12585271",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.00565,
+              "roi": 10.09,
+              "mdd": 3.71,
+              "winRate": 75
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Momentum Lancer97772701",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "97772701",
+            "metrics": {
+              "followers": 0,
+              "pnl": 47.98374,
+              "roi": 10.08,
+              "mdd": 3.5,
+              "winRate": 75
             },
             "source": "runtime-public"
           },
@@ -2338,6 +2357,20 @@ window.PLATFORM_GENERATED={
             "source": "runtime-public"
           },
           {
+            "name": "Reversal Reaper01473937",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "01473937",
+            "metrics": {
+              "followers": 0,
+              "pnl": 36.95008,
+              "roi": 1.18,
+              "mdd": 6.02,
+              "winRate": 49.36
+            },
+            "source": "runtime-public"
+          },
+          {
             "name": "Volatility Shadow67034548",
             "profileUrl": null,
             "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
@@ -2348,20 +2381,6 @@ window.PLATFORM_GENERATED={
               "roi": 9.89,
               "mdd": 4.5,
               "winRate": 81.81
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "StormFlow",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "62088865",
-            "metrics": {
-              "followers": 0,
-              "pnl": 29.1122,
-              "roi": 8.14,
-              "mdd": 2.82,
-              "winRate": 66.66
             },
             "source": "runtime-public"
           },
@@ -2380,30 +2399,30 @@ window.PLATFORM_GENERATED={
             "source": "runtime-public"
           },
           {
+            "name": "Echo_Agent",
+            "profileUrl": null,
+            "avatarUrl": "https://public.p2primeglobal.com/banner/F202605251420598863IBdeVNWLADtr7.png",
+            "rawId": "35158194",
+            "metrics": {
+              "followers": 3,
+              "pnl": 28.686,
+              "roi": 0.47,
+              "mdd": 1.71,
+              "winRate": 56.92
+            },
+            "source": "runtime-public"
+          },
+          {
             "name": "Ai_Grid",
             "profileUrl": null,
             "avatarUrl": "https://public.mocortech.com/banner/F20260211110941473omY0ELjcSOazXf.png",
             "rawId": "23813526",
             "metrics": {
               "followers": 1,
-              "pnl": 24.6551,
-              "roi": 0.85,
-              "mdd": 2.72,
-              "winRate": 49.23
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Reversal Reaper01473937",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "01473937",
-            "metrics": {
-              "followers": 0,
-              "pnl": 16.49969,
-              "roi": 0.55,
-              "mdd": 6.02,
-              "winRate": 46.66
+              "pnl": 25.5921,
+              "roi": 0.8,
+              "mdd": 2.73,
+              "winRate": 47.82
             },
             "source": "runtime-public"
           },
@@ -2414,24 +2433,10 @@ window.PLATFORM_GENERATED={
             "rawId": "24829616",
             "metrics": {
               "followers": 0,
-              "pnl": 14.45781,
-              "roi": 4.55,
-              "mdd": 2.05,
-              "winRate": 50
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "Asymmetric Harvester",
-            "profileUrl": null,
-            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
-            "rawId": "95314787",
-            "metrics": {
-              "followers": 0,
-              "pnl": 10.535,
-              "roi": 8.79,
-              "mdd": 0,
-              "winRate": 100
+              "pnl": 10.69899,
+              "roi": 2.99,
+              "mdd": 3.63,
+              "winRate": 44.44
             },
             "source": "runtime-public"
           },
@@ -2442,10 +2447,10 @@ window.PLATFORM_GENERATED={
             "rawId": "62089098",
             "metrics": {
               "followers": 0,
-              "pnl": 10.22621,
-              "roi": 0.85,
-              "mdd": 6.63,
-              "winRate": 36.66
+              "pnl": 9.95759,
+              "roi": 0.75,
+              "mdd": 7.63,
+              "winRate": 36.36
             },
             "source": "runtime-public"
           },
@@ -2456,17 +2461,59 @@ window.PLATFORM_GENERATED={
             "rawId": "16307497",
             "metrics": {
               "followers": 0,
-              "pnl": 7.531,
-              "roi": 0.67,
+              "pnl": 9.877,
+              "roi": 0.85,
               "mdd": 1.96,
-              "winRate": 42.85
+              "winRate": 44.82
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Reversal Scythe90360460",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "90360460",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.731,
+              "roi": 0.84,
+              "mdd": 1.84,
+              "winRate": 44.82
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "ReversalReaper02605038",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "02605038",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.562,
+              "roi": 0.83,
+              "mdd": 1.81,
+              "winRate": 44.82
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Reversal Reaper54567879",
+            "profileUrl": null,
+            "avatarUrl": "https://public.mocortech.com/banner/F20241129180903897wAEfT8y5WLfF2J.png",
+            "rawId": "54567879",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.544,
+              "roi": 0.83,
+              "mdd": 1.93,
+              "winRate": 44.82
             },
             "source": "runtime-public"
           }
         ],
         "title": "mexc copy",
         "sourceUrl": "https://www.mexc.com/en-GB/futures/copyTrade/leaderRank",
-        "generatedAt": "2026-12-05T20:31:55.725Z",
+        "generatedAt": "2026-12-06T07:37:52.431Z",
         "apiSources": [
           "https://www.mexc.com/api/platform/futures/copyFutures/api/v1/traders/v2?orderBy=COMPREHENSIVE&intervalType=SEVEN_DAYS&page=1&limit=20",
           "https://www.mexc.com/api/platform/futures/copyFutures/api/v1/traders/top/v2?limit=10"
@@ -2475,7 +2522,7 @@ window.PLATFORM_GENERATED={
         "avatarUsers": 80,
         "profileUsers": 0,
         "errors": [
-          "SyntaxError: Unexpected token ')', \")]}'\n[[\"5v\"... is not valid JSON",
+          "SyntaxError: Unexpected token ')', \")]}'\n[[\"HJ\"... is not valid JSON",
           "SyntaxError: Unexpected end of JSON input",
           "SyntaxError: Unexpected end of JSON input",
           "SyntaxError: Unexpected end of JSON input",
@@ -2494,26 +2541,11 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-11-16/0218c2e6-6afd-4cb5-83a0-97a3856f6038.jpeg",
             "rawId": "596526728",
             "metrics": {
-              "aum": 21023.48,
-              "pnl": 4811.88,
-              "roi": 21.8,
+              "aum": 3634.29,
+              "pnl": 10190.69,
+              "roi": 45.78,
               "mdd": 100,
-              "winRate": 59.46
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "20000U来玩复利",
-            "profileUrl": null,
-            "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-11-07/24eda91e-6582-4cac-ae02-c48cfe34fced.jpeg",
-            "rawId": "552052916",
-            "metrics": {
-              "aum": 22479.79,
-              "pnl": 1147.02,
-              "roi": 6.43,
-              "mdd": 53.53,
-              "winRate": 90.91
+              "winRate": 60.53
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -2524,101 +2556,26 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2025-03/85a021ddd045430496aaef55196174c8.jpeg",
             "rawId": "414884272",
             "metrics": {
-              "aum": 10727.2,
-              "pnl": 2684.18,
-              "roi": 134.72,
+              "aum": 11489.31,
+              "pnl": 2772.51,
+              "roi": 139.15,
               "mdd": 60.52,
-              "winRate": 93.75
+              "winRate": 94.12
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
           },
           {
-            "name": "652****@qq.com",
+            "name": "20000U来玩复利",
             "profileUrl": null,
-            "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-11-24/b5e59d34-fa39-4fe9-902b-28f29230ef2c.jpeg",
-            "rawId": "451313754",
+            "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-11-07/24eda91e-6582-4cac-ae02-c48cfe34fced.jpeg",
+            "rawId": "552052916",
             "metrics": {
-              "aum": 2840.32,
-              "pnl": 864.69,
-              "roi": 71.48,
-              "mdd": 68.07,
-              "winRate": 96.15
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "搞到钱就开心",
-            "profileUrl": null,
-            "avatarUrl": "https://download.hbfile.net/hbg/img/202507111806/c3f9ae8e380948c79e95f87e9f9ea64e/4614a1a930c4026f3b7d0775cc667e2e.png",
-            "rawId": "507764302",
-            "metrics": {
-              "aum": 6781.04,
-              "pnl": 373.77,
-              "roi": 12.36,
-              "mdd": 11.23,
-              "winRate": 60
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "188****76",
-            "profileUrl": null,
-            "avatarUrl": "https://download.hbfile.net/hbg/img/202507111806/c3f9ae8e380948c79e95f87e9f9ea64e/4614a1a930c4026f3b7d0775cc667e2e.png",
-            "rawId": "492620383",
-            "metrics": {
-              "aum": 869.06,
-              "pnl": 665.53,
-              "roi": 134.43,
-              "mdd": 99.99,
-              "winRate": 55.56
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "905****@qq.com",
-            "profileUrl": null,
-            "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-12-03/2ff2b7e1-02a3-47ad-8c97-c19bf7bc34c2.jpeg",
-            "rawId": "421249635",
-            "metrics": {
-              "aum": 438.7,
-              "pnl": 81.71,
-              "roi": 13.12,
-              "mdd": 2.8,
-              "winRate": 92.45
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "lunan",
-            "profileUrl": null,
-            "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-12-03/4d59bc67-7b12-4c36-ba30-14fee4b80a6c.png",
-            "rawId": "596657666",
-            "metrics": {
-              "aum": 332.25,
-              "pnl": 22.94,
-              "roi": 7.41,
-              "mdd": 0,
-              "winRate": 100
-            },
-            "source": "runtime-public",
-            "avatarSource": "official-rendered-card"
-          },
-          {
-            "name": "Narasimha",
-            "profileUrl": null,
-            "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-08-09/23c35355-458c-47b5-87c4-64d06fe463ec.png",
-            "rawId": "274991347",
-            "metrics": {
-              "aum": 2283.75,
-              "pnl": 233.3,
-              "roi": 10.12,
-              "mdd": 28.83,
-              "winRate": 66.67
+              "aum": 22752.02,
+              "pnl": 1257.74,
+              "roi": 7.05,
+              "mdd": 53.53,
+              "winRate": 90.91
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -2629,11 +2586,100 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-12-03/05ed4739-28f0-4a93-bb95-fb73ff1a967c.png",
             "rawId": "476071245",
             "metrics": {
-              "aum": 234.71,
-              "pnl": 183.58,
-              "roi": 366.3,
-              "mdd": 43.92,
-              "winRate": 72.16
+              "aum": 241.25,
+              "pnl": 173.89,
+              "roi": 173.48,
+              "mdd": 0,
+              "winRate": 72.73
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "652****@qq.com",
+            "profileUrl": null,
+            "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-11-24/b5e59d34-fa39-4fe9-902b-28f29230ef2c.jpeg",
+            "rawId": "451313754",
+            "metrics": {
+              "aum": 2901.97,
+              "pnl": 904.79,
+              "roi": 111.75,
+              "mdd": 68.07,
+              "winRate": 96.15
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "188****76",
+            "profileUrl": null,
+            "avatarUrl": "https://download.hbfile.net/hbg/img/202507111806/c3f9ae8e380948c79e95f87e9f9ea64e/4614a1a930c4026f3b7d0775cc667e2e.png",
+            "rawId": "492620383",
+            "metrics": {
+              "aum": 1140.52,
+              "pnl": 976.62,
+              "roi": 195.32,
+              "mdd": 99.99,
+              "winRate": 55.56
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "搞到钱就开心",
+            "profileUrl": null,
+            "avatarUrl": "https://download.hbfile.net/hbg/img/202507111806/c3f9ae8e380948c79e95f87e9f9ea64e/4614a1a930c4026f3b7d0775cc667e2e.png",
+            "rawId": "507764302",
+            "metrics": {
+              "aum": 6771.04,
+              "pnl": 373.77,
+              "roi": 12.36,
+              "mdd": 11.23,
+              "winRate": 60
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "lunan",
+            "profileUrl": null,
+            "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-12-03/4d59bc67-7b12-4c36-ba30-14fee4b80a6c.png",
+            "rawId": "596657666",
+            "metrics": {
+              "aum": 326.24,
+              "pnl": 20.72,
+              "roi": 6.7,
+              "mdd": 0.67,
+              "winRate": 100
+            },
+            "source": "runtime-public",
+            "avatarSource": "official-rendered-card"
+          },
+          {
+            "name": "一燃",
+            "profileUrl": null,
+            "avatarUrl": null,
+            "rawId": "595111213",
+            "metrics": {
+              "aum": 587.31,
+              "pnl": 35.49,
+              "roi": 11.83,
+              "mdd": 0,
+              "winRate": 100
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Narasimha",
+            "profileUrl": null,
+            "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-08-09/23c35355-458c-47b5-87c4-64d06fe463ec.png",
+            "rawId": "274991347",
+            "metrics": {
+              "aum": 2287.06,
+              "pnl": 230.96,
+              "roi": 10.02,
+              "mdd": 28.83,
+              "winRate": 66.67
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -2644,10 +2690,10 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://download.hbfile.net/hbg/img/202507111806/c3f9ae8e380948c79e95f87e9f9ea64e/4614a1a930c4026f3b7d0775cc667e2e.png",
             "rawId": "560729803",
             "metrics": {
-              "aum": 1238.83,
-              "pnl": 183.2,
-              "roi": 147.21,
-              "mdd": 45.23,
+              "aum": 1213.31,
+              "pnl": 188.12,
+              "roi": 151.17,
+              "mdd": 43.95,
               "winRate": 42.86
             },
             "source": "runtime-public",
@@ -2659,11 +2705,11 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://d1x7dwosqaosdj.cloudfront.net/images/2026-06-02/e4c81a6e-0cd7-4ea1-8adf-a1a41f7b39f6.jpeg",
             "rawId": "430555033",
             "metrics": {
-              "aum": 125.23,
-              "pnl": 406.33,
-              "roi": 250.78,
+              "aum": 148.79,
+              "pnl": 421.85,
+              "roi": 260.36,
               "mdd": 100,
-              "winRate": 25
+              "winRate": 27.12
             },
             "source": "runtime-public",
             "avatarSource": "official-rendered-card"
@@ -2674,9 +2720,9 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://download.hbfile.net/hbg/img/202507111806/c3f9ae8e380948c79e95f87e9f9ea64e/4614a1a930c4026f3b7d0775cc667e2e.png",
             "rawId": "429744150",
             "metrics": {
-              "aum": 6025.8,
-              "pnl": 2859.11,
-              "roi": 93.73,
+              "aum": 5957.64,
+              "pnl": 2840.44,
+              "roi": 93.12,
               "mdd": 11.1,
               "winRate": 81.82
             },
@@ -2686,13 +2732,13 @@ window.PLATFORM_GENERATED={
         ],
         "title": "htx copy",
         "sourceUrl": "https://futures.htx.com/zh-cn/copytrading/futures",
-        "generatedAt": "2026-12-05T20:31:55.725Z",
+        "generatedAt": "2026-12-06T07:37:52.431Z",
         "apiSources": [
           "https://www.htx.com/-/x/hbg/v1/futures/copytrading/new-rank?rankType=0&pageNo=1&pageSize=12&timeDimension=1",
           "https://www.htx.com/-/x/hbg/v1/futures/copytrading/rank/daily-featured"
         ],
         "domAvatarHints": 15,
-        "avatarUsers": 13,
+        "avatarUsers": 12,
         "profileUsers": 0,
         "errors": [],
         "percentNormalized": true,
@@ -2708,8 +2754,8 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://assets.staticimg.com/kc-v2-config/avatar/6abcad72b671b2000151241c_wEGhCnPaWM.jpg",
             "rawId": null,
             "metrics": {
-              "pnl": 18037.11856603,
-              "followerPnl": -5050.0883041343
+              "pnl": 16660.85332992,
+              "followerPnl": -6380.9961609602
             },
             "source": "runtime-public"
           },
@@ -2720,7 +2766,7 @@ window.PLATFORM_GENERATED={
             "rawId": null,
             "metrics": {
               "pnl": 1411.0341156076,
-              "followerPnl": 536.79368947
+              "followerPnl": 536.793689462
             },
             "source": "runtime-public"
           },
@@ -2730,8 +2776,8 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://assets.staticimg.com/kc-v2-config/avatar/6968924a6ffcd300015ad6bd_lUIcwBku.png",
             "rawId": null,
             "metrics": {
-              "pnl": 1197.5170566919,
-              "followerPnl": 0
+              "pnl": 1289.5977325839,
+              "followerPnl": 0.1021238262
             },
             "source": "runtime-public"
           },
@@ -2752,8 +2798,19 @@ window.PLATFORM_GENERATED={
             "avatarUrl": "https://assets.staticimg.com/kc-v2-config/avatar/6ae3527acc0b3a000162cfc2_RwBYCJsus.png",
             "rawId": null,
             "metrics": {
-              "pnl": 830.31619911,
+              "pnl": 831.47719911,
               "followerPnl": 0
+            },
+            "source": "runtime-public"
+          },
+          {
+            "name": "Bitstitch",
+            "profileUrl": null,
+            "avatarUrl": "https://assets.staticimg.com/kc-v2-config/avatar/696891376ffcd300015ad6a0_mGwODBV.png",
+            "rawId": null,
+            "metrics": {
+              "pnl": 826.0689905068,
+              "followerPnl": 70.1242105327
             },
             "source": "runtime-public"
           },
@@ -2769,24 +2826,13 @@ window.PLATFORM_GENERATED={
             "source": "runtime-public"
           },
           {
-            "name": "Bitstitch",
-            "profileUrl": null,
-            "avatarUrl": "https://assets.staticimg.com/kc-v2-config/avatar/696891376ffcd300015ad6a0_mGwODBV.png",
-            "rawId": null,
-            "metrics": {
-              "pnl": 815.7866897668,
-              "followerPnl": 68.6799009507
-            },
-            "source": "runtime-public"
-          },
-          {
             "name": "glo***@flashdot.com",
             "profileUrl": null,
             "avatarUrl": "https://assets.staticimg.com/kc-v2-config/avatar/696891f8f1fc7900014856e1_ZFxAAqIHi.png",
             "rawId": null,
             "metrics": {
-              "pnl": 789.01732952,
-              "followerPnl": -36.942838272
+              "pnl": 786.05504281,
+              "followerPnl": -37.344012092
             },
             "source": "runtime-public"
           },
@@ -2797,17 +2843,6 @@ window.PLATFORM_GENERATED={
             "rawId": null,
             "metrics": {
               "pnl": 593.53378072,
-              "followerPnl": 0
-            },
-            "source": "runtime-public"
-          },
-          {
-            "name": "DAYTRADER_2027",
-            "profileUrl": null,
-            "avatarUrl": "https://assets.staticimg.com/kc-v2-config/avatar/6afcb3be4a8f8800011560f5_ryVzKU.JPEG",
-            "rawId": null,
-            "metrics": {
-              "pnl": 558.3414008198,
               "followerPnl": 0
             },
             "source": "runtime-public"
@@ -2833,11 +2868,22 @@ window.PLATFORM_GENERATED={
               "followerPnl": 0
             },
             "source": "runtime-public"
+          },
+          {
+            "name": "cryp7oYakuza",
+            "profileUrl": null,
+            "avatarUrl": "https://assets.staticimg.com/kc-v2-config/avatar/6a8c43ab043b6a0001b63676_trXmH.jpg",
+            "rawId": null,
+            "metrics": {
+              "pnl": 469.2055366912,
+              "followerPnl": 0
+            },
+            "source": "runtime-public"
           }
         ],
         "title": "kucoin copy",
         "sourceUrl": "https://www.kucoin.com/copy-trading",
-        "generatedAt": "2026-12-05T20:31:55.725Z",
+        "generatedAt": "2026-12-06T07:37:52.431Z",
         "apiSources": [
           "https://www.kucoin.com/_api/ct-copy-trade/v1/copyTrading/leaderboard/query?lang=en_US"
         ],
@@ -2850,18 +2896,18 @@ window.PLATFORM_GENERATED={
   },
   "diagnostics": {
     "binance:copy": {
-      "at": "2026-12-05T20:31:55.725Z",
-      "found": 40,
+      "at": "2026-12-06T07:37:52.431Z",
+      "found": 43,
       "apiSources": [
         "https://www.binance.com/bapi/futures/v1/friendly/future/spot-copy-trade/common/recommend-lead-item"
       ],
       "domAvatarHints": 16,
-      "avatarUsers": 40,
+      "avatarUsers": 43,
       "profileUsers": 0,
-      "error": "Error: response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is | Error: response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is | Error: response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is"
+      "error": "Error: response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is | Error: response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is"
     },
     "bitget:copy": {
-      "at": "2026-12-05T20:31:55.725Z",
+      "at": "2026-12-06T07:37:52.431Z",
       "found": 20,
       "apiSources": [
         "https://www.bitget.com/v1/trigger/trace/public/traderRankingList"
@@ -2872,7 +2918,7 @@ window.PLATFORM_GENERATED={
       "error": null
     },
     "bybit:copy": {
-      "at": "2026-12-05T20:31:55.725Z",
+      "at": "2026-12-06T07:37:52.431Z",
       "found": 0,
       "apiSources": [],
       "domAvatarHints": 0,
@@ -2881,7 +2927,7 @@ window.PLATFORM_GENERATED={
       "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.bybit.com/copyTrade/tradeLink\nCall log:\n  - navigating to \"https://www.bybit.com/copyTrade/tradeLink\", waiting until \"domcontentloaded\"\n | dom: locator.evaluateAll: Execution context was destroyed, most likely because of a navigation"
     },
     "bybit:trader": {
-      "at": "2026-12-05T20:31:55.725Z",
+      "at": "2026-12-06T07:37:52.431Z",
       "found": 0,
       "apiSources": [],
       "domAvatarHints": 0,
@@ -2890,7 +2936,7 @@ window.PLATFORM_GENERATED={
       "error": "Error: page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.bybit.com/en/leaderboard\nCall log:\n  - navigating to \"https://www.bybit.com/en/leaderboard\", waiting until \"domcontentloaded\"\n | dom: locator.evaluateAll: Execution context was destroyed, most likely because of a navigation"
     },
     "gate:copy": {
-      "at": "2026-12-05T20:31:55.725Z",
+      "at": "2026-12-06T07:37:52.431Z",
       "found": 0,
       "apiSources": [],
       "domAvatarHints": 0,
@@ -2899,7 +2945,7 @@ window.PLATFORM_GENERATED={
       "error": null
     },
     "mexc:copy": {
-      "at": "2026-12-05T20:31:55.725Z",
+      "at": "2026-12-06T07:37:52.431Z",
       "found": 80,
       "apiSources": [
         "https://www.mexc.com/api/platform/futures/copyFutures/api/v1/traders/v2?orderBy=COMPREHENSIVE&intervalType=SEVEN_DAYS&page=1&limit=20",
@@ -2908,22 +2954,22 @@ window.PLATFORM_GENERATED={
       "domAvatarHints": 20,
       "avatarUsers": 80,
       "profileUsers": 0,
-      "error": "SyntaxError: Unexpected token ')', \")]}'\n[[\"5v\"... is not valid JSON | SyntaxError: Unexpected end of JSON input | SyntaxError: Unexpected end of JSON input | SyntaxError: Unexpected end of JSON input | SyntaxError: Unexpected end of JSON input"
+      "error": "SyntaxError: Unexpected token ')', \")]}'\n[[\"HJ\"... is not valid JSON | SyntaxError: Unexpected end of JSON input | SyntaxError: Unexpected end of JSON input | SyntaxError: Unexpected end of JSON input | SyntaxError: Unexpected end of JSON input"
     },
     "htx:copy": {
-      "at": "2026-12-05T20:31:55.725Z",
+      "at": "2026-12-06T07:37:52.431Z",
       "found": 13,
       "apiSources": [
         "https://www.htx.com/-/x/hbg/v1/futures/copytrading/new-rank?rankType=0&pageNo=1&pageSize=12&timeDimension=1",
         "https://www.htx.com/-/x/hbg/v1/futures/copytrading/rank/daily-featured"
       ],
       "domAvatarHints": 15,
-      "avatarUsers": 13,
+      "avatarUsers": 12,
       "profileUsers": 0,
       "error": null
     },
     "kucoin:copy": {
-      "at": "2026-12-05T20:31:55.725Z",
+      "at": "2026-12-06T07:37:52.431Z",
       "found": 12,
       "apiSources": [
         "https://www.kucoin.com/_api/ct-copy-trade/v1/copyTrading/leaderboard/query?lang=en_US"
@@ -2934,7 +2980,7 @@ window.PLATFORM_GENERATED={
       "error": null
     },
     "crypto:trader": {
-      "at": "2026-12-05T20:31:55.725Z",
+      "at": "2026-12-06T07:37:52.431Z",
       "found": 0,
       "apiSources": [],
       "domAvatarHints": 0,
@@ -2943,14 +2989,14 @@ window.PLATFORM_GENERATED={
       "error": null
     },
     "binance:trader": {
-      "at": "2026-12-05T20:33:43.737Z",
+      "at": "2026-12-06T07:39:39.131Z",
       "found": 25,
       "error": null,
       "source": "official-web3-public-endpoint"
     }
   },
   "history": {
-    "updatedAt": "2026-12-05T20:33:43.737Z",
+    "updatedAt": "2026-12-06T07:39:39.131Z",
     "series": {
       "binance:copy:cz_love_broccoli714_and_mubarak": {
         "name": "CZ love Broccoli714 and Mubarak",
@@ -8453,17 +8499,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-10-12T15:31:21.494Z",
-            "metrics": {
-              "aum": 159120.08326784,
-              "days": 629,
-              "pnl": -358.10108847,
-              "roi": -11.52488616,
-              "mdd": 54.74955,
-              "sharpe": 0.36971145
-            }
-          },
-          {
             "at": "2026-10-13T00:44:45.681Z",
             "metrics": {
               "aum": 150707.17537919,
@@ -10104,6 +10139,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 93169.43876156,
               "sharpe": -0.09438001
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 78247.44870173,
+              "days": 684,
+              "pnl": -48.50729475,
+              "roi": -1.82645133,
+              "mdd": 2.9240741,
+              "followerPnl": 93999.92563525,
+              "sharpe": -0.10191127
+            }
           }
         ],
         "daily": [
@@ -11417,6 +11464,18 @@ window.PLATFORM_GENERATED={
               "mdd": 2.5019622,
               "followerPnl": 93169.43876156,
               "sharpe": -0.09438001
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 78247.44870173,
+              "days": 684,
+              "pnl": -48.50729475,
+              "roi": -1.82645133,
+              "mdd": 2.9240741,
+              "followerPnl": 93999.92563525,
+              "sharpe": -0.10191127
             }
           }
         ]
@@ -12920,17 +12979,6 @@ window.PLATFORM_GENERATED={
         "platform": "binance",
         "mode": "copy",
         "raw": [
-          {
-            "at": "2026-10-12T15:31:21.494Z",
-            "metrics": {
-              "aum": 45567.27766905,
-              "days": 396,
-              "pnl": 5662.64903851,
-              "roi": 46.83249375,
-              "mdd": 12.775858,
-              "sharpe": 0.25321338
-            }
-          },
           {
             "at": "2026-10-13T00:44:45.681Z",
             "metrics": {
@@ -14571,6 +14619,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 17821.00367217,
               "sharpe": 0.2095044
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 20636.12619519,
+              "days": 451,
+              "pnl": -4874.54826328,
+              "roi": -34.89273006,
+              "mdd": 33.005205,
+              "followerPnl": 18050.86982985,
+              "sharpe": 0.20540824
+            }
           }
         ],
         "daily": [
@@ -15884,6 +15944,18 @@ window.PLATFORM_GENERATED={
               "mdd": 36.13153,
               "followerPnl": 17821.00367217,
               "sharpe": 0.2095044
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 20636.12619519,
+              "days": 451,
+              "pnl": -4874.54826328,
+              "roi": -34.89273006,
+              "mdd": 33.005205,
+              "followerPnl": 18050.86982985,
+              "sharpe": 0.20540824
             }
           }
         ]
@@ -17387,17 +17459,6 @@ window.PLATFORM_GENERATED={
         "platform": "binance",
         "mode": "copy",
         "raw": [
-          {
-            "at": "2026-10-12T15:31:21.494Z",
-            "metrics": {
-              "aum": 640816.3542631,
-              "days": 797,
-              "pnl": 35961.40889374,
-              "roi": 18.15218411,
-              "mdd": 12.988951,
-              "sharpe": -0.82825381
-            }
-          },
           {
             "at": "2026-10-13T00:44:45.681Z",
             "metrics": {
@@ -19039,6 +19100,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -584774.35472297,
               "sharpe": -1.58012723
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 307671.3810521,
+              "days": 852,
+              "pnl": -74189.89409399,
+              "roi": -37.6990283,
+              "mdd": 38.218898,
+              "followerPnl": -582877.47866769,
+              "sharpe": -1.60832458
+            }
           }
         ],
         "daily": [
@@ -20353,6 +20426,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -584774.35472297,
               "sharpe": -1.58012723
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 307671.3810521,
+              "days": 852,
+              "pnl": -74189.89409399,
+              "roi": -37.6990283,
+              "mdd": 38.218898,
+              "followerPnl": -582877.47866769,
+              "sharpe": -1.60832458
+            }
           }
         ]
       },
@@ -20361,17 +20446,6 @@ window.PLATFORM_GENERATED={
         "platform": "binance",
         "mode": "copy",
         "raw": [
-          {
-            "at": "2026-10-12T15:31:21.494Z",
-            "metrics": {
-              "aum": 1154332.13823336,
-              "days": 811,
-              "pnl": 2940.65285262,
-              "roi": 3.48221299,
-              "mdd": 5.06497,
-              "sharpe": 0.44116312
-            }
-          },
           {
             "at": "2026-10-13T00:44:45.681Z",
             "metrics": {
@@ -22013,6 +22087,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -293211.71176075,
               "sharpe": -1.14182602
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 676864.53831321,
+              "days": 866,
+              "pnl": -21455.9588402,
+              "roi": -26.07103655,
+              "mdd": 27.532021,
+              "followerPnl": -275839.22882738,
+              "sharpe": -1.13729086
+            }
           }
         ],
         "daily": [
@@ -23327,6 +23413,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -293211.71176075,
               "sharpe": -1.14182602
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 676864.53831321,
+              "days": 866,
+              "pnl": -21455.9588402,
+              "roi": -26.07103655,
+              "mdd": 27.532021,
+              "followerPnl": -275839.22882738,
+              "sharpe": -1.13729086
+            }
           }
         ]
       },
@@ -23335,17 +23433,6 @@ window.PLATFORM_GENERATED={
         "platform": "binance",
         "mode": "copy",
         "raw": [
-          {
-            "at": "2026-10-12T15:31:21.494Z",
-            "metrics": {
-              "aum": 2176559.36519453,
-              "days": 657,
-              "pnl": 56095.85747699,
-              "roi": 5.55461982,
-              "mdd": 8.1500817,
-              "sharpe": -0.32131735
-            }
-          },
           {
             "at": "2026-10-13T00:44:45.681Z",
             "metrics": {
@@ -24987,6 +25074,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -436701.39318799,
               "sharpe": -1.5992597
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1258226.11460471,
+              "days": 712,
+              "pnl": -284140.63889599,
+              "roi": -29.80574444,
+              "mdd": 31.014115,
+              "followerPnl": -423286.57522902,
+              "sharpe": -1.5970757
+            }
           }
         ],
         "daily": [
@@ -26301,6 +26400,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -436701.39318799,
               "sharpe": -1.5992597
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1258226.11460471,
+              "days": 712,
+              "pnl": -284140.63889599,
+              "roi": -29.80574444,
+              "mdd": 31.014115,
+              "followerPnl": -423286.57522902,
+              "sharpe": -1.5970757
+            }
           }
         ]
       },
@@ -26384,17 +26495,6 @@ window.PLATFORM_GENERATED={
         "platform": "binance",
         "mode": "trader",
         "raw": [
-          {
-            "at": "2026-10-13T00:44:45.681Z",
-            "metrics": {
-              "pnl": 288366.74901794,
-              "roi": 0.59710163,
-              "winRate": 0.7048,
-              "volume": 1346767.73645166,
-              "trades": 2551,
-              "assets": 146.0726634
-            }
-          },
           {
             "at": "2026-10-13T14:16:23.435Z",
             "metrics": {
@@ -27923,6 +28023,17 @@ window.PLATFORM_GENERATED={
               "trades": 704,
               "assets": 55.81815211
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 47543.00586328,
+              "roi": 0.51954529,
+              "winRate": 0.6386,
+              "volume": 239974.85486593,
+              "trades": 660,
+              "assets": 55.81815211
+            }
           }
         ],
         "daily": [
@@ -29188,6 +29299,17 @@ window.PLATFORM_GENERATED={
               "winRate": 0.6381,
               "volume": 261246.11835785,
               "trades": 704,
+              "assets": 55.81815211
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 47543.00586328,
+              "roi": 0.51954529,
+              "winRate": 0.6386,
+              "volume": 239974.85486593,
+              "trades": 660,
               "assets": 55.81815211
             }
           }
@@ -32330,17 +32452,6 @@ window.PLATFORM_GENERATED={
         "mode": "trader",
         "raw": [
           {
-            "at": "2026-10-13T00:44:45.681Z",
-            "metrics": {
-              "pnl": 252683.94856255,
-              "roi": 0.07319461,
-              "winRate": 0.4225,
-              "volume": 7413586.91063426,
-              "trades": 20818,
-              "assets": 89.34848499
-            }
-          },
-          {
             "at": "2026-10-13T14:16:23.435Z",
             "metrics": {
               "pnl": 255632.05625057,
@@ -33868,6 +33979,17 @@ window.PLATFORM_GENERATED={
               "trades": 9761,
               "assets": 55.63326193
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 103564.60013341,
+              "roi": 0.08288792,
+              "winRate": 0.4164,
+              "volume": 2716946.76325089,
+              "trades": 9538,
+              "assets": 54.56332325
+            }
           }
         ],
         "daily": [
@@ -35134,6 +35256,17 @@ window.PLATFORM_GENERATED={
               "volume": 2799561.64001996,
               "trades": 9761,
               "assets": 55.63326193
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 103564.60013341,
+              "roi": 0.08288792,
+              "winRate": 0.4164,
+              "volume": 2716946.76325089,
+              "trades": 9538,
+              "assets": 54.56332325
             }
           }
         ]
@@ -48818,17 +48951,6 @@ window.PLATFORM_GENERATED={
         "mode": "trader",
         "raw": [
           {
-            "at": "2026-10-03T16:21:27.779Z",
-            "metrics": {
-              "pnl": 212615.80459777,
-              "roi": 0.53203074,
-              "winRate": 0.6761,
-              "volume": 1189289.53789495,
-              "trades": 2532,
-              "assets": 27.67631354
-            }
-          },
-          {
             "at": "2026-10-03T21:20:22.980Z",
             "metrics": {
               "pnl": 214018.65754544,
@@ -50356,6 +50478,17 @@ window.PLATFORM_GENERATED={
               "trades": 1188,
               "assets": 38.93922514
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 67060.39644152,
+              "roi": 0.57611139,
+              "winRate": 0.5845,
+              "volume": 334547.14164758,
+              "trades": 1113,
+              "assets": 38.1522132
+            }
           }
         ],
         "daily": [
@@ -51282,6 +51415,17 @@ window.PLATFORM_GENERATED={
               "trades": 1188,
               "assets": 38.93922514
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 67060.39644152,
+              "roi": 0.57611139,
+              "winRate": 0.5845,
+              "volume": 334547.14164758,
+              "trades": 1113,
+              "assets": 38.1522132
+            }
           }
         ]
       },
@@ -51290,17 +51434,6 @@ window.PLATFORM_GENERATED={
         "platform": "binance",
         "mode": "trader",
         "raw": [
-          {
-            "at": "2026-10-13T00:44:45.681Z",
-            "metrics": {
-              "pnl": 149517.84294716,
-              "roi": 0.19185754,
-              "winRate": 0.4541,
-              "volume": 1722622.46153454,
-              "trades": 4940,
-              "assets": 80.30860605
-            }
-          },
           {
             "at": "2026-10-13T14:16:23.435Z",
             "metrics": {
@@ -52829,6 +52962,17 @@ window.PLATFORM_GENERATED={
               "trades": 2463,
               "assets": 23.16504952
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 41792.81230805,
+              "roi": 0.11967279,
+              "winRate": 0.5009,
+              "volume": 761342.64523714,
+              "trades": 2322,
+              "assets": 22.53557362
+            }
           }
         ],
         "daily": [
@@ -53798,6 +53942,17 @@ window.PLATFORM_GENERATED={
               "volume": 824483.45815049,
               "trades": 2463,
               "assets": 23.16504952
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 41792.81230805,
+              "roi": 0.11967279,
+              "winRate": 0.5009,
+              "volume": 761342.64523714,
+              "trades": 2322,
+              "assets": 22.53557362
             }
           }
         ]
@@ -55221,14 +55376,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-10-10T21:48:15.909Z",
-            "metrics": {
-              "aum": 0.27,
-              "pnl": 13259.69,
-              "roi": 10.53
-            }
-          },
-          {
             "at": "2026-10-11T05:51:50.231Z",
             "metrics": {
               "aum": 0.27,
@@ -56339,6 +56486,14 @@ window.PLATFORM_GENERATED={
               "pnl": 118130.05,
               "roi": 69.63
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 317.69,
+              "pnl": 117073.55,
+              "roi": 68.87
+            }
           }
         ],
         "daily": [
@@ -56980,6 +57135,14 @@ window.PLATFORM_GENERATED={
               "aum": 542.95,
               "pnl": 118130.05,
               "roi": 69.63
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 317.69,
+              "pnl": 117073.55,
+              "roi": 68.87
             }
           }
         ]
@@ -60713,6 +60876,14 @@ window.PLATFORM_GENERATED={
               "pnl": 42052.72,
               "roi": 25.89
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 24730.38,
+              "pnl": 42052.72,
+              "roi": 25.89
+            }
           }
         ],
         "daily": [
@@ -61152,6 +61323,14 @@ window.PLATFORM_GENERATED={
             "at": "2026-12-05T20:33:43.737Z",
             "metrics": {
               "aum": 22928.3,
+              "pnl": 42052.72,
+              "roi": 25.89
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 24730.38,
               "pnl": 42052.72,
               "roi": 25.89
             }
@@ -82376,6 +82555,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 92.85
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 8,
+              "pnl": 8576.0037,
+              "roi": 98.72,
+              "mdd": 0,
+              "winRate": 92.85
+            }
           }
         ],
         "daily": [
@@ -82675,6 +82864,16 @@ window.PLATFORM_GENERATED={
               "followers": 7,
               "pnl": 13359.2293,
               "roi": 157.75,
+              "mdd": 0,
+              "winRate": 92.85
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 8,
+              "pnl": 8576.0037,
+              "roi": 98.72,
               "mdd": 0,
               "winRate": 92.85
             }
@@ -90733,16 +90932,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-09-07T21:34:22.678Z",
-            "metrics": {
-              "followers": 27,
-              "pnl": 156.71051,
-              "roi": 0.53,
-              "mdd": 1.82,
-              "winRate": 90
-            }
-          },
-          {
             "at": "2026-09-08T04:41:17.564Z",
             "metrics": {
               "followers": 30,
@@ -92131,6 +92320,16 @@ window.PLATFORM_GENERATED={
               "mdd": 1.37,
               "winRate": 93.02
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 17,
+              "pnl": 450.50688,
+              "roi": 0.87,
+              "mdd": 1.2,
+              "winRate": 93.18
+            }
           }
         ],
         "daily": [
@@ -92872,6 +93071,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.88,
               "mdd": 1.37,
               "winRate": 93.02
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 17,
+              "pnl": 450.50688,
+              "roi": 0.87,
+              "mdd": 1.2,
+              "winRate": 93.18
             }
           }
         ]
@@ -112407,6 +112616,16 @@ window.PLATFORM_GENERATED={
               "mdd": 6.63,
               "winRate": 36.66
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.95759,
+              "roi": 0.75,
+              "mdd": 7.63,
+              "winRate": 36.36
+            }
           }
         ],
         "daily": [
@@ -112878,6 +113097,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.85,
               "mdd": 6.63,
               "winRate": 36.66
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.95759,
+              "roi": 0.75,
+              "mdd": 7.63,
+              "winRate": 36.36
             }
           }
         ]
@@ -122333,6 +122562,16 @@ window.PLATFORM_GENERATED={
               "mdd": 1.96,
               "winRate": 42.85
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.877,
+              "roi": 0.85,
+              "mdd": 1.96,
+              "winRate": 44.82
+            }
           }
         ],
         "daily": [
@@ -122564,6 +122803,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.67,
               "mdd": 1.96,
               "winRate": 42.85
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.877,
+              "roi": 0.85,
+              "mdd": 1.96,
+              "winRate": 44.82
             }
           }
         ]
@@ -131636,17 +131885,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-10-12T15:31:21.494Z",
-            "metrics": {
-              "aum": 151411.23444946,
-              "days": 880,
-              "pnl": 622.782389,
-              "roi": 48.99064145,
-              "mdd": 15.698492,
-              "sharpe": -0.11414425
-            }
-          },
-          {
             "at": "2026-10-13T00:44:45.681Z",
             "metrics": {
               "aum": 140599.33792476,
@@ -133287,6 +133525,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -1027428.13471528,
               "sharpe": -0.93696834
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 82001.39516801,
+              "days": 935,
+              "pnl": -483.73927098,
+              "roi": -33.52643882,
+              "mdd": 33.751321,
+              "followerPnl": -1025749.48695064,
+              "sharpe": -0.91927067
+            }
           }
         ],
         "daily": [
@@ -134600,6 +134850,18 @@ window.PLATFORM_GENERATED={
               "mdd": 34.973607,
               "followerPnl": -1027428.13471528,
               "sharpe": -0.93696834
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 82001.39516801,
+              "days": 935,
+              "pnl": -483.73927098,
+              "roi": -33.52643882,
+              "mdd": 33.751321,
+              "followerPnl": -1025749.48695064,
+              "sharpe": -0.91927067
             }
           }
         ]
@@ -163657,17 +163919,6 @@ window.PLATFORM_GENERATED={
         "mode": "trader",
         "raw": [
           {
-            "at": "2026-10-02T22:18:00.133Z",
-            "metrics": {
-              "pnl": 989879.09918889,
-              "roi": 0.39820566,
-              "winRate": 0.7796,
-              "volume": 7036558.47056919,
-              "trades": 28451,
-              "assets": 74.59564868
-            }
-          },
-          {
             "at": "2026-10-03T05:23:04.466Z",
             "metrics": {
               "pnl": 866568.8968615,
@@ -165195,6 +165446,17 @@ window.PLATFORM_GENERATED={
               "trades": 6686,
               "assets": 25.77557326
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 75018.80478204,
+              "roi": 0.07882288,
+              "winRate": 0.6919,
+              "volume": 2243914.60824419,
+              "trades": 6474,
+              "assets": 25.77557326
+            }
           }
         ],
         "daily": [
@@ -166350,6 +166612,17 @@ window.PLATFORM_GENERATED={
               "winRate": 0.6873,
               "volume": 2323144.37946343,
               "trades": 6686,
+              "assets": 25.77557326
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 75018.80478204,
+              "roi": 0.07882288,
+              "winRate": 0.6919,
+              "volume": 2243914.60824419,
+              "trades": 6474,
               "assets": 25.77557326
             }
           }
@@ -167771,6 +168044,16 @@ window.PLATFORM_GENERATED={
               "mdd": 8.46,
               "winRate": 45.65
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 73.28716,
+              "roi": 3.84,
+              "mdd": 8.46,
+              "winRate": 45.83
+            }
           }
         ],
         "daily": [
@@ -168332,6 +168615,16 @@ window.PLATFORM_GENERATED={
               "roi": 3.76,
               "mdd": 8.46,
               "winRate": 45.65
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 73.28716,
+              "roi": 3.84,
+              "mdd": 8.46,
+              "winRate": 45.83
             }
           }
         ]
@@ -171680,6 +171973,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0.85,
               "winRate": 43.75
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.562,
+              "roi": 0.83,
+              "mdd": 1.81,
+              "winRate": 44.82
+            }
           }
         ],
         "daily": [
@@ -171881,6 +172184,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.81,
               "mdd": 0.85,
               "winRate": 43.75
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.562,
+              "roi": 0.83,
+              "mdd": 1.81,
+              "winRate": 44.82
             }
           }
         ]
@@ -183594,6 +183907,16 @@ window.PLATFORM_GENERATED={
               "mdd": 2.1,
               "winRate": 56.66
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 3,
+              "pnl": 28.686,
+              "roi": 0.47,
+              "mdd": 1.71,
+              "winRate": 56.92
+            }
           }
         ],
         "daily": [
@@ -184155,6 +184478,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.81,
               "mdd": 2.1,
               "winRate": 56.66
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 3,
+              "pnl": 28.686,
+              "roi": 0.47,
+              "mdd": 1.71,
+              "winRate": 56.92
             }
           }
         ]
@@ -185702,6 +186035,16 @@ window.PLATFORM_GENERATED={
               "mdd": 4.14,
               "winRate": 70
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 38.7683,
+              "roi": 8.9,
+              "mdd": 4.14,
+              "winRate": 70
+            }
           }
         ],
         "daily": [
@@ -186107,6 +186450,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 38.7683,
+              "roi": 8.9,
+              "mdd": 4.14,
+              "winRate": 70
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 0,
               "pnl": 38.7683,
@@ -187759,6 +188112,16 @@ window.PLATFORM_GENERATED={
               "mdd": 2.16,
               "winRate": 40.62
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.544,
+              "roi": 0.83,
+              "mdd": 1.93,
+              "winRate": 44.82
+            }
           }
         ],
         "daily": [
@@ -187950,6 +188313,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.41,
               "mdd": 2.16,
               "winRate": 40.62
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.544,
+              "roi": 0.83,
+              "mdd": 1.93,
+              "winRate": 44.82
             }
           }
         ]
@@ -189343,16 +189716,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-09-09T16:42:11.143Z",
-            "metrics": {
-              "followers": 26,
-              "pnl": 29.8116,
-              "roi": 12.17,
-              "mdd": 1.08,
-              "winRate": 100
-            }
-          },
-          {
             "at": "2026-09-09T20:59:35.244Z",
             "metrics": {
               "followers": 26,
@@ -190741,6 +191104,16 @@ window.PLATFORM_GENERATED={
               "mdd": 3.13,
               "winRate": 33.33
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 17,
+              "pnl": 103.69043,
+              "roi": 2.08,
+              "mdd": 3.13,
+              "winRate": 33.33
+            }
           }
         ],
         "daily": [
@@ -191360,6 +191733,16 @@ window.PLATFORM_GENERATED={
               "followers": 17,
               "pnl": 110.25673,
               "roi": 2.21,
+              "mdd": 3.13,
+              "winRate": 33.33
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 17,
+              "pnl": 103.69043,
+              "roi": 2.08,
               "mdd": 3.13,
               "winRate": 33.33
             }
@@ -201543,6 +201926,14 @@ window.PLATFORM_GENERATED={
               "pnl": 7082.64,
               "roi": 22.58
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 240161.83,
+              "pnl": 7228.43,
+              "roi": 23.21
+            }
           }
         ],
         "daily": [
@@ -201880,6 +202271,14 @@ window.PLATFORM_GENERATED={
               "aum": 239006.66,
               "pnl": 7082.64,
               "roi": 22.58
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 240161.83,
+              "pnl": 7228.43,
+              "roi": 23.21
             }
           }
         ]
@@ -203086,6 +203485,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 64.7
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 25,
+              "pnl": 30304.15899,
+              "roi": 306.91,
+              "mdd": 22.22,
+              "winRate": 64.7
+            }
           }
         ],
         "daily": [
@@ -203316,6 +203725,16 @@ window.PLATFORM_GENERATED={
               "pnl": 30449.36583,
               "roi": 308.78,
               "mdd": 0,
+              "winRate": 64.7
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 25,
+              "pnl": 30304.15899,
+              "roi": 306.91,
+              "mdd": 22.22,
               "winRate": 64.7
             }
           }
@@ -204963,6 +205382,16 @@ window.PLATFORM_GENERATED={
               "mdd": 6.11,
               "winRate": 82.35
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 28.79406,
+              "roi": 4.26,
+              "mdd": 6.11,
+              "winRate": 82.35
+            }
           }
         ],
         "daily": [
@@ -205438,6 +205867,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 28.79406,
+              "roi": 4.26,
+              "mdd": 6.11,
+              "winRate": 82.35
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 0,
               "pnl": 28.79406,
@@ -210230,17 +210669,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-10-09T22:42:16.602Z",
-            "metrics": {
-              "aum": 143726.71280325,
-              "days": 246,
-              "pnl": 1833.42888409,
-              "roi": 3.92370108,
-              "mdd": 3.4310472,
-              "sharpe": 1.35333057
-            }
-          },
-          {
             "at": "2026-10-10T05:57:15.321Z",
             "metrics": {
               "aum": 143888.1954717,
@@ -211873,6 +212301,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -29124.36513871,
               "sharpe": -0.33170854
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 968891.32710806,
+              "days": 304,
+              "pnl": -202352.77338231,
+              "roi": -19.34547454,
+              "mdd": 22.541122,
+              "followerPnl": -25567.28672769,
+              "sharpe": -0.40019739
+            }
           }
         ],
         "daily": [
@@ -213083,6 +213523,18 @@ window.PLATFORM_GENERATED={
               "mdd": 22.921205,
               "followerPnl": -29124.36513871,
               "sharpe": -0.33170854
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 968891.32710806,
+              "days": 304,
+              "pnl": -202352.77338231,
+              "roi": -19.34547454,
+              "mdd": 22.541122,
+              "followerPnl": -25567.28672769,
+              "sharpe": -0.40019739
             }
           }
         ]
@@ -221316,6 +221768,16 @@ window.PLATFORM_GENERATED={
               "mdd": 2.72,
               "winRate": 49.23
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 25.5921,
+              "roi": 0.8,
+              "mdd": 2.73,
+              "winRate": 47.82
+            }
           }
         ],
         "daily": [
@@ -221767,6 +222229,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.85,
               "mdd": 2.72,
               "winRate": 49.23
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 25.5921,
+              "roi": 0.8,
+              "mdd": 2.73,
+              "winRate": 47.82
             }
           }
         ]
@@ -226168,6 +226640,16 @@ window.PLATFORM_GENERATED={
               "mdd": 6.02,
               "winRate": 46.66
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 36.95008,
+              "roi": 1.18,
+              "mdd": 6.02,
+              "winRate": 49.36
+            }
           }
         ],
         "daily": [
@@ -226539,6 +227021,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.55,
               "mdd": 6.02,
               "winRate": 46.66
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 36.95008,
+              "roi": 1.18,
+              "mdd": 6.02,
+              "winRate": 49.36
             }
           }
         ]
@@ -256543,6 +257035,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 83.33
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 177.13021,
+              "roi": 1.59,
+              "mdd": 0,
+              "winRate": 83.33
+            }
           }
         ],
         "daily": [
@@ -257098,6 +257600,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 177.13021,
+              "roi": 1.59,
+              "mdd": 0,
+              "winRate": 83.33
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 1,
               "pnl": 177.13021,
@@ -266111,17 +266623,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-10-12T15:31:21.494Z",
-            "metrics": {
-              "aum": 160537.27050498,
-              "days": 789,
-              "pnl": 1316.86075809,
-              "roi": 3.35396192,
-              "mdd": 5.816539,
-              "sharpe": 0.12467377
-            }
-          },
-          {
             "at": "2026-10-13T00:44:45.681Z",
             "metrics": {
               "aum": 157911.62869015,
@@ -267761,6 +268262,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 2411.33001994,
               "sharpe": -0.72983119
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 125109.03899002,
+              "days": 844,
+              "pnl": -5765.35127121,
+              "roi": -15.3177913,
+              "mdd": 16.655491,
+              "followerPnl": 5175.5074521,
+              "sharpe": -0.73279348
+            }
           }
         ],
         "daily": [
@@ -269009,6 +269522,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 2411.33001994,
               "sharpe": -0.72983119
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 125109.03899002,
+              "days": 844,
+              "pnl": -5765.35127121,
+              "roi": -15.3177913,
+              "mdd": 16.655491,
+              "followerPnl": 5175.5074521,
+              "sharpe": -0.73279348
+            }
           }
         ]
       },
@@ -269017,17 +269542,6 @@ window.PLATFORM_GENERATED={
         "platform": "binance",
         "mode": "copy",
         "raw": [
-          {
-            "at": "2026-10-12T15:31:21.494Z",
-            "metrics": {
-              "aum": 4834.20361311,
-              "days": 798,
-              "pnl": 29.46151529,
-              "roi": 1.4958435,
-              "mdd": 0.57939483,
-              "sharpe": 0.30201831
-            }
-          },
           {
             "at": "2026-10-13T00:44:45.681Z",
             "metrics": {
@@ -270668,6 +271182,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 12520.63536606,
               "sharpe": -2.00463137
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2135.53183913,
+              "days": 853,
+              "pnl": -786.75180847,
+              "roi": -41.64579588,
+              "mdd": 42.901839,
+              "followerPnl": 12536.22890608,
+              "sharpe": -2.02861637
+            }
           }
         ],
         "daily": [
@@ -271740,6 +272266,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 12520.63536606,
               "sharpe": -2.00463137
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2135.53183913,
+              "days": 853,
+              "pnl": -786.75180847,
+              "roi": -41.64579588,
+              "mdd": 42.901839,
+              "followerPnl": 12536.22890608,
+              "sharpe": -2.02861637
+            }
           }
         ]
       },
@@ -271748,17 +272286,6 @@ window.PLATFORM_GENERATED={
         "platform": "binance",
         "mode": "copy",
         "raw": [
-          {
-            "at": "2026-10-12T15:31:21.494Z",
-            "metrics": {
-              "aum": 226511.17256183,
-              "days": 618,
-              "pnl": 0.14970027,
-              "roi": 0.00009979,
-              "mdd": 0.000241,
-              "sharpe": -0.92316224
-            }
-          },
           {
             "at": "2026-10-13T00:44:45.681Z",
             "metrics": {
@@ -273399,6 +273926,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 12193.66250705,
               "sharpe": -2.07503055
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 121891.04573803,
+              "days": 673,
+              "pnl": -47140.44873432,
+              "roi": -30.32881465,
+              "mdd": 30.801998,
+              "followerPnl": 12314.63072057,
+              "sharpe": -2.08421562
+            }
           }
         ],
         "daily": [
@@ -274647,6 +275186,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 12193.66250705,
               "sharpe": -2.07503055
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 121891.04573803,
+              "days": 673,
+              "pnl": -47140.44873432,
+              "roi": -30.32881465,
+              "mdd": 30.801998,
+              "followerPnl": 12314.63072057,
+              "sharpe": -2.08421562
+            }
           }
         ]
       },
@@ -275702,6 +276253,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 7482.60306069,
               "sharpe": -1.52335738
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 71263.70714137,
+              "days": 646,
+              "pnl": -1.0958785,
+              "roi": -0.21751014,
+              "mdd": 0.22356178,
+              "followerPnl": 7482.63737835,
+              "sharpe": -1.53526367
+            }
           }
         ],
         "daily": [
@@ -276227,6 +276790,18 @@ window.PLATFORM_GENERATED={
               "mdd": 0.22374929,
               "followerPnl": 7482.60306069,
               "sharpe": -1.52335738
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 71263.70714137,
+              "days": 646,
+              "pnl": -1.0958785,
+              "roi": -0.21751014,
+              "mdd": 0.22356178,
+              "followerPnl": 7482.63737835,
+              "sharpe": -1.53526367
             }
           }
         ]
@@ -322407,16 +322982,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-08-24T02:00:31.893Z",
-            "metrics": {
-              "followers": 0,
-              "pnl": 27.69414,
-              "roi": 7.82,
-              "mdd": 9.93,
-              "winRate": 83.33
-            }
-          },
-          {
             "at": "2026-08-24T07:32:09.445Z",
             "metrics": {
               "followers": 0,
@@ -323805,6 +324370,16 @@ window.PLATFORM_GENERATED={
               "mdd": 4.5,
               "winRate": 81.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 32.26654,
+              "roi": 9.89,
+              "mdd": 4.5,
+              "winRate": 81.81
+            }
           }
         ],
         "daily": [
@@ -324460,6 +325035,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 32.26654,
+              "roi": 9.89,
+              "mdd": 4.5,
+              "winRate": 81.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 0,
               "pnl": 32.26654,
@@ -365124,16 +365709,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-08-31T13:56:34.735Z",
-            "metrics": {
-              "aum": 39851.693957,
-              "pnl": 462.124812,
-              "roi": 18.78,
-              "mdd": 4.7107,
-              "winRate": 100
-            }
-          },
-          {
             "at": "2026-08-31T22:54:33.838Z",
             "metrics": {
               "aum": 40509.606015,
@@ -366522,6 +367097,16 @@ window.PLATFORM_GENERATED={
               "mdd": 45.23,
               "winRate": 42.86
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1213.31,
+              "pnl": 188.12,
+              "roi": 151.17,
+              "mdd": 43.95,
+              "winRate": 42.86
+            }
           }
         ],
         "daily": [
@@ -367052,6 +367637,16 @@ window.PLATFORM_GENERATED={
               "pnl": 183.2,
               "roi": 147.21,
               "mdd": 45.23,
+              "winRate": 42.86
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1213.31,
+              "pnl": 188.12,
+              "roi": 151.17,
+              "mdd": 43.95,
               "winRate": 42.86
             }
           }
@@ -370119,6 +370714,16 @@ window.PLATFORM_GENERATED={
               "mdd": 4.66,
               "winRate": 81.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.81638,
+              "roi": 10.26,
+              "mdd": 4.49,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -370550,6 +371155,16 @@ window.PLATFORM_GENERATED={
               "roi": 12.99,
               "mdd": 4.66,
               "winRate": 81.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.81638,
+              "roi": 10.26,
+              "mdd": 4.49,
+              "winRate": 75
             }
           }
         ]
@@ -371688,6 +372303,16 @@ window.PLATFORM_GENERATED={
               "mdd": 3.3,
               "winRate": 81.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.6084,
+              "roi": 10.21,
+              "mdd": 3.3,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -372109,6 +372734,16 @@ window.PLATFORM_GENERATED={
               "roi": 12.94,
               "mdd": 3.3,
               "winRate": 81.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.6084,
+              "roi": 10.21,
+              "mdd": 3.3,
+              "winRate": 75
             }
           }
         ]
@@ -373247,6 +373882,16 @@ window.PLATFORM_GENERATED={
               "mdd": 3.76,
               "winRate": 81.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.43762,
+              "roi": 10.18,
+              "mdd": 3.76,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -373678,6 +374323,16 @@ window.PLATFORM_GENERATED={
               "roi": 12.9,
               "mdd": 3.76,
               "winRate": 81.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.43762,
+              "roi": 10.18,
+              "mdd": 3.76,
+              "winRate": 75
             }
           }
         ]
@@ -374816,6 +375471,16 @@ window.PLATFORM_GENERATED={
               "mdd": 3.87,
               "winRate": 81.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.38979,
+              "roi": 10.17,
+              "mdd": 3.82,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -375227,6 +375892,16 @@ window.PLATFORM_GENERATED={
               "roi": 12.88,
               "mdd": 3.87,
               "winRate": 81.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.38979,
+              "roi": 10.17,
+              "mdd": 3.82,
+              "winRate": 75
             }
           }
         ]
@@ -376395,6 +377070,16 @@ window.PLATFORM_GENERATED={
               "mdd": 4.3,
               "winRate": 81.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.80022,
+              "roi": 10.25,
+              "mdd": 4.3,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -376826,6 +377511,16 @@ window.PLATFORM_GENERATED={
               "roi": 12.99,
               "mdd": 4.3,
               "winRate": 81.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.80022,
+              "roi": 10.25,
+              "mdd": 4.3,
+              "winRate": 75
             }
           }
         ]
@@ -378014,6 +378709,16 @@ window.PLATFORM_GENERATED={
               "mdd": 3.86,
               "winRate": 81.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 47.98374,
+              "roi": 10.08,
+              "mdd": 3.5,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -378465,6 +379170,16 @@ window.PLATFORM_GENERATED={
               "roi": 12.81,
               "mdd": 3.86,
               "winRate": 81.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 47.98374,
+              "roi": 10.08,
+              "mdd": 3.5,
+              "winRate": 75
             }
           }
         ]
@@ -379623,6 +380338,16 @@ window.PLATFORM_GENERATED={
               "mdd": 3.91,
               "winRate": 81.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.00565,
+              "roi": 10.09,
+              "mdd": 3.71,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -380064,6 +380789,16 @@ window.PLATFORM_GENERATED={
               "roi": 12.8,
               "mdd": 3.91,
               "winRate": 81.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.00565,
+              "roi": 10.09,
+              "mdd": 3.71,
+              "winRate": 75
             }
           }
         ]
@@ -381162,6 +381897,16 @@ window.PLATFORM_GENERATED={
               "mdd": 3.62,
               "winRate": 81.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.04562,
+              "roi": 10.1,
+              "mdd": 3.46,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -381573,6 +382318,16 @@ window.PLATFORM_GENERATED={
               "roi": 12.82,
               "mdd": 3.62,
               "winRate": 81.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 48.04562,
+              "roi": 10.1,
+              "mdd": 3.46,
+              "winRate": 75
             }
           }
         ]
@@ -426178,6 +426933,16 @@ window.PLATFORM_GENERATED={
               "mdd": 1.11,
               "winRate": 52.94
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 3,
+              "pnl": 48.18179,
+              "roi": 0.93,
+              "mdd": 0.91,
+              "winRate": 51.35
+            }
           }
         ],
         "daily": [
@@ -426429,6 +427194,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.99,
               "mdd": 1.11,
               "winRate": 52.94
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 3,
+              "pnl": 48.18179,
+              "roi": 0.93,
+              "mdd": 0.91,
+              "winRate": 51.35
             }
           }
         ]
@@ -430121,6 +430896,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0.86,
               "winRate": 43.75
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.731,
+              "roi": 0.84,
+              "mdd": 1.84,
+              "winRate": 44.82
+            }
           }
         ],
         "daily": [
@@ -430272,6 +431057,16 @@ window.PLATFORM_GENERATED={
               "roi": 0.79,
               "mdd": 0.86,
               "winRate": 43.75
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 9.731,
+              "roi": 0.84,
+              "mdd": 1.84,
+              "winRate": 44.82
             }
           }
         ]
@@ -442930,6 +443725,16 @@ window.PLATFORM_GENERATED={
               "mdd": 2.82,
               "winRate": 66.66
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 54.03047,
+              "roi": 12.36,
+              "mdd": 2.82,
+              "winRate": 72.72
+            }
           }
         ],
         "daily": [
@@ -443391,6 +444196,16 @@ window.PLATFORM_GENERATED={
               "roi": 8.14,
               "mdd": 2.82,
               "winRate": 66.66
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 54.03047,
+              "roi": 12.36,
+              "mdd": 2.82,
+              "winRate": 72.72
             }
           }
         ]
@@ -446517,6 +447332,16 @@ window.PLATFORM_GENERATED={
               "mdd": 2.05,
               "winRate": 50
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 10.69899,
+              "roi": 2.99,
+              "mdd": 3.63,
+              "winRate": 44.44
+            }
           }
         ],
         "daily": [
@@ -447058,6 +447883,16 @@ window.PLATFORM_GENERATED={
               "roi": 4.55,
               "mdd": 2.05,
               "winRate": 50
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 10.69899,
+              "roi": 2.99,
+              "mdd": 3.63,
+              "winRate": 44.44
             }
           }
         ]
@@ -447720,6 +448555,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 2096.74287621,
               "sharpe": 1.40767438
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 16676.00535917,
+              "days": 639,
+              "pnl": -82.67778839,
+              "roi": -19.67809553,
+              "mdd": 27.358317,
+              "followerPnl": 2097.12008988,
+              "sharpe": 1.40767428
+            }
           }
         ],
         "daily": [
@@ -448054,6 +448901,18 @@ window.PLATFORM_GENERATED={
               "mdd": 27.360381,
               "followerPnl": 2096.74287621,
               "sharpe": 1.40767438
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 16676.00535917,
+              "days": 639,
+              "pnl": -82.67778839,
+              "roi": -19.67809553,
+              "mdd": 27.358317,
+              "followerPnl": 2097.12008988,
+              "sharpe": 1.40767428
             }
           }
         ]
@@ -455323,16 +456182,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-09-14T05:00:55.427Z",
-            "metrics": {
-              "aum": 2398.906617,
-              "pnl": 9818.726383,
-              "roi": 88.98,
-              "mdd": 85.1162,
-              "winRate": 100
-            }
-          },
-          {
             "at": "2026-09-14T12:53:13.353Z",
             "metrics": {
               "aum": 2404.214456,
@@ -456721,6 +457570,16 @@ window.PLATFORM_GENERATED={
               "mdd": 6.02,
               "winRate": 100
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 587.31,
+              "pnl": 35.49,
+              "roi": 11.83,
+              "mdd": 0,
+              "winRate": 100
+            }
           }
         ],
         "daily": [
@@ -457201,6 +458060,16 @@ window.PLATFORM_GENERATED={
               "pnl": 1256.51,
               "roi": 8.48,
               "mdd": 6.02,
+              "winRate": 100
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 587.31,
+              "pnl": 35.49,
+              "roi": 11.83,
+              "mdd": 0,
               "winRate": 100
             }
           }
@@ -481470,6 +482339,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 54.83
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 15,
+              "pnl": 9815.7537,
+              "roi": 8.06,
+              "mdd": 0,
+              "winRate": 54.83
+            }
           }
         ],
         "daily": [
@@ -481919,6 +482798,16 @@ window.PLATFORM_GENERATED={
               "followers": 15,
               "pnl": 9673.8912,
               "roi": 8.15,
+              "mdd": 0,
+              "winRate": 54.83
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 15,
+              "pnl": 9815.7537,
+              "roi": 8.06,
               "mdd": 0,
               "winRate": 54.83
             }
@@ -483292,6 +484181,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 91.66
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 4,
+              "pnl": 752.8765,
+              "roi": 12.98,
+              "mdd": 0,
+              "winRate": 92.3
+            }
           }
         ],
         "daily": [
@@ -483483,6 +484382,16 @@ window.PLATFORM_GENERATED={
               "roi": 14.57,
               "mdd": 0,
               "winRate": 91.66
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 4,
+              "pnl": 752.8765,
+              "roi": 12.98,
+              "mdd": 0,
+              "winRate": 92.3
             }
           }
         ]
@@ -505664,6 +506573,16 @@ window.PLATFORM_GENERATED={
               "mdd": 1.12,
               "winRate": 91.3
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 5,
+              "pnl": 6329.43397,
+              "roi": 6.17,
+              "mdd": 0.83,
+              "winRate": 91.3
+            }
           }
         ],
         "daily": [
@@ -505934,6 +506853,16 @@ window.PLATFORM_GENERATED={
               "pnl": 6320.30941,
               "roi": 6.28,
               "mdd": 1.12,
+              "winRate": 91.3
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 5,
+              "pnl": 6329.43397,
+              "roi": 6.17,
+              "mdd": 0.83,
               "winRate": 91.3
             }
           }
@@ -515139,6 +516068,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 59.52
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 13281.5437,
+              "roi": 291.06,
+              "mdd": 0,
+              "winRate": 54.16
+            }
           }
         ],
         "daily": [
@@ -515190,6 +516129,16 @@ window.PLATFORM_GENERATED={
               "roi": 362.68,
               "mdd": 0,
               "winRate": 59.52
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 13281.5437,
+              "roi": 291.06,
+              "mdd": 0,
+              "winRate": 54.16
             }
           }
         ]
@@ -586672,6 +587621,16 @@ window.PLATFORM_GENERATED={
               "mdd": 100,
               "winRate": 87.32
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 24344.89563,
+              "roi": 4.64,
+              "mdd": 100,
+              "winRate": 84.81
+            }
           }
         ],
         "daily": [
@@ -586773,6 +587732,16 @@ window.PLATFORM_GENERATED={
               "roi": 4.79,
               "mdd": 100,
               "winRate": 87.32
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 24344.89563,
+              "roi": 4.64,
+              "mdd": 100,
+              "winRate": 84.81
             }
           }
         ]
@@ -607717,17 +608686,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-10-08T23:25:00.439Z",
-            "metrics": {
-              "aum": 547242.84436383,
-              "days": 684,
-              "pnl": 25077.53778997,
-              "roi": 609.87347872,
-              "mdd": 14.298302,
-              "sharpe": -0.72758589
-            }
-          },
-          {
             "at": "2026-10-09T06:13:49.031Z",
             "metrics": {
               "aum": 558774.68794999,
@@ -609368,6 +610326,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -311167.1612597,
               "sharpe": -0.45765539
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 66444.55080359,
+              "days": 743,
+              "pnl": -7185.83517153,
+              "roi": -36.53069996,
+              "mdd": 37.298427,
+              "followerPnl": -311599.37045615,
+              "sharpe": -0.45588702
+            }
           }
         ],
         "daily": [
@@ -610285,6 +611255,18 @@ window.PLATFORM_GENERATED={
               "mdd": 36.491995,
               "followerPnl": -311167.1612597,
               "sharpe": -0.45765539
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 66444.55080359,
+              "days": 743,
+              "pnl": -7185.83517153,
+              "roi": -36.53069996,
+              "mdd": 37.298427,
+              "followerPnl": -311599.37045615,
+              "sharpe": -0.45588702
             }
           }
         ]
@@ -619811,6 +620793,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 65
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 133,
+              "pnl": 40593.4461,
+              "roi": 10.62,
+              "mdd": 0,
+              "winRate": 65
+            }
           }
         ],
         "daily": [
@@ -619950,6 +620942,16 @@ window.PLATFORM_GENERATED={
               "followers": 133,
               "pnl": 38343.9722,
               "roi": 10.29,
+              "mdd": 0,
+              "winRate": 65
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 133,
+              "pnl": 40593.4461,
+              "roi": 10.62,
               "mdd": 0,
               "winRate": 65
             }
@@ -630904,13 +631906,6 @@ window.PLATFORM_GENERATED={
         "mode": "copy",
         "raw": [
           {
-            "at": "2026-09-23T21:33:33.137Z",
-            "metrics": {
-              "pnl": 17170.727833,
-              "followerPnl": 11411.14591923
-            }
-          },
-          {
             "at": "2026-09-24T04:56:09.381Z",
             "metrics": {
               "pnl": 17683.23481683,
@@ -631882,6 +632877,13 @@ window.PLATFORM_GENERATED={
               "pnl": 18037.11856603,
               "followerPnl": -5050.08830413
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 16660.85332992,
+              "followerPnl": -6380.99616096
+            }
           }
         ],
         "daily": [
@@ -632261,6 +633263,13 @@ window.PLATFORM_GENERATED={
             "metrics": {
               "pnl": 18037.11856603,
               "followerPnl": -5050.08830413
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 16660.85332992,
+              "followerPnl": -6380.99616096
             }
           }
         ]
@@ -650236,6 +651245,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 100
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 4,
+              "pnl": 1798.21,
+              "roi": 1265.95,
+              "mdd": 0,
+              "winRate": 100
+            }
           }
         ],
         "daily": [
@@ -650305,6 +651324,16 @@ window.PLATFORM_GENERATED={
               "followers": 5,
               "pnl": 1877.26,
               "roi": 1321.6,
+              "mdd": 0,
+              "winRate": 100
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 4,
+              "pnl": 1798.21,
+              "roi": 1265.95,
               "mdd": 0,
               "winRate": 100
             }
@@ -659623,6 +660652,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -170.24276839,
               "sharpe": -1.04669306
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 83364.57121722,
+              "days": 268,
+              "pnl": 17450.40413019,
+              "roi": 27.43346714,
+              "mdd": 23.245173,
+              "followerPnl": -295.02266263,
+              "sharpe": -0.94466817
+            }
           }
         ],
         "daily": [
@@ -659726,6 +660767,18 @@ window.PLATFORM_GENERATED={
               "mdd": 23.245174,
               "followerPnl": -170.24276839,
               "sharpe": -1.04669306
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 83364.57121722,
+              "days": 268,
+              "pnl": 17450.40413019,
+              "roi": 27.43346714,
+              "mdd": 23.245173,
+              "followerPnl": -295.02266263,
+              "sharpe": -0.94466817
             }
           }
         ]
@@ -671206,6 +672259,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 86.76
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 6114.8823,
+              "roi": 4.31,
+              "mdd": 0,
+              "winRate": 86.76
+            }
           }
         ],
         "daily": [
@@ -671631,6 +672694,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 6114.8823,
+              "roi": 4.31,
+              "mdd": 0,
+              "winRate": 86.76
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 1,
               "pnl": 6114.8823,
@@ -687006,6 +688079,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -586.27846294,
               "sharpe": -0.54659604
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1340.10449092,
+              "days": 887,
+              "pnl": 369.59377702,
+              "roi": 45.97167317,
+              "mdd": 38.108296,
+              "followerPnl": -611.96671227,
+              "sharpe": -0.6071257
+            }
           }
         ],
         "daily": [
@@ -687212,6 +688297,18 @@ window.PLATFORM_GENERATED={
               "mdd": 62.848237,
               "followerPnl": -586.27846294,
               "sharpe": -0.54659604
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1340.10449092,
+              "days": 887,
+              "pnl": 369.59377702,
+              "roi": 45.97167317,
+              "mdd": 38.108296,
+              "followerPnl": -611.96671227,
+              "sharpe": -0.6071257
             }
           }
         ]
@@ -702569,17 +703666,6 @@ window.PLATFORM_GENERATED={
         "mode": "trader",
         "raw": [
           {
-            "at": "2026-10-08T13:35:11.333Z",
-            "metrics": {
-              "pnl": 130419.09088135,
-              "roi": 0.14294198,
-              "winRate": 0.5415,
-              "volume": 2219552.97561548,
-              "trades": 5038,
-              "assets": 64.46378898
-            }
-          },
-          {
             "at": "2026-10-08T23:25:00.439Z",
             "metrics": {
               "pnl": 130419.09088135,
@@ -704107,6 +705193,17 @@ window.PLATFORM_GENERATED={
               "trades": 4138,
               "assets": 21.12746759
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 22383.34292263,
+              "roi": 0.04387841,
+              "winRate": 0.4688,
+              "volume": 1113292.87187813,
+              "trades": 4042,
+              "assets": 21.29602435
+            }
           }
         ],
         "daily": [
@@ -704702,6 +705799,17 @@ window.PLATFORM_GENERATED={
               "volume": 1158798.64627718,
               "trades": 4138,
               "assets": 21.12746759
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 22383.34292263,
+              "roi": 0.04387841,
+              "winRate": 0.4688,
+              "volume": 1113292.87187813,
+              "trades": 4042,
+              "assets": 21.29602435
             }
           }
         ]
@@ -706490,6 +707598,17 @@ window.PLATFORM_GENERATED={
               "trades": 7983,
               "assets": 20.70344754
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 28443.12276934,
+              "roi": 0.0529791,
+              "winRate": 0.3249,
+              "volume": 1119877.48596478,
+              "trades": 7555,
+              "assets": 20.70344754
+            }
           }
         ],
         "daily": [
@@ -707018,6 +708137,17 @@ window.PLATFORM_GENERATED={
               "winRate": 0.3244,
               "volume": 1172395.98336899,
               "trades": 7983,
+              "assets": 20.70344754
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 28443.12276934,
+              "roi": 0.0529791,
+              "winRate": 0.3249,
+              "volume": 1119877.48596478,
+              "trades": 7555,
               "assets": 20.70344754
             }
           }
@@ -718603,6 +719733,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -664.2089902,
               "sharpe": -0.95817399
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1203.94336675,
+              "days": 728,
+              "pnl": 259.05939678,
+              "roi": 47.34239363,
+              "mdd": 38.1116,
+              "followerPnl": -653.53705581,
+              "sharpe": -0.60339634
+            }
           }
         ],
         "daily": [
@@ -718776,6 +719918,18 @@ window.PLATFORM_GENERATED={
               "mdd": 38.990735,
               "followerPnl": -664.2089902,
               "sharpe": -0.95817399
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1203.94336675,
+              "days": 728,
+              "pnl": 259.05939678,
+              "roi": 47.34239363,
+              "mdd": 38.1116,
+              "followerPnl": -653.53705581,
+              "sharpe": -0.60339634
             }
           }
         ]
@@ -719293,6 +720447,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -234.01878671,
               "sharpe": -0.95729759
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1595.67596296,
+              "days": 786,
+              "pnl": 23.77787282,
+              "roi": 46.21524511,
+              "mdd": 38.111155,
+              "followerPnl": -232.69014348,
+              "sharpe": -0.60779288
+            }
           }
         ],
         "daily": [
@@ -719488,6 +720654,18 @@ window.PLATFORM_GENERATED={
               "mdd": 38.990286,
               "followerPnl": -234.01878671,
               "sharpe": -0.95729759
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1595.67596296,
+              "days": 786,
+              "pnl": 23.77787282,
+              "roi": 46.21524511,
+              "mdd": 38.111155,
+              "followerPnl": -232.69014348,
+              "sharpe": -0.60779288
             }
           }
         ]
@@ -719970,6 +721148,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -84981.81162102,
               "sharpe": -0.33951807
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 5390.71299459,
+              "days": 905,
+              "pnl": 37.05461678,
+              "roi": 45.11435178,
+              "mdd": 37.972365,
+              "followerPnl": -84247.72343806,
+              "sharpe": -0.61002521
+            }
           }
         ],
         "daily": [
@@ -720142,6 +721332,18 @@ window.PLATFORM_GENERATED={
               "mdd": 62.644578,
               "followerPnl": -84981.81162102,
               "sharpe": -0.33951807
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 5390.71299459,
+              "days": 905,
+              "pnl": 37.05461678,
+              "roi": 45.11435178,
+              "mdd": 37.972365,
+              "followerPnl": -84247.72343806,
+              "sharpe": -0.61002521
             }
           }
         ]
@@ -753292,6 +754494,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 1601.43276887,
               "sharpe": 0.60397919
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 15411.34210189,
+              "days": 349,
+              "pnl": 587.80077474,
+              "roi": 7.31298039,
+              "mdd": 15.430832,
+              "followerPnl": 1706.78439501,
+              "sharpe": 0.67767606
+            }
           }
         ],
         "daily": [
@@ -753375,6 +754589,18 @@ window.PLATFORM_GENERATED={
               "mdd": 15.750311,
               "followerPnl": 1601.43276887,
               "sharpe": 0.60397919
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 15411.34210189,
+              "days": 349,
+              "pnl": 587.80077474,
+              "roi": 7.31298039,
+              "mdd": 15.430832,
+              "followerPnl": 1706.78439501,
+              "sharpe": 0.67767606
             }
           }
         ]
@@ -758464,6 +759690,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -49.71373518,
               "sharpe": 0.68519321
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 125732.28561644,
+              "days": 606,
+              "pnl": 9203.67293247,
+              "roi": 8.06056647,
+              "mdd": 1.6992973,
+              "followerPnl": -35.84682449,
+              "sharpe": 0.70572889
+            }
           }
         ],
         "daily": [
@@ -758499,6 +759737,18 @@ window.PLATFORM_GENERATED={
               "mdd": 2.2392348,
               "followerPnl": -49.71373518,
               "sharpe": 0.68519321
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 125732.28561644,
+              "days": 606,
+              "pnl": 9203.67293247,
+              "roi": 8.06056647,
+              "mdd": 1.6992973,
+              "followerPnl": -35.84682449,
+              "sharpe": 0.70572889
             }
           }
         ]
@@ -761414,6 +762664,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 100
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 6,
+              "pnl": 472.972245,
+              "roi": 11.96,
+              "mdd": 0.17,
+              "winRate": 100
+            }
           }
         ],
         "daily": [
@@ -761654,6 +762914,16 @@ window.PLATFORM_GENERATED={
               "pnl": 488.447658,
               "roi": 12.45,
               "mdd": 0,
+              "winRate": 100
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 6,
+              "pnl": 472.972245,
+              "roi": 11.96,
+              "mdd": 0.17,
               "winRate": 100
             }
           }
@@ -766140,6 +767410,14 @@ window.PLATFORM_GENERATED={
               "pnl": 11986.93,
               "roi": 164.15
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 11933.83,
+              "roi": 162.21
+            }
           }
         ],
         "daily": [
@@ -766517,6 +767795,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 11986.93,
               "roi": 164.15
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 11933.83,
+              "roi": 162.21
             }
           }
         ]
@@ -769052,6 +770338,16 @@ window.PLATFORM_GENERATED={
               "mdd": 100,
               "winRate": 59.46
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 3634.29,
+              "pnl": 10190.69,
+              "roi": 45.78,
+              "mdd": 100,
+              "winRate": 60.53
+            }
           }
         ],
         "daily": [
@@ -769443,6 +770739,16 @@ window.PLATFORM_GENERATED={
               "roi": 21.8,
               "mdd": 100,
               "winRate": 59.46
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 3634.29,
+              "pnl": 10190.69,
+              "roi": 45.78,
+              "mdd": 100,
+              "winRate": 60.53
             }
           }
         ]
@@ -782350,6 +783656,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -509022.76107534,
               "sharpe": -0.36348614
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 61912.60368648,
+              "days": 769,
+              "pnl": -9098.13610641,
+              "roi": -36.22868956,
+              "mdd": 46.214239,
+              "followerPnl": -514259.36059551,
+              "sharpe": -0.48406738
+            }
           }
         ],
         "daily": [
@@ -782615,6 +783933,18 @@ window.PLATFORM_GENERATED={
               "mdd": 34.90146,
               "followerPnl": -509022.76107534,
               "sharpe": -0.36348614
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 61912.60368648,
+              "days": 769,
+              "pnl": -9098.13610641,
+              "roi": -36.22868956,
+              "mdd": 46.214239,
+              "followerPnl": -514259.36059551,
+              "sharpe": -0.48406738
             }
           }
         ]
@@ -785502,6 +786832,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -24600.83283483,
               "sharpe": 0.76299007
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 112799.51312504,
+              "days": 480,
+              "pnl": 4880.54172881,
+              "roi": 14.25291119,
+              "mdd": 10.240116,
+              "followerPnl": -24196.4397465,
+              "sharpe": 0.7503733
+            }
           }
         ],
         "daily": [
@@ -785983,6 +787325,18 @@ window.PLATFORM_GENERATED={
               "mdd": 10.070165,
               "followerPnl": -24600.83283483,
               "sharpe": 0.76299007
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 112799.51312504,
+              "days": 480,
+              "pnl": 4880.54172881,
+              "roi": 14.25291119,
+              "mdd": 10.240116,
+              "followerPnl": -24196.4397465,
+              "sharpe": 0.7503733
             }
           }
         ]
@@ -787764,6 +789118,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 1975.46069593,
               "sharpe": 0.22649791
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 36582.8809639,
+              "days": 184,
+              "pnl": -4776.42324288,
+              "roi": -23.4754778,
+              "mdd": 24.706532,
+              "followerPnl": 1711.04884464,
+              "sharpe": 0.14427211
+            }
           }
         ],
         "daily": [
@@ -788209,6 +789575,18 @@ window.PLATFORM_GENERATED={
               "mdd": 23.739312,
               "followerPnl": 1975.46069593,
               "sharpe": 0.22649791
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 36582.8809639,
+              "days": 184,
+              "pnl": -4776.42324288,
+              "roi": -23.4754778,
+              "mdd": 24.706532,
+              "followerPnl": 1711.04884464,
+              "sharpe": 0.14427211
             }
           }
         ]
@@ -789046,6 +790424,14 @@ window.PLATFORM_GENERATED={
               "pnl": 14070.24,
               "roi": 59.55
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 13798.92,
+              "roi": 57.57
+            }
           }
         ],
         "daily": [
@@ -789391,6 +790777,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 14070.24,
               "roi": 59.55
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 13798.92,
+              "roi": 57.57
             }
           }
         ]
@@ -794504,6 +795898,14 @@ window.PLATFORM_GENERATED={
               "pnl": 221303.99,
               "roi": 510.48
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 187803.13,
+              "pnl": 227630.98,
+              "roi": 514.74
+            }
           }
         ],
         "daily": [
@@ -794849,6 +796251,14 @@ window.PLATFORM_GENERATED={
               "aum": 179105.16,
               "pnl": 221303.99,
               "roi": 510.48
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 187803.13,
+              "pnl": 227630.98,
+              "roi": 514.74
             }
           }
         ]
@@ -795196,6 +796606,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 38.59
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 4,
+              "pnl": 177512.9277,
+              "roi": 39.59,
+              "mdd": 0,
+              "winRate": 40.47
+            }
           }
         ],
         "daily": [
@@ -795317,6 +796737,16 @@ window.PLATFORM_GENERATED={
               "roi": 5.16,
               "mdd": 0,
               "winRate": 38.59
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 4,
+              "pnl": 177512.9277,
+              "roi": 39.59,
+              "mdd": 0,
+              "winRate": 40.47
             }
           }
         ]
@@ -799925,6 +801355,16 @@ window.PLATFORM_GENERATED={
               "mdd": 20,
               "winRate": 82.35
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 6,
+              "pnl": 5632.3501,
+              "roi": 0.81,
+              "mdd": 20,
+              "winRate": 82.35
+            }
           }
         ],
         "daily": [
@@ -800260,6 +801700,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 6,
+              "pnl": 5632.3501,
+              "roi": 0.81,
+              "mdd": 20,
+              "winRate": 82.35
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 6,
               "pnl": 5632.3501,
@@ -801371,6 +802821,16 @@ window.PLATFORM_GENERATED={
               "mdd": 11.23,
               "winRate": 60
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 6771.04,
+              "pnl": 373.77,
+              "roi": 12.36,
+              "mdd": 11.23,
+              "winRate": 60
+            }
           }
         ],
         "daily": [
@@ -801708,6 +803168,16 @@ window.PLATFORM_GENERATED={
             "at": "2026-12-05T20:33:43.737Z",
             "metrics": {
               "aum": 6781.04,
+              "pnl": 373.77,
+              "roi": 12.36,
+              "mdd": 11.23,
+              "winRate": 60
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 6771.04,
               "pnl": 373.77,
               "roi": 12.36,
               "mdd": 11.23,
@@ -804744,6 +806214,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -4697.30611542,
               "sharpe": -4.09321724
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 71742.77503352,
+              "days": 53,
+              "pnl": -47.63979842,
+              "roi": -1.83757944,
+              "mdd": 1.8022171,
+              "followerPnl": -4697.77785575,
+              "sharpe": -4.09178387
+            }
           }
         ],
         "daily": [
@@ -805149,6 +806631,18 @@ window.PLATFORM_GENERATED={
               "mdd": 1.888003,
               "followerPnl": -4697.30611542,
               "sharpe": -4.09321724
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 71742.77503352,
+              "days": 53,
+              "pnl": -47.63979842,
+              "roi": -1.83757944,
+              "mdd": 1.8022171,
+              "followerPnl": -4697.77785575,
+              "sharpe": -4.09178387
             }
           }
         ]
@@ -808965,6 +810459,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -709.45736321,
               "sharpe": 0.55612776
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 18456.47704703,
+              "days": 198,
+              "pnl": 4533.79561035,
+              "roi": 45.08718549,
+              "mdd": 24.869462,
+              "followerPnl": -700.59620656,
+              "sharpe": 0.52889019
+            }
           }
         ],
         "daily": [
@@ -809134,6 +810640,18 @@ window.PLATFORM_GENERATED={
               "mdd": 25.108086,
               "followerPnl": -709.45736321,
               "sharpe": 0.55612776
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 18456.47704703,
+              "days": 198,
+              "pnl": 4533.79561035,
+              "roi": 45.08718549,
+              "mdd": 24.869462,
+              "followerPnl": -700.59620656,
+              "sharpe": 0.52889019
             }
           }
         ]
@@ -819384,6 +820902,14 @@ window.PLATFORM_GENERATED={
               "pnl": 3277.56,
               "roi": 10.72
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 52.59,
+              "pnl": 3223.95,
+              "roi": 10.04
+            }
           }
         ],
         "daily": [
@@ -819641,6 +821167,14 @@ window.PLATFORM_GENERATED={
               "aum": 52.56,
               "pnl": 3277.56,
               "roi": 10.72
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 52.59,
+              "pnl": 3223.95,
+              "roi": 10.04
             }
           }
         ]
@@ -820139,6 +821673,16 @@ window.PLATFORM_GENERATED={
               "mdd": 49.79,
               "winRate": 56.87
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 17634.07829,
+              "roi": 14.69,
+              "mdd": 40.22,
+              "winRate": 55.75
+            }
           }
         ],
         "daily": [
@@ -820400,6 +821944,16 @@ window.PLATFORM_GENERATED={
               "roi": 15.99,
               "mdd": 49.79,
               "winRate": 56.87
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 17634.07829,
+              "roi": 14.69,
+              "mdd": 40.22,
+              "winRate": 55.75
             }
           }
         ]
@@ -824065,6 +825619,17 @@ window.PLATFORM_GENERATED={
               "trades": 83,
               "assets": 58.50749464
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 31285.73379777,
+              "roi": 2.65014062,
+              "winRate": 0.8,
+              "volume": 83723.16459998,
+              "trades": 82,
+              "assets": 54.50743213
+            }
           }
         ],
         "daily": [
@@ -824198,6 +825763,17 @@ window.PLATFORM_GENERATED={
               "volume": 84577.39883198,
               "trades": 83,
               "assets": 58.50749464
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 31285.73379777,
+              "roi": 2.65014062,
+              "winRate": 0.8,
+              "volume": 83723.16459998,
+              "trades": 82,
+              "assets": 54.50743213
             }
           }
         ]
@@ -829104,6 +830680,14 @@ window.PLATFORM_GENERATED={
               "pnl": 491.64,
               "roi": 4.19
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 2556.6,
+              "roi": 11.88
+            }
           }
         ],
         "daily": [
@@ -829249,6 +830833,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 491.64,
               "roi": 4.19
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 2556.6,
+              "roi": 11.88
             }
           }
         ]
@@ -831797,6 +833389,17 @@ window.PLATFORM_GENERATED={
               "trades": 5850,
               "assets": 19.18101674
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 20707.55402175,
+              "roi": 0.23047616,
+              "winRate": 0.7381,
+              "volume": 205460.54207354,
+              "trades": 5437,
+              "assets": 18.17993792
+            }
           }
         ],
         "daily": [
@@ -832084,6 +833687,17 @@ window.PLATFORM_GENERATED={
               "volume": 216947.79136231,
               "trades": 5850,
               "assets": 19.18101674
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 20707.55402175,
+              "roi": 0.23047616,
+              "winRate": 0.7381,
+              "volume": 205460.54207354,
+              "trades": 5437,
+              "assets": 18.17993792
             }
           }
         ]
@@ -836066,6 +837680,16 @@ window.PLATFORM_GENERATED={
               "mdd": 53.53,
               "winRate": 90.91
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 22752.02,
+              "pnl": 1257.74,
+              "roi": 7.05,
+              "mdd": 53.53,
+              "winRate": 90.91
+            }
           }
         ],
         "daily": [
@@ -836345,6 +837969,16 @@ window.PLATFORM_GENERATED={
               "aum": 22479.79,
               "pnl": 1147.02,
               "roi": 6.43,
+              "mdd": 53.53,
+              "winRate": 90.91
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 22752.02,
+              "pnl": 1257.74,
+              "roi": 7.05,
               "mdd": 53.53,
               "winRate": 90.91
             }
@@ -840126,6 +841760,16 @@ window.PLATFORM_GENERATED={
               "mdd": 33.33,
               "winRate": 92.59
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 87,
+              "pnl": 820429.3912,
+              "roi": 75.14,
+              "mdd": 24.13,
+              "winRate": 92.59
+            }
           }
         ],
         "daily": [
@@ -840376,6 +842020,16 @@ window.PLATFORM_GENERATED={
               "pnl": 847664.3912,
               "roi": 78.28,
               "mdd": 33.33,
+              "winRate": 92.59
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 87,
+              "pnl": 820429.3912,
+              "roi": 75.14,
+              "mdd": 24.13,
               "winRate": 92.59
             }
           }
@@ -841877,6 +843531,17 @@ window.PLATFORM_GENERATED={
               "trades": 480,
               "assets": 43.22633172
             }
+          },
+          {
+            "at": "2026-12-06T07:37:52.431Z",
+            "metrics": {
+              "pnl": 31113.8069854,
+              "roi": 0.61358873,
+              "winRate": 0.6885,
+              "volume": 152021.70748072,
+              "trades": 480,
+              "assets": 43.22633172
+            }
           }
         ],
         "daily": [
@@ -842201,6 +843866,17 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 31113.8069854,
+              "roi": 0.61358873,
+              "winRate": 0.6885,
+              "volume": 152021.70748072,
+              "trades": 480,
+              "assets": 43.22633172
+            }
+          },
+          {
+            "at": "2026-12-06T07:37:52.431Z",
             "metrics": {
               "pnl": 31113.8069854,
               "roi": 0.61358873,
@@ -843014,6 +844690,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 7.14
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 2,
+              "pnl": 11475.33244,
+              "roi": 509.86,
+              "mdd": 0,
+              "winRate": 7.14
+            }
           }
         ],
         "daily": [
@@ -843123,6 +844809,16 @@ window.PLATFORM_GENERATED={
               "followers": 1,
               "pnl": 12540.52369,
               "roi": 557.19,
+              "mdd": 0,
+              "winRate": 7.14
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 2,
+              "pnl": 11475.33244,
+              "roi": 509.86,
               "mdd": 0,
               "winRate": 7.14
             }
@@ -844313,6 +846009,13 @@ window.PLATFORM_GENERATED={
               "pnl": 821.32367717,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 821.32367717,
+              "followerPnl": 0
+            }
           }
         ],
         "daily": [
@@ -844416,6 +846119,13 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 821.32367717,
+              "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "pnl": 821.32367717,
               "followerPnl": 0
@@ -846445,6 +848155,14 @@ window.PLATFORM_GENERATED={
               "pnl": 2086.34,
               "roi": 5.12
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 34902.36,
+              "pnl": 3711.19,
+              "roi": 7.47
+            }
           }
         ],
         "daily": [
@@ -846630,6 +848348,14 @@ window.PLATFORM_GENERATED={
               "aum": 34173.6,
               "pnl": 2086.34,
               "roi": 5.12
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 34902.36,
+              "pnl": 3711.19,
+              "roi": 7.47
             }
           }
         ]
@@ -847737,6 +849463,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 76.47
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 6348.00961,
+              "roi": 62.56,
+              "mdd": 0,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -847838,6 +849574,16 @@ window.PLATFORM_GENERATED={
               "roi": 64.33,
               "mdd": 0,
               "winRate": 76.47
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 6348.00961,
+              "roi": 62.56,
+              "mdd": 0,
+              "winRate": 75
             }
           }
         ]
@@ -848540,6 +850286,13 @@ window.PLATFORM_GENERATED={
               "pnl": 789.01732952,
               "followerPnl": -36.94283827
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 786.05504281,
+              "followerPnl": -37.34401209
+            }
           }
         ],
         "daily": [
@@ -848632,6 +850385,13 @@ window.PLATFORM_GENERATED={
             "metrics": {
               "pnl": 789.01732952,
               "followerPnl": -36.94283827
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 786.05504281,
+              "followerPnl": -37.34401209
             }
           }
         ]
@@ -853494,6 +855254,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -108756.8574101,
               "sharpe": -0.57571966
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 286677.69211494,
+              "days": 871,
+              "pnl": -51528.03691727,
+              "roi": -20.69233105,
+              "mdd": 20.663396,
+              "followerPnl": -106627.10845865,
+              "sharpe": -0.57257963
+            }
           }
         ],
         "daily": [
@@ -853783,6 +855555,18 @@ window.PLATFORM_GENERATED={
               "mdd": 22.027336,
               "followerPnl": -108756.8574101,
               "sharpe": -0.57571966
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 286677.69211494,
+              "days": 871,
+              "pnl": -51528.03691727,
+              "roi": -20.69233105,
+              "mdd": 20.663396,
+              "followerPnl": -106627.10845865,
+              "sharpe": -0.57257963
             }
           }
         ]
@@ -855905,6 +857689,13 @@ window.PLATFORM_GENERATED={
               "pnl": 593.53378072,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 593.53378072,
+              "followerPnl": 0
+            }
           }
         ],
         "daily": [
@@ -855945,6 +857736,13 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 593.53378072,
+              "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "pnl": 593.53378072,
               "followerPnl": 0
@@ -856210,6 +858008,17 @@ window.PLATFORM_GENERATED={
               "trades": 619,
               "assets": 17.93857846
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 20594.45725189,
+              "roi": 0.36172029,
+              "winRate": 0.2745,
+              "volume": 142433.48024891,
+              "trades": 618,
+              "assets": 16.93815698
+            }
           }
         ],
         "daily": [
@@ -856343,6 +858152,17 @@ window.PLATFORM_GENERATED={
               "volume": 142246.93266336,
               "trades": 619,
               "assets": 17.93857846
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 20594.45725189,
+              "roi": 0.36172029,
+              "winRate": 0.2745,
+              "volume": 142433.48024891,
+              "trades": 618,
+              "assets": 16.93815698
             }
           }
         ]
@@ -856949,6 +858769,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -1371.99801886,
               "sharpe": 0.18007892
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 7509.22351562,
+              "days": 62,
+              "pnl": 249.89532846,
+              "roi": 30.1541838,
+              "mdd": 29.294933,
+              "followerPnl": -1366.84525088,
+              "sharpe": 0.17126551
+            }
           }
         ],
         "daily": [
@@ -857214,6 +859046,18 @@ window.PLATFORM_GENERATED={
               "mdd": 29.294933,
               "followerPnl": -1371.99801886,
               "sharpe": 0.18007892
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 7509.22351562,
+              "days": 62,
+              "pnl": 249.89532846,
+              "roi": 30.1541838,
+              "mdd": 29.294933,
+              "followerPnl": -1366.84525088,
+              "sharpe": 0.17126551
             }
           }
         ]
@@ -860365,6 +862209,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 75
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 18,
+              "pnl": 22308.20742,
+              "roi": 1835.63,
+              "mdd": 0,
+              "winRate": 75
+            }
           }
         ],
         "daily": [
@@ -860454,6 +862308,16 @@ window.PLATFORM_GENERATED={
               "followers": 15,
               "pnl": 22950.92166,
               "roi": 1888.52,
+              "mdd": 0,
+              "winRate": 75
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 18,
+              "pnl": 22308.20742,
+              "roi": 1835.63,
               "mdd": 0,
               "winRate": 75
             }
@@ -863061,6 +864925,17 @@ window.PLATFORM_GENERATED={
               "trades": 90,
               "assets": 0.06609965
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 23383.97591691,
+              "roi": 1.50395057,
+              "winRate": 0.5,
+              "volume": 58945.75734965,
+              "trades": 69,
+              "assets": 0.06609965
+            }
           }
         ],
         "daily": [
@@ -863303,6 +865178,17 @@ window.PLATFORM_GENERATED={
               "winRate": 0.5714,
               "volume": 113882.97973778,
               "trades": 90,
+              "assets": 0.06609965
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 23383.97591691,
+              "roi": 1.50395057,
+              "winRate": 0.5,
+              "volume": 58945.75734965,
+              "trades": 69,
               "assets": 0.06609965
             }
           }
@@ -863732,6 +865618,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 2114.14946761,
               "sharpe": -1.34784958
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1426.26093738,
+              "days": 590,
+              "pnl": -572.59526513,
+              "roi": -33.47318916,
+              "mdd": 34.719801,
+              "followerPnl": 2116.02885816,
+              "sharpe": -1.35953604
+            }
           }
         ],
         "daily": [
@@ -863985,6 +865883,18 @@ window.PLATFORM_GENERATED={
               "mdd": 35.001534,
               "followerPnl": 2114.14946761,
               "sharpe": -1.34784958
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1426.26093738,
+              "days": 590,
+              "pnl": -572.59526513,
+              "roi": -33.47318916,
+              "mdd": 34.719801,
+              "followerPnl": 2116.02885816,
+              "sharpe": -1.35953604
             }
           }
         ]
@@ -864305,6 +866215,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 2032.79825397,
               "sharpe": -0.96521299
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1214.87092346,
+              "days": 815,
+              "pnl": -269.85458921,
+              "roi": -19.90567991,
+              "mdd": 20.731896,
+              "followerPnl": 2036.8848573,
+              "sharpe": -0.93974113
+            }
           }
         ],
         "daily": [
@@ -864498,6 +866420,18 @@ window.PLATFORM_GENERATED={
               "mdd": 21.931763,
               "followerPnl": 2032.79825397,
               "sharpe": -0.96521299
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1214.87092346,
+              "days": 815,
+              "pnl": -269.85458921,
+              "roi": -19.90567991,
+              "mdd": 20.731896,
+              "followerPnl": 2036.8848573,
+              "sharpe": -0.93974113
             }
           }
         ]
@@ -864924,6 +866858,17 @@ window.PLATFORM_GENERATED={
               "mdd": 0.04506131,
               "followerPnl": 42.64961883
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 31108.03325775,
+              "days": 29,
+              "pnl": 894.09318411,
+              "roi": 2.98031061,
+              "mdd": 0.04506131,
+              "followerPnl": 42.31380728
+            }
           }
         ],
         "daily": [
@@ -865156,6 +867101,17 @@ window.PLATFORM_GENERATED={
               "roi": 2.98034815,
               "mdd": 0.04506131,
               "followerPnl": 42.64961883
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 31108.03325775,
+              "days": 29,
+              "pnl": 894.09318411,
+              "roi": 2.98031061,
+              "mdd": 0.04506131,
+              "followerPnl": 42.31380728
             }
           }
         ]
@@ -865457,6 +867413,16 @@ window.PLATFORM_GENERATED={
               "mdd": 69.93,
               "winRate": 77.7
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 966.28204,
+              "roi": 8.13,
+              "mdd": 69.93,
+              "winRate": 77.7
+            }
           }
         ],
         "daily": [
@@ -865552,6 +867518,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 966.28204,
+              "roi": 8.13,
+              "mdd": 69.93,
+              "winRate": 77.7
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 0,
               "pnl": 966.28204,
@@ -867491,6 +869467,13 @@ window.PLATFORM_GENERATED={
               "pnl": 845.84609819,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 845.84609819,
+              "followerPnl": 0
+            }
           }
         ],
         "daily": [
@@ -867545,6 +869528,13 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 845.84609819,
+              "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "pnl": 845.84609819,
               "followerPnl": 0
@@ -871771,6 +873761,16 @@ window.PLATFORM_GENERATED={
               "mdd": 25,
               "winRate": 44.44
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 6217.55016,
+              "roi": 37.26,
+              "mdd": 25,
+              "winRate": 44.44
+            }
           }
         ],
         "daily": [
@@ -871866,6 +873866,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 6217.55016,
+              "roi": 37.26,
+              "mdd": 25,
+              "winRate": 44.44
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 0,
               "pnl": 6217.55016,
@@ -877674,6 +879684,14 @@ window.PLATFORM_GENERATED={
               "pnl": 5955.52,
               "roi": 142.04
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 5855.37,
+              "roi": 140.15
+            }
           }
         ],
         "daily": [
@@ -877803,6 +879821,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 5955.52,
               "roi": 142.04
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 5855.37,
+              "roi": 140.15
             }
           }
         ]
@@ -879774,6 +881800,17 @@ window.PLATFORM_GENERATED={
               "mdd": 13.620032,
               "followerPnl": -115.33213591
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 5062.02986601,
+              "days": 15,
+              "pnl": 1347.04572118,
+              "roi": 83.56570393,
+              "mdd": 13.499829,
+              "followerPnl": -99.65495508
+            }
           }
         ],
         "daily": [
@@ -879940,6 +881977,17 @@ window.PLATFORM_GENERATED={
               "roi": 81.17748401,
               "mdd": 13.620032,
               "followerPnl": -115.33213591
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 5062.02986601,
+              "days": 15,
+              "pnl": 1347.04572118,
+              "roi": 83.56570393,
+              "mdd": 13.499829,
+              "followerPnl": -99.65495508
             }
           }
         ]
@@ -881839,6 +883887,14 @@ window.PLATFORM_GENERATED={
               "pnl": 1351,
               "roi": 45.13
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 3550.08,
+              "pnl": 1337.41,
+              "roi": 44.6
+            }
           }
         ],
         "daily": [
@@ -881928,6 +883984,14 @@ window.PLATFORM_GENERATED={
               "aum": 3561.97,
               "pnl": 1351,
               "roi": 45.13
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 3550.08,
+              "pnl": 1337.41,
+              "roi": 44.6
             }
           }
         ]
@@ -882335,6 +884399,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 100
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 5,
+              "pnl": 2076.9319,
+              "roi": 720.91,
+              "mdd": 0,
+              "winRate": 100
+            }
           }
         ],
         "daily": [
@@ -882384,6 +884458,16 @@ window.PLATFORM_GENERATED={
               "followers": 4,
               "pnl": 2244.5479,
               "roi": 779.09,
+              "mdd": 0,
+              "winRate": 100
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 5,
+              "pnl": 2076.9319,
+              "roi": 720.91,
               "mdd": 0,
               "winRate": 100
             }
@@ -882800,6 +884884,16 @@ window.PLATFORM_GENERATED={
               "mdd": 68.07,
               "winRate": 96.15
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2901.97,
+              "pnl": 904.79,
+              "roi": 111.75,
+              "mdd": 68.07,
+              "winRate": 96.15
+            }
           }
         ],
         "daily": [
@@ -882929,6 +885023,16 @@ window.PLATFORM_GENERATED={
               "aum": 2840.32,
               "pnl": 864.69,
               "roi": 71.48,
+              "mdd": 68.07,
+              "winRate": 96.15
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2901.97,
+              "pnl": 904.79,
+              "roi": 111.75,
               "mdd": 68.07,
               "winRate": 96.15
             }
@@ -883867,6 +885971,17 @@ window.PLATFORM_GENERATED={
               "trades": 199,
               "assets": 0.01307576
             }
+          },
+          {
+            "at": "2026-12-06T07:37:52.431Z",
+            "metrics": {
+              "pnl": 21628.52054368,
+              "roi": 0.30300994,
+              "winRate": 0.5,
+              "volume": 149033.74020595,
+              "trades": 199,
+              "assets": 0.01307576
+            }
           }
         ],
         "daily": [
@@ -883938,6 +886053,17 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 21628.52054368,
+              "roi": 0.30300994,
+              "winRate": 0.5,
+              "volume": 149033.74020595,
+              "trades": 199,
+              "assets": 0.01307576
+            }
+          },
+          {
+            "at": "2026-12-06T07:37:52.431Z",
             "metrics": {
               "pnl": 21628.52054368,
               "roi": 0.30300994,
@@ -884418,6 +886544,16 @@ window.PLATFORM_GENERATED={
               "mdd": 100,
               "winRate": 46.75
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 14727.550818,
+              "roi": 3.54,
+              "mdd": 100,
+              "winRate": 50.29
+            }
           }
         ],
         "daily": [
@@ -884449,6 +886585,16 @@ window.PLATFORM_GENERATED={
               "roi": 3.86,
               "mdd": 100,
               "winRate": 46.75
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 14727.550818,
+              "roi": 3.54,
+              "mdd": 100,
+              "winRate": 50.29
             }
           }
         ]
@@ -884816,6 +886962,16 @@ window.PLATFORM_GENERATED={
               "mdd": 100,
               "winRate": 32.21
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 3178.57483,
+              "roi": 2.03,
+              "mdd": 100,
+              "winRate": 32.05
+            }
           }
         ],
         "daily": [
@@ -884907,6 +887063,16 @@ window.PLATFORM_GENERATED={
               "roi": 2.59,
               "mdd": 100,
               "winRate": 32.21
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 3178.57483,
+              "roi": 2.03,
+              "mdd": 100,
+              "winRate": 32.05
             }
           }
         ]
@@ -886002,6 +888168,17 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 6534.02,
+              "days": 15,
+              "pnl": 500,
+              "roi": 100,
+              "mdd": 0,
+              "followerPnl": 0
+            }
           }
         ],
         "daily": [
@@ -886142,6 +888319,17 @@ window.PLATFORM_GENERATED={
             "metrics": {
               "aum": 2730.09,
               "days": 14,
+              "pnl": 500,
+              "roi": 100,
+              "mdd": 0,
+              "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 6534.02,
+              "days": 15,
               "pnl": 500,
               "roi": 100,
               "mdd": 0,
@@ -886418,6 +888606,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -20.77320154,
               "sharpe": 1.24474694
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2474.08701526,
+              "days": 48,
+              "pnl": 743.08324348,
+              "roi": 50.82386169,
+              "mdd": 20.50808,
+              "followerPnl": -19.3096332,
+              "sharpe": 1.2204116
+            }
           }
         ],
         "daily": [
@@ -886575,6 +888775,18 @@ window.PLATFORM_GENERATED={
               "mdd": 20.748421,
               "followerPnl": -20.77320154,
               "sharpe": 1.24474694
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2474.08701526,
+              "days": 48,
+              "pnl": 743.08324348,
+              "roi": 50.82386169,
+              "mdd": 20.50808,
+              "followerPnl": -19.3096332,
+              "sharpe": 1.2204116
             }
           }
         ]
@@ -886847,6 +889059,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -44.45489279,
               "sharpe": 0.56963757
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 18768.86087598,
+              "days": 106,
+              "pnl": 1974.88063668,
+              "roi": 21.67117789,
+              "mdd": 15.376792,
+              "followerPnl": 64.58901415,
+              "sharpe": 0.6037323
+            }
           }
         ],
         "daily": [
@@ -887004,6 +889228,18 @@ window.PLATFORM_GENERATED={
               "mdd": 15.767641,
               "followerPnl": -44.45489279,
               "sharpe": 0.56963757
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 18768.86087598,
+              "days": 106,
+              "pnl": 1974.88063668,
+              "roi": 21.67117789,
+              "mdd": 15.376792,
+              "followerPnl": 64.58901415,
+              "sharpe": 0.6037323
             }
           }
         ]
@@ -888688,6 +890924,17 @@ window.PLATFORM_GENERATED={
               "trades": 4467,
               "assets": 1.40303878
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 22670.23954772,
+              "roi": 0.0644418,
+              "winRate": 0.4692,
+              "volume": 786770.55642536,
+              "trades": 4310,
+              "assets": 1.40293122
+            }
           }
         ],
         "daily": [
@@ -888755,6 +891002,17 @@ window.PLATFORM_GENERATED={
               "volume": 844921.65258595,
               "trades": 4467,
               "assets": 1.40303878
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 22670.23954772,
+              "roi": 0.0644418,
+              "winRate": 0.4692,
+              "volume": 786770.55642536,
+              "trades": 4310,
+              "assets": 1.40293122
             }
           }
         ]
@@ -889636,6 +891894,17 @@ window.PLATFORM_GENERATED={
               "trades": 333,
               "assets": 0.54423961
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 33600.49731272,
+              "roi": 0.40776191,
+              "winRate": 0.1923,
+              "volume": 267362.74008794,
+              "trades": 332,
+              "assets": 0.54423961
+            }
           }
         ],
         "daily": [
@@ -889779,6 +892048,17 @@ window.PLATFORM_GENERATED={
               "winRate": 0.2222,
               "volume": 267363.78138754,
               "trades": 333,
+              "assets": 0.54423961
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 33600.49731272,
+              "roi": 0.40776191,
+              "winRate": 0.1923,
+              "volume": 267362.74008794,
+              "trades": 332,
               "assets": 0.54423961
             }
           }
@@ -890113,6 +892393,14 @@ window.PLATFORM_GENERATED={
               "pnl": 498.16,
               "roi": 37.9
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1904.91,
+              "pnl": 608.26,
+              "roi": 41.41
+            }
           }
         ],
         "daily": [
@@ -890210,6 +892498,14 @@ window.PLATFORM_GENERATED={
               "aum": 1820.71,
               "pnl": 498.16,
               "roi": 37.9
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1904.91,
+              "pnl": 608.26,
+              "roi": 41.41
             }
           }
         ]
@@ -891102,6 +893398,17 @@ window.PLATFORM_GENERATED={
               "trades": 241,
               "assets": 0.40757259
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 20376.26198982,
+              "roi": 0.39066208,
+              "winRate": 0.0769,
+              "volume": 179710.94297845,
+              "trades": 241,
+              "assets": 0.40757259
+            }
           }
         ],
         "daily": [
@@ -891228,6 +893535,17 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 20376.26198982,
+              "roi": 0.39066208,
+              "winRate": 0.0769,
+              "volume": 179710.94297845,
+              "trades": 241,
+              "assets": 0.40757259
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "pnl": 20376.26198982,
               "roi": 0.39066208,
@@ -891535,6 +893853,16 @@ window.PLATFORM_GENERATED={
               "mdd": 26.53,
               "winRate": 90
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 1997.13630206,
+              "roi": 73.73,
+              "mdd": 21.88,
+              "winRate": 90.47
+            }
           }
         ],
         "daily": [
@@ -891606,6 +893934,16 @@ window.PLATFORM_GENERATED={
               "roi": 75.83,
               "mdd": 26.53,
               "winRate": 90
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 1997.13630206,
+              "roi": 73.73,
+              "mdd": 21.88,
+              "winRate": 90.47
             }
           }
         ]
@@ -892089,6 +894427,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 10.18616629,
               "sharpe": -1.35391381
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 4561.9341128,
+              "days": 487,
+              "pnl": 886.23334304,
+              "roi": 24.3519149,
+              "mdd": 18.427995,
+              "followerPnl": -2.27703803,
+              "sharpe": -1.37570687
+            }
           }
         ],
         "daily": [
@@ -892198,6 +894548,18 @@ window.PLATFORM_GENERATED={
               "mdd": 17.69338,
               "followerPnl": 10.18616629,
               "sharpe": -1.35391381
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 4561.9341128,
+              "days": 487,
+              "pnl": 886.23334304,
+              "roi": 24.3519149,
+              "mdd": 18.427995,
+              "followerPnl": -2.27703803,
+              "sharpe": -1.37570687
             }
           }
         ]
@@ -892568,6 +894930,14 @@ window.PLATFORM_GENERATED={
               "pnl": 614.84,
               "roi": 53.65
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 619.49,
+              "roi": 54
+            }
           }
         ],
         "daily": [
@@ -892593,6 +894963,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 614.84,
               "roi": 53.65
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 619.49,
+              "roi": 54
             }
           }
         ]
@@ -893662,6 +896040,16 @@ window.PLATFORM_GENERATED={
               "mdd": 100,
               "winRate": 25
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 148.79,
+              "pnl": 421.85,
+              "roi": 260.36,
+              "mdd": 100,
+              "winRate": 27.12
+            }
           }
         ],
         "daily": [
@@ -893713,6 +896101,16 @@ window.PLATFORM_GENERATED={
               "roi": 250.78,
               "mdd": 100,
               "winRate": 25
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 148.79,
+              "pnl": 421.85,
+              "roi": 260.36,
+              "mdd": 100,
+              "winRate": 27.12
             }
           }
         ]
@@ -894041,6 +896439,17 @@ window.PLATFORM_GENERATED={
               "trades": 4367,
               "assets": 3.59823906
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 22886.98698387,
+              "roi": 0.12039455,
+              "winRate": 0.4024,
+              "volume": 426951.0639701,
+              "trades": 4200,
+              "assets": 3.59823906
+            }
           }
         ],
         "daily": [
@@ -894140,6 +896549,17 @@ window.PLATFORM_GENERATED={
               "winRate": 0.3964,
               "volume": 458116.3400118,
               "trades": 4367,
+              "assets": 3.59823906
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 22886.98698387,
+              "roi": 0.12039455,
+              "winRate": 0.4024,
+              "volume": 426951.0639701,
+              "trades": 4200,
               "assets": 3.59823906
             }
           }
@@ -894678,6 +897098,17 @@ window.PLATFORM_GENERATED={
               "trades": 572,
               "assets": 0.05529615
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 22352.82847672,
+              "roi": 0.43953089,
+              "winRate": 0.2466,
+              "volume": 159336.71007979,
+              "trades": 523,
+              "assets": 0.05529615
+            }
           }
         ],
         "daily": [
@@ -894777,6 +897208,17 @@ window.PLATFORM_GENERATED={
               "winRate": 0.275,
               "volume": 171518.38267226,
               "trades": 572,
+              "assets": 0.05529615
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 22352.82847672,
+              "roi": 0.43953089,
+              "winRate": 0.2466,
+              "volume": 159336.71007979,
+              "trades": 523,
               "assets": 0.05529615
             }
           }
@@ -896963,6 +899405,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 2785.72393,
+              "roi": 76.4,
+              "mdd": 0,
+              "winRate": 60
+            }
           }
         ],
         "daily": [
@@ -897014,6 +899466,16 @@ window.PLATFORM_GENERATED={
               "roi": 65.51,
               "mdd": 0,
               "winRate": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 2785.72393,
+              "roi": 76.4,
+              "mdd": 0,
+              "winRate": 60
             }
           }
         ]
@@ -897180,6 +899642,16 @@ window.PLATFORM_GENERATED={
               "mdd": 100,
               "winRate": 38.57
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 4429.8031,
+              "roi": 21.84,
+              "mdd": 100,
+              "winRate": 34.69
+            }
           }
         ],
         "daily": [
@@ -897231,6 +899703,16 @@ window.PLATFORM_GENERATED={
               "roi": 34.14,
               "mdd": 100,
               "winRate": 38.57
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 4429.8031,
+              "roi": 21.84,
+              "mdd": 100,
+              "winRate": 34.69
             }
           }
         ]
@@ -897578,6 +900060,16 @@ window.PLATFORM_GENERATED={
               "mdd": 60.52,
               "winRate": 93.75
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 11489.31,
+              "pnl": 2772.51,
+              "roi": 139.15,
+              "mdd": 60.52,
+              "winRate": 94.12
+            }
           }
         ],
         "daily": [
@@ -897639,6 +900131,16 @@ window.PLATFORM_GENERATED={
               "roi": 134.72,
               "mdd": 60.52,
               "winRate": 93.75
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 11489.31,
+              "pnl": 2772.51,
+              "roi": 139.15,
+              "mdd": 60.52,
+              "winRate": 94.12
             }
           }
         ]
@@ -898038,6 +900540,13 @@ window.PLATFORM_GENERATED={
               "pnl": 830.31619911,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 831.47719911,
+              "followerPnl": 0
+            }
           }
         ],
         "daily": [
@@ -898066,6 +900575,13 @@ window.PLATFORM_GENERATED={
             "at": "2026-12-05T20:33:43.737Z",
             "metrics": {
               "pnl": 830.31619911,
+              "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 831.47719911,
               "followerPnl": 0
             }
           }
@@ -898231,6 +900747,17 @@ window.PLATFORM_GENERATED={
               "trades": 1158,
               "assets": 75.56320534
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 54381.15373805,
+              "roi": 0.03542955,
+              "winRate": 0.84,
+              "volume": 3191086.31258291,
+              "trades": 1092,
+              "assets": 91.3738156
+            }
           }
         ],
         "daily": [
@@ -898287,6 +900814,17 @@ window.PLATFORM_GENERATED={
               "volume": 3622614.74769554,
               "trades": 1158,
               "assets": 75.56320534
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 54381.15373805,
+              "roi": 0.03542955,
+              "winRate": 0.84,
+              "volume": 3191086.31258291,
+              "trades": 1092,
+              "assets": 91.3738156
             }
           }
         ]
@@ -898639,6 +901177,16 @@ window.PLATFORM_GENERATED={
               "mdd": 97.42,
               "winRate": 50.31
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 3800.08968,
+              "roi": 6.09,
+              "mdd": 97.42,
+              "winRate": 51.51
+            }
           }
         ],
         "daily": [
@@ -898680,6 +901228,16 @@ window.PLATFORM_GENERATED={
               "roi": 5.8,
               "mdd": 97.42,
               "winRate": 50.31
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 3800.08968,
+              "roi": 6.09,
+              "mdd": 97.42,
+              "winRate": 51.51
             }
           }
         ]
@@ -899052,6 +901610,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 1787.69990215,
               "sharpe": 1.09999873
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 10008.01625912,
+              "days": 445,
+              "pnl": -3.21579466,
+              "roi": -0.29980892,
+              "mdd": 5.0492127,
+              "followerPnl": 1795.91543645,
+              "sharpe": 1.09776382
+            }
           }
         ],
         "daily": [
@@ -899077,6 +901647,18 @@ window.PLATFORM_GENERATED={
               "mdd": 5.0492127,
               "followerPnl": 1787.69990215,
               "sharpe": 1.09999873
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 10008.01625912,
+              "days": 445,
+              "pnl": -3.21579466,
+              "roi": -0.29980892,
+              "mdd": 5.0492127,
+              "followerPnl": 1795.91543645,
+              "sharpe": 1.09776382
             }
           }
         ]
@@ -899506,6 +902088,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 39.84
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 14607.31526567,
+              "roi": 3.16,
+              "mdd": 0,
+              "winRate": 39.84
+            }
           }
         ],
         "daily": [
@@ -899533,6 +902125,16 @@ window.PLATFORM_GENERATED={
             "at": "2026-12-05T20:33:43.737Z",
             "metrics": {
               "followers": 0,
+              "pnl": 14607.31526567,
+              "roi": 3.16,
+              "mdd": 0,
+              "winRate": 39.84
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
               "pnl": 14607.31526567,
               "roi": 3.16,
               "mdd": 0,
@@ -899644,6 +902246,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 100
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 20460.54705,
+              "roi": 69.43,
+              "mdd": 0,
+              "winRate": 100
+            }
           }
         ],
         "daily": [
@@ -899673,6 +902285,16 @@ window.PLATFORM_GENERATED={
               "followers": 1,
               "pnl": 17999.57615,
               "roi": 71.73,
+              "mdd": 0,
+              "winRate": 100
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 20460.54705,
+              "roi": 69.43,
               "mdd": 0,
               "winRate": 100
             }
@@ -899805,6 +902427,13 @@ window.PLATFORM_GENERATED={
               "pnl": 1411.03411561,
               "followerPnl": 536.79368947
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 1411.03411561,
+              "followerPnl": 536.79368946
+            }
           }
         ],
         "daily": [
@@ -899827,6 +902456,13 @@ window.PLATFORM_GENERATED={
             "metrics": {
               "pnl": 1411.03411561,
               "followerPnl": 536.79368947
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 1411.03411561,
+              "followerPnl": 536.79368946
             }
           }
         ]
@@ -899890,6 +902526,17 @@ window.PLATFORM_GENERATED={
               "trades": 441,
               "assets": 0.01218226
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 24166.1089817,
+              "roi": 0.25385364,
+              "winRate": 0.5211,
+              "volume": 240698.77486436,
+              "trades": 430,
+              "assets": 0.01218226
+            }
           }
         ],
         "daily": [
@@ -899923,6 +902570,17 @@ window.PLATFORM_GENERATED={
               "winRate": 0.5139,
               "volume": 246058.28405745,
               "trades": 441,
+              "assets": 0.01218226
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 24166.1089817,
+              "roi": 0.25385364,
+              "winRate": 0.5211,
+              "volume": 240698.77486436,
+              "trades": 430,
               "assets": 0.01218226
             }
           }
@@ -899980,6 +902638,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -193528.58977304,
               "sharpe": 0.7062452
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 657236.51947856,
+              "days": 944,
+              "pnl": -198783.07995489,
+              "roi": -27.58022491,
+              "mdd": 29.738743,
+              "followerPnl": -187222.53985032,
+              "sharpe": 0.48946082
+            }
           }
         ],
         "daily": [
@@ -900005,6 +902675,18 @@ window.PLATFORM_GENERATED={
               "mdd": 30.395337,
               "followerPnl": -193528.58977304,
               "sharpe": 0.7062452
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 657236.51947856,
+              "days": 944,
+              "pnl": -198783.07995489,
+              "roi": -27.58022491,
+              "mdd": 29.738743,
+              "followerPnl": -187222.53985032,
+              "sharpe": 0.48946082
             }
           }
         ]
@@ -900045,6 +902727,14 @@ window.PLATFORM_GENERATED={
               "pnl": 1275.23,
               "roi": 23.1
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 57559.61,
+              "pnl": 1377.87,
+              "roi": 24.93
+            }
           }
         ],
         "daily": [
@@ -900062,6 +902752,14 @@ window.PLATFORM_GENERATED={
               "aum": 62411.45,
               "pnl": 1275.23,
               "roi": 23.1
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 57559.61,
+              "pnl": 1377.87,
+              "roi": 24.93
             }
           }
         ]
@@ -900227,6 +902925,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 50.44
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 7072.17222,
+              "roi": 4.46,
+              "mdd": 0,
+              "winRate": 46.97
+            }
           }
         ],
         "daily": [
@@ -900248,6 +902956,16 @@ window.PLATFORM_GENERATED={
               "roi": 14.86,
               "mdd": 0,
               "winRate": 50.44
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 7072.17222,
+              "roi": 4.46,
+              "mdd": 0,
+              "winRate": 46.97
             }
           }
         ]
@@ -900296,6 +903014,16 @@ window.PLATFORM_GENERATED={
               "mdd": 37.6,
               "winRate": 100
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 8,
+              "pnl": 21170.83,
+              "roi": 4625.9,
+              "mdd": 37.6,
+              "winRate": 100
+            }
           }
         ],
         "daily": [
@@ -900315,6 +903043,16 @@ window.PLATFORM_GENERATED={
               "followers": 9,
               "pnl": 21520.94813,
               "roi": 4743.54,
+              "mdd": 37.6,
+              "winRate": 100
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 8,
+              "pnl": 21170.83,
+              "roi": 4625.9,
               "mdd": 37.6,
               "winRate": 100
             }
@@ -900550,6 +903288,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 70.34
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 6586.12154521,
+              "roi": 0.85,
+              "mdd": 0,
+              "winRate": 69.91
+            }
           }
         ],
         "daily": [
@@ -900571,6 +903319,16 @@ window.PLATFORM_GENERATED={
               "roi": 1.09,
               "mdd": 0,
               "winRate": 70.34
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 6586.12154521,
+              "roi": 0.85,
+              "mdd": 0,
+              "winRate": 69.91
             }
           }
         ]
@@ -900619,6 +903377,16 @@ window.PLATFORM_GENERATED={
               "mdd": 100,
               "winRate": 34.73
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 3544.21885684,
+              "roi": 1.61,
+              "mdd": 100,
+              "winRate": 34.82
+            }
           }
         ],
         "daily": [
@@ -900640,6 +903408,16 @@ window.PLATFORM_GENERATED={
               "roi": 2.02,
               "mdd": 100,
               "winRate": 34.73
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 3544.21885684,
+              "roi": 1.61,
+              "mdd": 100,
+              "winRate": 34.82
             }
           }
         ]
@@ -900805,6 +903583,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 72.41
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 1255.85214,
+              "roi": 111.06,
+              "mdd": 0,
+              "winRate": 72.41
+            }
           }
         ],
         "daily": [
@@ -900824,6 +903612,16 @@ window.PLATFORM_GENERATED={
               "followers": 0,
               "pnl": 1187.30064,
               "roi": 105,
+              "mdd": 0,
+              "winRate": 72.41
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 1255.85214,
+              "roi": 111.06,
               "mdd": 0,
               "winRate": 72.41
             }
@@ -900903,6 +903701,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 66.98
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 1005.71568,
+              "roi": 26.38,
+              "mdd": 0,
+              "winRate": 67.39
+            }
           }
         ],
         "daily": [
@@ -900924,6 +903732,16 @@ window.PLATFORM_GENERATED={
               "roi": 26.3,
               "mdd": 0,
               "winRate": 66.98
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 1005.71568,
+              "roi": 26.38,
+              "mdd": 0,
+              "winRate": 67.39
             }
           }
         ]
@@ -900972,6 +903790,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 51.47
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 4,
+              "pnl": 146617.30681,
+              "roi": 5.82,
+              "mdd": 0,
+              "winRate": 53.94
+            }
           }
         ],
         "daily": [
@@ -900993,6 +903821,16 @@ window.PLATFORM_GENERATED={
               "roi": 3.34,
               "mdd": 0,
               "winRate": 51.47
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 4,
+              "pnl": 146617.30681,
+              "roi": 5.82,
+              "mdd": 0,
+              "winRate": 53.94
             }
           }
         ]
@@ -901109,6 +903947,16 @@ window.PLATFORM_GENERATED={
               "mdd": 99.99,
               "winRate": 55.56
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1140.52,
+              "pnl": 976.62,
+              "roi": 195.32,
+              "mdd": 99.99,
+              "winRate": 55.56
+            }
           }
         ],
         "daily": [
@@ -901128,6 +903976,16 @@ window.PLATFORM_GENERATED={
               "aum": 869.06,
               "pnl": 665.53,
               "roi": 134.43,
+              "mdd": 99.99,
+              "winRate": 55.56
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1140.52,
+              "pnl": 976.62,
+              "roi": 195.32,
               "mdd": 99.99,
               "winRate": 55.56
             }
@@ -901207,6 +904065,16 @@ window.PLATFORM_GENERATED={
               "mdd": 11.1,
               "winRate": 81.82
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 5957.64,
+              "pnl": 2840.44,
+              "roi": 93.12,
+              "mdd": 11.1,
+              "winRate": 81.82
+            }
           }
         ],
         "daily": [
@@ -901226,6 +904094,16 @@ window.PLATFORM_GENERATED={
               "aum": 6025.8,
               "pnl": 2859.11,
               "roi": 93.73,
+              "mdd": 11.1,
+              "winRate": 81.82
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 5957.64,
+              "pnl": 2840.44,
+              "roi": 93.12,
               "mdd": 11.1,
               "winRate": 81.82
             }
@@ -901257,6 +904135,13 @@ window.PLATFORM_GENERATED={
               "pnl": 485.71861477,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 485.71861477,
+              "followerPnl": 0
+            }
           }
         ],
         "daily": [
@@ -901269,6 +904154,13 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 485.71861477,
+              "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "pnl": 485.71861477,
               "followerPnl": 0
@@ -901341,6 +904233,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 59.15
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 27117.35958321,
+              "roi": 23.26,
+              "mdd": 100,
+              "winRate": 58.51
+            }
           }
         ],
         "daily": [
@@ -901362,6 +904264,16 @@ window.PLATFORM_GENERATED={
               "roi": 39.14,
               "mdd": 0,
               "winRate": 59.15
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 27117.35958321,
+              "roi": 23.26,
+              "mdd": 100,
+              "winRate": 58.51
             }
           }
         ]
@@ -901400,6 +904312,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 50
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 11420.22438,
+              "roi": 71.62,
+              "mdd": 0,
+              "winRate": 50
+            }
           }
         ],
         "daily": [
@@ -901415,6 +904337,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 11420.22438,
+              "roi": 71.62,
+              "mdd": 0,
+              "winRate": 50
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 1,
               "pnl": 11420.22438,
@@ -901586,6 +904518,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 61.01
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 2466.54725,
+              "roi": 28.25,
+              "mdd": 0,
+              "winRate": 61.66
+            }
           }
         ],
         "daily": [
@@ -901607,6 +904549,16 @@ window.PLATFORM_GENERATED={
               "roi": 30.05,
               "mdd": 0,
               "winRate": 61.01
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 2466.54725,
+              "roi": 28.25,
+              "mdd": 0,
+              "winRate": 61.66
             }
           }
         ]
@@ -901645,6 +904597,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 100
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 6541.2163,
+              "roi": 226.88,
+              "mdd": 0,
+              "winRate": 100
+            }
           }
         ],
         "daily": [
@@ -901660,6 +904622,16 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 6541.2163,
+              "roi": 226.88,
+              "mdd": 0,
+              "winRate": 100
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 0,
               "pnl": 6541.2163,
@@ -901803,6 +904775,13 @@ window.PLATFORM_GENERATED={
               "pnl": 543.18206212,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 543.18206212,
+              "followerPnl": 0
+            }
           }
         ],
         "daily": [
@@ -901815,6 +904794,13 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 543.18206212,
+              "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "pnl": 543.18206212,
               "followerPnl": 0
@@ -901859,6 +904845,17 @@ window.PLATFORM_GENERATED={
               "trades": 52,
               "assets": 0.16905828
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 79818.724022,
+              "roi": 1.61317819,
+              "winRate": 1,
+              "volume": 204617.36891996,
+              "trades": 52,
+              "assets": 0.16905828
+            }
           }
         ],
         "daily": [
@@ -901875,6 +904872,17 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 79818.724022,
+              "roi": 1.61317819,
+              "winRate": 1,
+              "volume": 204617.36891996,
+              "trades": 52,
+              "assets": 0.16905828
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "pnl": 79818.724022,
               "roi": 1.61317819,
@@ -901923,6 +904931,17 @@ window.PLATFORM_GENERATED={
               "trades": 45,
               "assets": 0.16231004
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 28643.58529978,
+              "roi": 14.33272944,
+              "winRate": 1,
+              "volume": 74708.33161658,
+              "trades": 45,
+              "assets": 0.16231004
+            }
           }
         ],
         "daily": [
@@ -901939,6 +904958,17 @@ window.PLATFORM_GENERATED={
           },
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 28643.58529978,
+              "roi": 14.33272944,
+              "winRate": 1,
+              "volume": 74708.33161658,
+              "trades": 45,
+              "assets": 0.16231004
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "pnl": 28643.58529978,
               "roi": 14.33272944,
@@ -901976,6 +905006,17 @@ window.PLATFORM_GENERATED={
               "mdd": 0.18890161,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 40811.22154645,
+              "days": 14,
+              "pnl": 2310.46137165,
+              "roi": 4.18533333,
+              "mdd": 0.18890161,
+              "followerPnl": 0
+            }
           }
         ],
         "daily": [
@@ -901986,6 +905027,17 @@ window.PLATFORM_GENERATED={
               "days": 13,
               "pnl": 2310.46045832,
               "roi": 4.18533168,
+              "mdd": 0.18890161,
+              "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 40811.22154645,
+              "days": 14,
+              "pnl": 2310.46137165,
+              "roi": 4.18533333,
               "mdd": 0.18890161,
               "followerPnl": 0
             }
@@ -902020,6 +905072,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -12754.19612211,
               "sharpe": -0.29952412
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 8558.87925245,
+              "days": 726,
+              "pnl": 1781.88174506,
+              "roi": 27.53030284,
+              "mdd": 23.238521,
+              "followerPnl": -12768.4729745,
+              "sharpe": -0.08905758
+            }
           }
         ],
         "daily": [
@@ -902033,6 +905097,18 @@ window.PLATFORM_GENERATED={
               "mdd": 23.238521,
               "followerPnl": -12754.19612211,
               "sharpe": -0.29952412
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 8558.87925245,
+              "days": 726,
+              "pnl": 1781.88174506,
+              "roi": 27.53030284,
+              "mdd": 23.238521,
+              "followerPnl": -12768.4729745,
+              "sharpe": -0.08905758
             }
           }
         ]
@@ -902065,6 +905141,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": 0,
               "sharpe": -0.38236176
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 156.5942308,
+              "days": 724,
+              "pnl": 33.9193467,
+              "roi": 27.47646924,
+              "mdd": 23.193065,
+              "followerPnl": 0,
+              "sharpe": -0.04600891
+            }
           }
         ],
         "daily": [
@@ -902078,6 +905166,18 @@ window.PLATFORM_GENERATED={
               "mdd": 23.193065,
               "followerPnl": 0,
               "sharpe": -0.38236176
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 156.5942308,
+              "days": 724,
+              "pnl": 33.9193467,
+              "roi": 27.47646924,
+              "mdd": 23.193065,
+              "followerPnl": 0,
+              "sharpe": -0.04600891
             }
           }
         ]
@@ -902102,6 +905202,14 @@ window.PLATFORM_GENERATED={
               "pnl": 538.86,
               "roi": 3.42
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 526.93,
+              "roi": 3.32
+            }
           }
         ],
         "daily": [
@@ -902111,6 +905219,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 538.86,
               "roi": 3.42
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 526.93,
+              "roi": 3.32
             }
           }
         ]
@@ -902135,6 +905251,14 @@ window.PLATFORM_GENERATED={
               "pnl": 463.04,
               "roi": 50.6
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 450.2,
+              "roi": 48.64
+            }
           }
         ],
         "daily": [
@@ -902144,6 +905268,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 463.04,
               "roi": 50.6
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 450.2,
+              "roi": 48.64
             }
           }
         ]
@@ -902168,6 +905300,14 @@ window.PLATFORM_GENERATED={
               "pnl": 319.35,
               "roi": 8.63
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 317.9,
+              "roi": 8.42
+            }
           }
         ],
         "daily": [
@@ -902177,6 +905317,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 319.35,
               "roi": 8.63
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 317.9,
+              "roi": 8.42
             }
           }
         ]
@@ -902201,6 +905349,14 @@ window.PLATFORM_GENERATED={
               "pnl": 263.64,
               "roi": 135.13
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 245.24,
+              "roi": 125.75
+            }
           }
         ],
         "daily": [
@@ -902210,6 +905366,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 263.64,
               "roi": 135.13
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 245.24,
+              "roi": 125.75
             }
           }
         ]
@@ -902238,6 +905402,16 @@ window.PLATFORM_GENERATED={
               "mdd": 6.52,
               "winRate": 33.33
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 3812.47162,
+              "roi": 889.12,
+              "mdd": 6.52,
+              "winRate": 33.33
+            }
           }
         ],
         "daily": [
@@ -902247,6 +905421,16 @@ window.PLATFORM_GENERATED={
               "followers": 0,
               "pnl": 3181.06467,
               "roi": 1008.43,
+              "mdd": 6.52,
+              "winRate": 33.33
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 3812.47162,
+              "roi": 889.12,
               "mdd": 6.52,
               "winRate": 33.33
             }
@@ -902277,11 +905461,31 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 52
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 2555.3491,
+              "roi": 18.26,
+              "mdd": 0,
+              "winRate": 52
+            }
           }
         ],
         "daily": [
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 2555.3491,
+              "roi": 18.26,
+              "mdd": 0,
+              "winRate": 52
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 1,
               "pnl": 2555.3491,
@@ -902316,6 +905520,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 85.71
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 1592.347916,
+              "roi": 26.53,
+              "mdd": 0,
+              "winRate": 79.66
+            }
           }
         ],
         "daily": [
@@ -902327,6 +905541,16 @@ window.PLATFORM_GENERATED={
               "roi": 49.88,
               "mdd": 0,
               "winRate": 85.71
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 1592.347916,
+              "roi": 26.53,
+              "mdd": 0,
+              "winRate": 79.66
             }
           }
         ]
@@ -902423,6 +905647,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 100
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 326.24,
+              "pnl": 20.72,
+              "roi": 6.7,
+              "mdd": 0.67,
+              "winRate": 100
+            }
           }
         ],
         "daily": [
@@ -902433,6 +905667,16 @@ window.PLATFORM_GENERATED={
               "pnl": 22.94,
               "roi": 7.41,
               "mdd": 0,
+              "winRate": 100
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 326.24,
+              "pnl": 20.72,
+              "roi": 6.7,
+              "mdd": 0.67,
               "winRate": 100
             }
           }
@@ -902485,6 +905729,13 @@ window.PLATFORM_GENERATED={
               "pnl": 1197.51705669,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 1289.59773258,
+              "followerPnl": 0.10212383
+            }
           }
         ],
         "daily": [
@@ -902493,6 +905744,13 @@ window.PLATFORM_GENERATED={
             "metrics": {
               "pnl": 1197.51705669,
               "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 1289.59773258,
+              "followerPnl": 0.10212383
             }
           }
         ]
@@ -902515,6 +905773,13 @@ window.PLATFORM_GENERATED={
               "pnl": 815.78668977,
               "followerPnl": 68.67990095
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 826.06899051,
+              "followerPnl": 70.12421053
+            }
           }
         ],
         "daily": [
@@ -902523,6 +905788,13 @@ window.PLATFORM_GENERATED={
             "metrics": {
               "pnl": 815.78668977,
               "followerPnl": 68.67990095
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 826.06899051,
+              "followerPnl": 70.12421053
             }
           }
         ]
@@ -902543,6 +905815,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -7009.99048795,
               "sharpe": -1.25625418
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 336.75714753,
+              "days": 744,
+              "pnl": 105.25807198,
+              "roi": 46.51083281,
+              "mdd": 27.131191,
+              "followerPnl": -7009.99048795,
+              "sharpe": -0.58617068
+            }
           }
         ],
         "daily": [
@@ -902556,6 +905840,18 @@ window.PLATFORM_GENERATED={
               "mdd": 31.008491,
               "followerPnl": -7009.99048795,
               "sharpe": -1.25625418
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 336.75714753,
+              "days": 744,
+              "pnl": 105.25807198,
+              "roi": 46.51083281,
+              "mdd": 27.131191,
+              "followerPnl": -7009.99048795,
+              "sharpe": -0.58617068
             }
           }
         ]
@@ -902576,6 +905872,18 @@ window.PLATFORM_GENERATED={
               "followerPnl": -13913.12997564,
               "sharpe": -1.13901374
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2631.9873389,
+              "days": 559,
+              "pnl": 183.56418991,
+              "roi": 27.44846843,
+              "mdd": 23.245636,
+              "followerPnl": -14009.95466697,
+              "sharpe": -1.11494477
+            }
           }
         ],
         "daily": [
@@ -902589,6 +905897,18 @@ window.PLATFORM_GENERATED={
               "mdd": 23.246386,
               "followerPnl": -13913.12997564,
               "sharpe": -1.13901374
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2631.9873389,
+              "days": 559,
+              "pnl": 183.56418991,
+              "roi": 27.44846843,
+              "mdd": 23.245636,
+              "followerPnl": -14009.95466697,
+              "sharpe": -1.11494477
             }
           }
         ]
@@ -902608,6 +905928,17 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "followerPnl": 0
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 98084.59587857,
+              "days": 1,
+              "pnl": 3977.5039328,
+              "roi": 4.22803711,
+              "mdd": 0,
+              "followerPnl": 0
+            }
           }
         ],
         "daily": [
@@ -902618,6 +905949,17 @@ window.PLATFORM_GENERATED={
               "days": 0,
               "pnl": 3345.62944976,
               "roi": 3.55636241,
+              "mdd": 0,
+              "followerPnl": 0
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 98084.59587857,
+              "days": 1,
+              "pnl": 3977.5039328,
+              "roi": 4.22803711,
               "mdd": 0,
               "followerPnl": 0
             }
@@ -902669,6 +906011,14 @@ window.PLATFORM_GENERATED={
               "pnl": 204.73,
               "roi": 105.36
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1316.65,
+              "pnl": 201.71,
+              "roi": 104.03
+            }
           }
         ],
         "daily": [
@@ -902678,6 +906028,14 @@ window.PLATFORM_GENERATED={
               "aum": 1326.06,
               "pnl": 204.73,
               "roi": 105.36
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 1316.65,
+              "pnl": 201.71,
+              "roi": 104.03
             }
           }
         ]
@@ -902694,6 +906052,14 @@ window.PLATFORM_GENERATED={
               "pnl": 180.95,
               "roi": 35.61
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 175.25,
+              "roi": 32.34
+            }
           }
         ],
         "daily": [
@@ -902703,6 +906069,14 @@ window.PLATFORM_GENERATED={
               "aum": 0,
               "pnl": 180.95,
               "roi": 35.61
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 0,
+              "pnl": 175.25,
+              "roi": 32.34
             }
           }
         ]
@@ -902721,11 +906095,31 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 82.6
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 12980.49,
+              "roi": 70.25,
+              "mdd": 0,
+              "winRate": 82.6
+            }
           }
         ],
         "daily": [
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 12980.49,
+              "roi": 70.25,
+              "mdd": 0,
+              "winRate": 82.6
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 0,
               "pnl": 12980.49,
@@ -902779,6 +906173,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 69.81
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 2287.81603,
+              "roi": 77.75,
+              "mdd": 0,
+              "winRate": 69.81
+            }
           }
         ],
         "daily": [
@@ -902788,6 +906192,16 @@ window.PLATFORM_GENERATED={
               "followers": 0,
               "pnl": 2289.14515,
               "roi": 77.79,
+              "mdd": 0,
+              "winRate": 69.81
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 1,
+              "pnl": 2287.81603,
+              "roi": 77.75,
               "mdd": 0,
               "winRate": 69.81
             }
@@ -902837,6 +906251,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 42.66
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 3241.21892,
+              "roi": 11.03,
+              "mdd": 0,
+              "winRate": 42.66
+            }
           }
         ],
         "daily": [
@@ -902846,6 +906270,16 @@ window.PLATFORM_GENERATED={
               "followers": 0,
               "pnl": 3171.32074,
               "roi": 10.98,
+              "mdd": 0,
+              "winRate": 42.66
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 3241.21892,
+              "roi": 11.03,
               "mdd": 0,
               "winRate": 42.66
             }
@@ -902866,11 +906300,31 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 67.64
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 2989.17508,
+              "roi": 12.76,
+              "mdd": 0,
+              "winRate": 67.64
+            }
           }
         ],
         "daily": [
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 2989.17508,
+              "roi": 12.76,
+              "mdd": 0,
+              "winRate": 67.64
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 0,
               "pnl": 2989.17508,
@@ -902895,11 +906349,31 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 63.63
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 7,
+              "pnl": 2903.48102,
+              "roi": 148.88,
+              "mdd": 0,
+              "winRate": 63.63
+            }
           }
         ],
         "daily": [
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "followers": 7,
+              "pnl": 2903.48102,
+              "roi": 148.88,
+              "mdd": 0,
+              "winRate": 63.63
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "followers": 7,
               "pnl": 2903.48102,
@@ -902924,6 +906398,16 @@ window.PLATFORM_GENERATED={
               "mdd": 0,
               "winRate": 77.31
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 768.9745,
+              "roi": 13.87,
+              "mdd": 0,
+              "winRate": 77.33
+            }
           }
         ],
         "daily": [
@@ -902935,6 +906419,16 @@ window.PLATFORM_GENERATED={
               "roi": 14.11,
               "mdd": 0,
               "winRate": 77.31
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 768.9745,
+              "roi": 13.87,
+              "mdd": 0,
+              "winRate": 77.33
             }
           }
         ]
@@ -902982,6 +906476,16 @@ window.PLATFORM_GENERATED={
               "mdd": 28.83,
               "winRate": 66.67
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2287.06,
+              "pnl": 230.96,
+              "roi": 10.02,
+              "mdd": 28.83,
+              "winRate": 66.67
+            }
           }
         ],
         "daily": [
@@ -902991,6 +906495,16 @@ window.PLATFORM_GENERATED={
               "aum": 2283.75,
               "pnl": 233.3,
               "roi": 10.12,
+              "mdd": 28.83,
+              "winRate": 66.67
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 2287.06,
+              "pnl": 230.96,
+              "roi": 10.02,
               "mdd": 28.83,
               "winRate": 66.67
             }
@@ -903011,6 +906525,16 @@ window.PLATFORM_GENERATED={
               "mdd": 43.92,
               "winRate": 72.16
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 241.25,
+              "pnl": 173.89,
+              "roi": 173.48,
+              "mdd": 0,
+              "winRate": 72.73
+            }
           }
         ],
         "daily": [
@@ -903022,6 +906546,16 @@ window.PLATFORM_GENERATED={
               "roi": 366.3,
               "mdd": 43.92,
               "winRate": 72.16
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "aum": 241.25,
+              "pnl": 173.89,
+              "roi": 173.48,
+              "mdd": 0,
+              "winRate": 72.73
             }
           }
         ]
@@ -903041,6 +906575,17 @@ window.PLATFORM_GENERATED={
               "trades": 79,
               "assets": 41.65479922
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 24410.09819508,
+              "roi": 0.57517691,
+              "winRate": 0.4091,
+              "volume": 133976.60507122,
+              "trades": 75,
+              "assets": 46.14277394
+            }
           }
         ],
         "daily": [
@@ -903053,6 +906598,17 @@ window.PLATFORM_GENERATED={
               "volume": 140220.13492974,
               "trades": 79,
               "assets": 41.65479922
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 24410.09819508,
+              "roi": 0.57517691,
+              "winRate": 0.4091,
+              "volume": 133976.60507122,
+              "trades": 75,
+              "assets": 46.14277394
             }
           }
         ]
@@ -903072,11 +906628,33 @@ window.PLATFORM_GENERATED={
               "trades": 132,
               "assets": 15.33183791
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 19258.35367532,
+              "roi": 0.60243696,
+              "winRate": 0.2,
+              "volume": 122192.63979015,
+              "trades": 132,
+              "assets": 15.33183791
+            }
           }
         ],
         "daily": [
           {
             "at": "2026-12-05T20:33:43.737Z",
+            "metrics": {
+              "pnl": 19258.35367532,
+              "roi": 0.60243696,
+              "winRate": 0.2,
+              "volume": 122192.63979015,
+              "trades": 132,
+              "assets": 15.33183791
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
             "metrics": {
               "pnl": 19258.35367532,
               "roi": 0.60243696,
@@ -903103,6 +906681,17 @@ window.PLATFORM_GENERATED={
               "trades": 3016,
               "assets": 2.04336905
             }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 18429.88009982,
+              "roi": 0.12929501,
+              "winRate": 0.5825,
+              "volume": 315962.23604237,
+              "trades": 3002,
+              "assets": 2.13842675
+            }
           }
         ],
         "daily": [
@@ -903115,6 +906704,247 @@ window.PLATFORM_GENERATED={
               "volume": 319478.04525669,
               "trades": 3016,
               "assets": 2.04336905
+            }
+          },
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 18429.88009982,
+              "roi": 0.12929501,
+              "winRate": 0.5825,
+              "volume": 315962.23604237,
+              "trades": 3002,
+              "assets": 2.13842675
+            }
+          }
+        ]
+      },
+      "mexc:copy:69125237": {
+        "name": "AZZURRAIRA",
+        "platform": "mexc",
+        "mode": "copy",
+        "raw": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 2,
+              "pnl": 1005.9868,
+              "roi": 554.9,
+              "mdd": 0,
+              "winRate": 77.77
+            }
+          }
+        ],
+        "daily": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 2,
+              "pnl": 1005.9868,
+              "roi": 554.9,
+              "mdd": 0,
+              "winRate": 77.77
+            }
+          }
+        ]
+      },
+      "mexc:copy:63268720": {
+        "name": "Mexctrader-JXwO4n",
+        "platform": "mexc",
+        "mode": "copy",
+        "raw": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 14179.319,
+              "roi": 132.21,
+              "mdd": 0,
+              "winRate": 0
+            }
+          }
+        ],
+        "daily": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 14179.319,
+              "roi": 132.21,
+              "mdd": 0,
+              "winRate": 0
+            }
+          }
+        ]
+      },
+      "mexc:copy:75234456": {
+        "name": "Mexctrader-OLzBjn",
+        "platform": "mexc",
+        "mode": "copy",
+        "raw": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 4170.3840163,
+              "roi": 43,
+              "mdd": 100,
+              "winRate": 51.16
+            }
+          }
+        ],
+        "daily": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 4170.3840163,
+              "roi": 43,
+              "mdd": 100,
+              "winRate": 51.16
+            }
+          }
+        ]
+      },
+      "mexc:copy:44348199": {
+        "name": "44*****9",
+        "platform": "mexc",
+        "mode": "copy",
+        "raw": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 832.05464,
+              "roi": 2.29,
+              "mdd": 0,
+              "winRate": 63.63
+            }
+          }
+        ],
+        "daily": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 832.05464,
+              "roi": 2.29,
+              "mdd": 0,
+              "winRate": 63.63
+            }
+          }
+        ]
+      },
+      "mexc:copy:41348997": {
+        "name": "DEAN",
+        "platform": "mexc",
+        "mode": "copy",
+        "raw": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 8727.8851,
+              "roi": 5.76,
+              "mdd": 0,
+              "winRate": 53
+            }
+          }
+        ],
+        "daily": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "followers": 0,
+              "pnl": 8727.8851,
+              "roi": 5.76,
+              "mdd": 0,
+              "winRate": 53
+            }
+          }
+        ]
+      },
+      "kucoin:copy:cryp7oyakuza": {
+        "name": "cryp7oYakuza",
+        "platform": "kucoin",
+        "mode": "copy",
+        "raw": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 469.20553669,
+              "followerPnl": 0
+            }
+          }
+        ],
+        "daily": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 469.20553669,
+              "followerPnl": 0
+            }
+          }
+        ]
+      },
+      "binance:trader:0xda8e6446c8e2c55a43599cf4f461adbfff56b311": {
+        "name": "Fluke | 侥幸哥",
+        "platform": "binance",
+        "mode": "trader",
+        "raw": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 18181.65307815,
+              "roi": 0.63282616,
+              "winRate": 0.6667,
+              "volume": 91657.33866056,
+              "trades": 110,
+              "assets": 8.7398
+            }
+          }
+        ],
+        "daily": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 18181.65307815,
+              "roi": 0.63282616,
+              "winRate": 0.6667,
+              "volume": 91657.33866056,
+              "trades": 110,
+              "assets": 8.7398
+            }
+          }
+        ]
+      },
+      "binance:trader:0xc31834ddc2e8556f59d0523adc1dfe6fd45d2839": {
+        "name": "0xc318…2839",
+        "platform": "binance",
+        "mode": "trader",
+        "raw": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 17597.82920016,
+              "roi": 1.29591996,
+              "winRate": 0.5,
+              "volume": 62454.28252939,
+              "trades": 66,
+              "assets": 7.21480264
+            }
+          }
+        ],
+        "daily": [
+          {
+            "at": "2026-12-06T07:39:39.131Z",
+            "metrics": {
+              "pnl": 17597.82920016,
+              "roi": 1.29591996,
+              "winRate": 0.5,
+              "volume": 62454.28252939,
+              "trades": 66,
+              "assets": 7.21480264
             }
           }
         ]
