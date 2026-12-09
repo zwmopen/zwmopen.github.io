@@ -1,0 +1,1402 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:43:53+00:00",
+  "traders": {
+    "8B00507823E053F0": {
+      "name": "Rounder",
+      "aum_usd": 1949297.623887281,
+      "followers": 21,
+      "lead_days": 6,
+      "roi_pct": 3.75,
+      "rank_aum": 1,
+      "rank_followers": 45
+    },
+    "C419F165132C0C57": {
+      "name": "kxiandaoyan",
+      "aum_usd": 1269846.74,
+      "followers": 38,
+      "lead_days": 505,
+      "roi_pct": -61.98,
+      "rank_aum": 2,
+      "rank_followers": 30
+    },
+    "9C2CB3B2306B28EA": {
+      "name": "平凡无奇交易员",
+      "aum_usd": 866841.5242933474,
+      "followers": 652,
+      "lead_days": 1194,
+      "roi_pct": -3.73,
+      "rank_aum": 3,
+      "rank_followers": 1
+    },
+    "35F888C7BB441B2B": {
+      "name": "中线情报哥",
+      "aum_usd": 629133.1517412423,
+      "followers": 474,
+      "lead_days": 1119,
+      "roi_pct": 25.34,
+      "rank_aum": 4,
+      "rank_followers": 3
+    },
+    "24D8CE79A97FD35D": {
+      "name": "明明明宏",
+      "aum_usd": 553372.5324402873,
+      "followers": 223,
+      "lead_days": 1274,
+      "roi_pct": -8.65,
+      "rank_aum": 5,
+      "rank_followers": 9
+    },
+    "A24E06C746B022B4": {
+      "name": "RealCryptoFox",
+      "aum_usd": 234514.5249228068,
+      "followers": 305,
+      "lead_days": 905,
+      "roi_pct": -1.55,
+      "rank_aum": 6,
+      "rank_followers": 5
+    },
+    "CEB867A1A00B6682": {
+      "name": "Sumrak_黎明",
+      "aum_usd": 205924.9555958341,
+      "followers": 343,
+      "lead_days": 55,
+      "roi_pct": 933.32,
+      "rank_aum": 7,
+      "rank_followers": 4
+    },
+    "D442CF34E4AEEAF1": {
+      "name": "Trader KS",
+      "aum_usd": 198017.8534537432,
+      "followers": 189,
+      "lead_days": 770,
+      "roi_pct": -52.2,
+      "rank_aum": 8,
+      "rank_followers": 10
+    },
+    "94FC2CF4A047C10E": {
+      "name": "博弈者任逍遥",
+      "aum_usd": 173845.640898647,
+      "followers": 483,
+      "lead_days": 1414,
+      "roi_pct": -25.19,
+      "rank_aum": 9,
+      "rank_followers": 2
+    },
+    "FEA1F20A4558468F": {
+      "name": "吾上皇",
+      "aum_usd": 163916.2637012376,
+      "followers": 111,
+      "lead_days": 469,
+      "roi_pct": 0.0,
+      "rank_aum": 10,
+      "rank_followers": 13
+    },
+    "89CB0185A6F9BB72": {
+      "name": "伽罗",
+      "aum_usd": 148278.7116741055,
+      "followers": 68,
+      "lead_days": 594,
+      "roi_pct": 658.71,
+      "rank_aum": 11,
+      "rank_followers": 19
+    },
+    "811846999954962957": {
+      "name": "IS.K",
+      "aum_usd": 144443.2195361394,
+      "followers": 23,
+      "lead_days": 226,
+      "roi_pct": 205.7,
+      "rank_aum": 12,
+      "rank_followers": 44
+    },
+    "1173EC858F15E04F": {
+      "name": "大皇子",
+      "aum_usd": 144307.5685868793,
+      "followers": 274,
+      "lead_days": 1086,
+      "roi_pct": -15.45,
+      "rank_aum": 13,
+      "rank_followers": 8
+    },
+    "A8AF8AFFAB6051B3": {
+      "name": "PlymouthUltra",
+      "aum_usd": 135142.61418431214,
+      "followers": 278,
+      "lead_days": 1278,
+      "roi_pct": 2.68,
+      "rank_aum": 14,
+      "rank_followers": 7
+    },
+    "8253D21C046EE47C": {
+      "name": "BTV-Michael",
+      "aum_usd": 116452.19382558652,
+      "followers": 34,
+      "lead_days": 297,
+      "roi_pct": -1.9,
+      "rank_aum": 15,
+      "rank_followers": 35
+    },
+    "792427085649551867": {
+      "name": "hay***@naver.com",
+      "aum_usd": 89913.2142471889,
+      "followers": 298,
+      "lead_days": 54,
+      "roi_pct": 135.81,
+      "rank_aum": 16,
+      "rank_followers": 6
+    },
+    "B43249AE7107E26C": {
+      "name": "八两甲第",
+      "aum_usd": 79215.67898368879,
+      "followers": 66,
+      "lead_days": 287,
+      "roi_pct": 4729.54,
+      "rank_aum": 17,
+      "rank_followers": 20
+    },
+    "10D55B51A3A16F9D": {
+      "name": "allincrypto熬鹰资本",
+      "aum_usd": 76303.23328193939,
+      "followers": 184,
+      "lead_days": 1203,
+      "roi_pct": 0.0,
+      "rank_aum": 18,
+      "rank_followers": 11
+    },
+    "31F3288F9B90B496": {
+      "name": "信持力",
+      "aum_usd": 73236.04922318518,
+      "followers": 13,
+      "lead_days": 1059,
+      "roi_pct": -20.75,
+      "rank_aum": 19,
+      "rank_followers": 51
+    },
+    "B74FC756C8EE894B": {
+      "name": "0xleek | 合约交易员",
+      "aum_usd": 66654.37977396538,
+      "followers": 11,
+      "lead_days": 385,
+      "roi_pct": 13.32,
+      "rank_aum": 20,
+      "rank_followers": 53
+    },
+    "9F09D843E575FA68": {
+      "name": "中宏控股量化账户",
+      "aum_usd": 66411.82249794785,
+      "followers": 52,
+      "lead_days": 70,
+      "roi_pct": -100.0,
+      "rank_aum": 21,
+      "rank_followers": 27
+    },
+    "0487DE6EF26EFE27": {
+      "name": "惜命师",
+      "aum_usd": 64521.63562283876,
+      "followers": 4,
+      "lead_days": 424,
+      "roi_pct": -26.72,
+      "rank_aum": 22,
+      "rank_followers": 68
+    },
+    "8C756A028EDC2FE7": {
+      "name": "大王叫我来巡山啊",
+      "aum_usd": 62741.76919602259,
+      "followers": 34,
+      "lead_days": 66,
+      "roi_pct": 70.05,
+      "rank_aum": 23,
+      "rank_followers": 34
+    },
+    "3DFF614AE5E0AE92": {
+      "name": "NOONOO TRADING",
+      "aum_usd": 58676.96,
+      "followers": 36,
+      "lead_days": 173,
+      "roi_pct": -98.84,
+      "rank_aum": 24,
+      "rank_followers": 32
+    },
+    "4A8AB04BF304EBD8": {
+      "name": "尘大师Master Dust",
+      "aum_usd": 57570.59592512617,
+      "followers": 62,
+      "lead_days": 479,
+      "roi_pct": -40.28,
+      "rank_aum": 25,
+      "rank_followers": 23
+    },
+    "3171A24BFFB3B4FD": {
+      "name": "TT - 前量化基金交易員",
+      "aum_usd": 50477.169882318994,
+      "followers": 3,
+      "lead_days": 892,
+      "roi_pct": 1.47,
+      "rank_aum": 26,
+      "rank_followers": 71
+    },
+    "08E31CADCFDDCFB8": {
+      "name": "Kunpeng Plan",
+      "aum_usd": 42629.7555688945,
+      "followers": 36,
+      "lead_days": 647,
+      "roi_pct": -19.19,
+      "rank_aum": 27,
+      "rank_followers": 33
+    },
+    "744584888019747661": {
+      "name": "mhquant",
+      "aum_usd": 42570.90662189616,
+      "followers": 62,
+      "lead_days": 174,
+      "roi_pct": 117.88,
+      "rank_aum": 28,
+      "rank_followers": 22
+    },
+    "849CAD818B573125": {
+      "name": "a7zzz",
+      "aum_usd": 40007.76,
+      "followers": 96,
+      "lead_days": 670,
+      "roi_pct": -37.07,
+      "rank_aum": 29,
+      "rank_followers": 16
+    },
+    "6A48C398F18CB31C": {
+      "name": "史莱姆冲冲冲!",
+      "aum_usd": 39512.21911278213,
+      "followers": 2,
+      "lead_days": 704,
+      "roi_pct": 1.62,
+      "rank_aum": 30,
+      "rank_followers": 77
+    },
+    "FF48C5939FE6119F": {
+      "name": "头机之王",
+      "aum_usd": 32364.870567521863,
+      "followers": 16,
+      "lead_days": 1174,
+      "roi_pct": 43.08,
+      "rank_aum": 31,
+      "rank_followers": 49
+    },
+    "E1E1885A7FC500D3": {
+      "name": "趋势量化 · 稳定盈利大师-直播冲A9",
+      "aum_usd": 31347.355993345696,
+      "followers": 96,
+      "lead_days": 1008,
+      "roi_pct": 57.5,
+      "rank_aum": 32,
+      "rank_followers": 15
+    },
+    "14B24FC1CDA23436": {
+      "name": "WyzFi AI",
+      "aum_usd": 31200.0,
+      "followers": 4,
+      "lead_days": 458,
+      "roi_pct": -11.62,
+      "rank_aum": 33,
+      "rank_followers": 70
+    },
+    "37D18BE54F98F099": {
+      "name": "huge77888",
+      "aum_usd": 30758.71209760425,
+      "followers": 19,
+      "lead_days": 227,
+      "roi_pct": 35.22,
+      "rank_aum": 34,
+      "rank_followers": 47
+    },
+    "81BF1BF3D18DA13F": {
+      "name": "has***@gmail.com",
+      "aum_usd": 30092.357390249625,
+      "followers": 130,
+      "lead_days": 649,
+      "roi_pct": 208.82,
+      "rank_aum": 35,
+      "rank_followers": 12
+    },
+    "811997770117827919": {
+      "name": "盖盖大王666",
+      "aum_usd": 25256.794821901494,
+      "followers": 65,
+      "lead_days": 160,
+      "roi_pct": -32.11,
+      "rank_aum": 36,
+      "rank_followers": 21
+    },
+    "74F7C7A53CD18275": {
+      "name": "Algotoria",
+      "aum_usd": 20432.65512903778,
+      "followers": 4,
+      "lead_days": 960,
+      "roi_pct": -7.07,
+      "rank_aum": 37,
+      "rank_followers": 67
+    },
+    "A83A52C0C7F33A43": {
+      "name": "CoCo123456",
+      "aum_usd": 17161.479534462487,
+      "followers": 101,
+      "lead_days": 399,
+      "roi_pct": 112.11,
+      "rank_aum": 38,
+      "rank_followers": 14
+    },
+    "890590855323813400": {
+      "name": "WZC币圈行者",
+      "aum_usd": 16355.63621085706,
+      "followers": 12,
+      "lead_days": 59,
+      "roi_pct": 179.98,
+      "rank_aum": 39,
+      "rank_followers": 52
+    },
+    "70923A619CCB8F2F": {
+      "name": "无魂",
+      "aum_usd": 15050.762267035374,
+      "followers": 95,
+      "lead_days": 1120,
+      "roi_pct": 0.0,
+      "rank_aum": 40,
+      "rank_followers": 17
+    },
+    "732E9FB606D9ADBE": {
+      "name": "敖赢同步（无延迟）",
+      "aum_usd": 12564.11853321159,
+      "followers": 24,
+      "lead_days": 10,
+      "roi_pct": -5.81,
+      "rank_aum": 41,
+      "rank_followers": 43
+    },
+    "B43CF7C619BF0067": {
+      "name": "清风kyc",
+      "aum_usd": 10100.0,
+      "followers": 3,
+      "lead_days": 757,
+      "roi_pct": 0.0,
+      "rank_aum": 42,
+      "rank_followers": 74
+    },
+    "3CE34D3FF6F990FC": {
+      "name": "asdfggfdsa",
+      "aum_usd": 9933.000288354133,
+      "followers": 43,
+      "lead_days": 34,
+      "roi_pct": 104.49,
+      "rank_aum": 43,
+      "rank_followers": 29
+    },
+    "C9B1558F671ED132": {
+      "name": "孤舟创世纪",
+      "aum_usd": 9908.022302119438,
+      "followers": 89,
+      "lead_days": 1007,
+      "roi_pct": -23.21,
+      "rank_aum": 44,
+      "rank_followers": 18
+    },
+    "B31CCBB35ADBF9C0": {
+      "name": "稳稳赚钱",
+      "aum_usd": 9200.248251371573,
+      "followers": 7,
+      "lead_days": 946,
+      "roi_pct": -17.39,
+      "rank_aum": 45,
+      "rank_followers": 59
+    },
+    "0A97BA09396C4DC8": {
+      "name": "tal***@proton.me",
+      "aum_usd": 8859.66,
+      "followers": 46,
+      "lead_days": 756,
+      "roi_pct": 0.0,
+      "rank_aum": 46,
+      "rank_followers": 28
+    },
+    "35E22983F436F55B": {
+      "name": "人生没有如果 只有后果和结果",
+      "aum_usd": 8578.243226242108,
+      "followers": 58,
+      "lead_days": 686,
+      "roi_pct": -42.97,
+      "rank_aum": 47,
+      "rank_followers": 25
+    },
+    "285A1F51A357C8EC": {
+      "name": "辉仔量化穿越牛熊",
+      "aum_usd": 8555.640758723257,
+      "followers": 60,
+      "lead_days": 1057,
+      "roi_pct": -41.93,
+      "rank_aum": 48,
+      "rank_followers": 24
+    },
+    "C2B269D649346A25": {
+      "name": "小小的躺赢",
+      "aum_usd": 7803.056082233924,
+      "followers": 56,
+      "lead_days": 1197,
+      "roi_pct": 97.19,
+      "rank_aum": 49,
+      "rank_followers": 26
+    },
+    "5C5AE0DBE8132751": {
+      "name": "JrKripto",
+      "aum_usd": 7487.38,
+      "followers": 10,
+      "lead_days": 439,
+      "roi_pct": 0.0,
+      "rank_aum": 50,
+      "rank_followers": 56
+    },
+    "B1CED679464945F4": {
+      "name": "Sky株式会社",
+      "aum_usd": 6628.362923439948,
+      "followers": 15,
+      "lead_days": 337,
+      "roi_pct": 21.94,
+      "rank_aum": 51,
+      "rank_followers": 50
+    },
+    "0DAEA9C4B40EFEBC": {
+      "name": "K W",
+      "aum_usd": 6335.905519521812,
+      "followers": 37,
+      "lead_days": 707,
+      "roi_pct": 2.63,
+      "rank_aum": 52,
+      "rank_followers": 31
+    },
+    "2ABB569F589FE7A7": {
+      "name": "厂长",
+      "aum_usd": 5533.440000649963,
+      "followers": 10,
+      "lead_days": 306,
+      "roi_pct": -28.73,
+      "rank_aum": 53,
+      "rank_followers": 55
+    },
+    "B7DF7A52C9C227F6": {
+      "name": "BeyDAO",
+      "aum_usd": 5214.455339978215,
+      "followers": 30,
+      "lead_days": 360,
+      "roi_pct": -5.64,
+      "rank_aum": 54,
+      "rank_followers": 37
+    },
+    "FE701D3CB0AC0E8F": {
+      "name": "Kelcrypto",
+      "aum_usd": 4877.4,
+      "followers": 33,
+      "lead_days": 427,
+      "roi_pct": -9.23,
+      "rank_aum": 55,
+      "rank_followers": 36
+    },
+    "1BAC4D89506DE6D9": {
+      "name": "HZCNP",
+      "aum_usd": 4423.26,
+      "followers": 30,
+      "lead_days": 872,
+      "roi_pct": -19.62,
+      "rank_aum": 56,
+      "rank_followers": 38
+    },
+    "9FFFBE300C50AE8C": {
+      "name": "威尼斯",
+      "aum_usd": 3912.599284129664,
+      "followers": 25,
+      "lead_days": 6,
+      "roi_pct": 24.06,
+      "rank_aum": 57,
+      "rank_followers": 41
+    },
+    "0E59266AC1409761": {
+      "name": "王教授",
+      "aum_usd": 3909.432198554257,
+      "followers": 26,
+      "lead_days": 90,
+      "roi_pct": 98.0,
+      "rank_aum": 58,
+      "rank_followers": 39
+    },
+    "3EB985F124C18792": {
+      "name": "mia***@yandex.ru",
+      "aum_usd": 3100.24794564764,
+      "followers": 19,
+      "lead_days": 721,
+      "roi_pct": -0.54,
+      "rank_aum": 59,
+      "rank_followers": 48
+    },
+    "8F53B7AEDF041739": {
+      "name": "锐锋量化",
+      "aum_usd": 2846.5393590729113,
+      "followers": 4,
+      "lead_days": 405,
+      "roi_pct": 6.39,
+      "rank_aum": 60,
+      "rank_followers": 64
+    },
+    "7E27C9B14BB5D378": {
+      "name": "辉儿",
+      "aum_usd": 2674.364279604874,
+      "followers": 26,
+      "lead_days": 1133,
+      "roi_pct": 96.18,
+      "rank_aum": 61,
+      "rank_followers": 40
+    },
+    "EF1CC6F40E834D1A": {
+      "name": "2026王者归来",
+      "aum_usd": 2472.068264598054,
+      "followers": 25,
+      "lead_days": 727,
+      "roi_pct": -11.37,
+      "rank_aum": 62,
+      "rank_followers": 42
+    },
+    "BA1A719B8225DD83": {
+      "name": "subiru",
+      "aum_usd": 1981.9021783674618,
+      "followers": 20,
+      "lead_days": 1032,
+      "roi_pct": 0.0,
+      "rank_aum": 63,
+      "rank_followers": 46
+    },
+    "757CC8A7D7FAC010": {
+      "name": "s4150",
+      "aum_usd": 1860.4937055850437,
+      "followers": 10,
+      "lead_days": 262,
+      "roi_pct": 85.17,
+      "rank_aum": 64,
+      "rank_followers": 54
+    },
+    "A69AC87ADD4E76F3": {
+      "name": "bobozi",
+      "aum_usd": 1659.22,
+      "followers": 9,
+      "lead_days": 1207,
+      "roi_pct": -3.29,
+      "rank_aum": 65,
+      "rank_followers": 57
+    },
+    "965AC08BD57AB02B": {
+      "name": "Hive Desk IKAR",
+      "aum_usd": 1352.06,
+      "followers": 5,
+      "lead_days": 18,
+      "roi_pct": -12.15,
+      "rank_aum": 66,
+      "rank_followers": 62
+    },
+    "4CB5596A9CF90DEA": {
+      "name": "GoGoJoJ0",
+      "aum_usd": 1101.6787182519427,
+      "followers": 4,
+      "lead_days": 125,
+      "roi_pct": -4.68,
+      "rank_aum": 67,
+      "rank_followers": 66
+    },
+    "5C872B837465159F": {
+      "name": "夜望城南3",
+      "aum_usd": 1100.0,
+      "followers": 2,
+      "lead_days": 287,
+      "roi_pct": -54.79,
+      "rank_aum": 68,
+      "rank_followers": 78
+    },
+    "38649778D6442398": {
+      "name": "Enigm4",
+      "aum_usd": 1000.0,
+      "followers": 1,
+      "lead_days": 156,
+      "roi_pct": -1.44,
+      "rank_aum": 69,
+      "rank_followers": 86
+    },
+    "FA400F0E91664A05": {
+      "name": "TradingNotes",
+      "aum_usd": 872.7714088950163,
+      "followers": 8,
+      "lead_days": 673,
+      "roi_pct": -1.3,
+      "rank_aum": 70,
+      "rank_followers": 58
+    },
+    "CCC8ADEDC122BA29": {
+      "name": "星爆氣流斬",
+      "aum_usd": 650.0,
+      "followers": 6,
+      "lead_days": 321,
+      "roi_pct": -7.17,
+      "rank_aum": 71,
+      "rank_followers": 61
+    },
+    "F61990B585217C24": {
+      "name": "卡莎BTC",
+      "aum_usd": 550.0,
+      "followers": 1,
+      "lead_days": 317,
+      "roi_pct": -1.02,
+      "rank_aum": 72,
+      "rank_followers": 81
+    },
+    "6DE7F61BFFD009F6": {
+      "name": "KYRR Ai",
+      "aum_usd": 539.48,
+      "followers": 5,
+      "lead_days": 124,
+      "roi_pct": -80.29,
+      "rank_aum": 73,
+      "rank_followers": 63
+    },
+    "D2A8F38CFFF5F992": {
+      "name": "展星理财",
+      "aum_usd": 518.08,
+      "followers": 1,
+      "lead_days": 1005,
+      "roi_pct": 21.36,
+      "rank_aum": 74,
+      "rank_followers": 80
+    },
+    "FFE36198B6AF7B07": {
+      "name": "No Name..",
+      "aum_usd": 401.96,
+      "followers": 7,
+      "lead_days": 609,
+      "roi_pct": 0.0,
+      "rank_aum": 75,
+      "rank_followers": 60
+    },
+    "58D7D205FB591484": {
+      "name": "招财猫5535",
+      "aum_usd": 350.0,
+      "followers": 3,
+      "lead_days": 412,
+      "roi_pct": -13.17,
+      "rank_aum": 76,
+      "rank_followers": 73
+    },
+    "952071415C9BAD06": {
+      "name": "亿难贫",
+      "aum_usd": 346.28,
+      "followers": 2,
+      "lead_days": 514,
+      "roi_pct": -5.53,
+      "rank_aum": 77,
+      "rank_followers": 76
+    },
+    "BE78F10F5C1DDA6E": {
+      "name": "Ryan2-",
+      "aum_usd": 337.43,
+      "followers": 4,
+      "lead_days": 369,
+      "roi_pct": -12.55,
+      "rank_aum": 78,
+      "rank_followers": 69
+    },
+    "104E928646CCD8E9": {
+      "name": "登登的小钱包",
+      "aum_usd": 250.18,
+      "followers": 3,
+      "lead_days": 896,
+      "roi_pct": -18.82,
+      "rank_aum": 79,
+      "rank_followers": 72
+    },
+    "1499200359BAE11A": {
+      "name": "dai***@yinowealth.com",
+      "aum_usd": 158.79170601405744,
+      "followers": 3,
+      "lead_days": 523,
+      "roi_pct": 1.76,
+      "rank_aum": 80,
+      "rank_followers": 75
+    },
+    "07AB446028582A4E": {
+      "name": "每天捡钱的大侠",
+      "aum_usd": 118.94588332400733,
+      "followers": 1,
+      "lead_days": 50,
+      "roi_pct": -2.11,
+      "rank_aum": 81,
+      "rank_followers": 85
+    },
+    "E3680BE95285F87E": {
+      "name": "静心方可修行",
+      "aum_usd": 100.0,
+      "followers": 1,
+      "lead_days": 901,
+      "roi_pct": -5.29,
+      "rank_aum": 83,
+      "rank_followers": 87
+    },
+    "817CC809286F09BB": {
+      "name": "量化策略带单，夏普比1.5+",
+      "aum_usd": 100.0,
+      "followers": 1,
+      "lead_days": 10,
+      "roi_pct": 0.66,
+      "rank_aum": 82,
+      "rank_followers": 82
+    },
+    "85E99C6A6DBF99AA": {
+      "name": "Sky株式会社（人在日本）",
+      "aum_usd": 57.48308223179303,
+      "followers": 1,
+      "lead_days": 337,
+      "roi_pct": 6.68,
+      "rank_aum": 84,
+      "rank_followers": 79
+    },
+    "114A1793308A1CEB": {
+      "name": "天南散修",
+      "aum_usd": 50.0,
+      "followers": 1,
+      "lead_days": 718,
+      "roi_pct": 0.0,
+      "rank_aum": 88,
+      "rank_followers": 89
+    },
+    "1DDDCD5C603258D4": {
+      "name": "long1983",
+      "aum_usd": 50.0,
+      "followers": 1,
+      "lead_days": 581,
+      "roi_pct": -3.84,
+      "rank_aum": 85,
+      "rank_followers": 83
+    },
+    "80A2447E1FD16A12": {
+      "name": "量化利维坦",
+      "aum_usd": 50.0,
+      "followers": 1,
+      "lead_days": 379,
+      "roi_pct": -21.69,
+      "rank_aum": 87,
+      "rank_followers": 88
+    },
+    "601D07DAAB0F0C95": {
+      "name": "天才少年888",
+      "aum_usd": 50.0,
+      "followers": 1,
+      "lead_days": 77,
+      "roi_pct": -28.99,
+      "rank_aum": 86,
+      "rank_followers": 84
+    },
+    "E3654BF20F6C758D": {
+      "name": "MultiTimeframe",
+      "aum_usd": 3.4347752318959106,
+      "followers": 4,
+      "lead_days": 1093,
+      "roi_pct": -20.03,
+      "rank_aum": 89,
+      "rank_followers": 65
+    },
+    "5CE58253DFAAF5CF": {
+      "name": "稳定才是王道",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1400,
+      "roi_pct": 0.0,
+      "rank_aum": 128,
+      "rank_followers": 133
+    },
+    "7E21239BFA805866": {
+      "name": "RongbinAlpha",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1392,
+      "roi_pct": -2.15,
+      "rank_aum": 105,
+      "rank_followers": 106
+    },
+    "F10D7F7A4A164AFB": {
+      "name": "+Key",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1351,
+      "roi_pct": 1.15,
+      "rank_aum": 96,
+      "rank_followers": 97
+    },
+    "3162D647E100FE1B": {
+      "name": "0x66",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1313,
+      "roi_pct": 9.16,
+      "rank_aum": 90,
+      "rank_followers": 90
+    },
+    "B3C834C23F65A321": {
+      "name": "时间很有限",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1310,
+      "roi_pct": -10.56,
+      "rank_aum": 134,
+      "rank_followers": 140
+    },
+    "BE2BBE0B63060BF6": {
+      "name": "139***9103",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1298,
+      "roi_pct": 1.34,
+      "rank_aum": 111,
+      "rank_followers": 116
+    },
+    "2D545AFACC03C11E": {
+      "name": "185***8205",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1146,
+      "roi_pct": 10.53,
+      "rank_aum": 92,
+      "rank_followers": 92
+    },
+    "91CCB52B97C20FA2": {
+      "name": "186***0173",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1130,
+      "roi_pct": 14.98,
+      "rank_aum": 94,
+      "rank_followers": 94
+    },
+    "03BF5D63132B14EE": {
+      "name": "你不理财财不理你",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1113,
+      "roi_pct": 0.0,
+      "rank_aum": 140,
+      "rank_followers": 148
+    },
+    "4EA706D951ADCBED": {
+      "name": "土豆家的土豆",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1063,
+      "roi_pct": 0.0,
+      "rank_aum": 137,
+      "rank_followers": 145
+    },
+    "7EA979BCA6BD1007": {
+      "name": "Andyvillajr",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1013,
+      "roi_pct": -40.0,
+      "rank_aum": 104,
+      "rank_followers": 105
+    },
+    "C8BF5FF1FF478955": {
+      "name": "ylf168",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1003,
+      "roi_pct": -18.99,
+      "rank_aum": 119,
+      "rank_followers": 124
+    },
+    "6F262ADB3B44266C": {
+      "name": "Algo Box",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 954,
+      "roi_pct": -3.81,
+      "rank_aum": 114,
+      "rank_followers": 119
+    },
+    "A2CA799B36AEE1B9": {
+      "name": "Durrrrrrr",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 832,
+      "roi_pct": 0.0,
+      "rank_aum": 141,
+      "rank_followers": 149
+    },
+    "6CE9B9D4C7E25E2F": {
+      "name": "婧姝",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 791,
+      "roi_pct": -0.31,
+      "rank_aum": 136,
+      "rank_followers": 144
+    },
+    "FA0A0D021E191B65": {
+      "name": "一句到尾",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 789,
+      "roi_pct": -0.35,
+      "rank_aum": 107,
+      "rank_followers": 110
+    },
+    "C0BA2EEA27BB9BAA": {
+      "name": "188***0667",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 775,
+      "roi_pct": 0.0,
+      "rank_aum": 144,
+      "rank_followers": 153
+    },
+    "F740246F4C8BDC75": {
+      "name": "Jeffx",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 774,
+      "roi_pct": 0.0,
+      "rank_aum": 131,
+      "rank_followers": 136
+    },
+    "E1936A03E66777C6": {
+      "name": "Plebb",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 770,
+      "roi_pct": 0.0,
+      "rank_aum": 143,
+      "rank_followers": 151
+    },
+    "318EE7554752576C": {
+      "name": "Momentum Trading God",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 762,
+      "roi_pct": -0.01,
+      "rank_aum": 127,
+      "rank_followers": 132
+    },
+    "0B839006AFCA7A52": {
+      "name": "333***1411",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 759,
+      "roi_pct": -29.56,
+      "rank_aum": 113,
+      "rank_followers": 118
+    },
+    "2128BA01363B35A5": {
+      "name": "小龙不会理财抖音同号1",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 728,
+      "roi_pct": 0.0,
+      "rank_aum": 139,
+      "rank_followers": 147
+    },
+    "082EDAFDB8CB171F": {
+      "name": "traderV587",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 715,
+      "roi_pct": 0.61,
+      "rank_aum": 95,
+      "rank_followers": 96
+    },
+    "FD805C99D384C92C": {
+      "name": "小龙不会理财抖音同号",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 690,
+      "roi_pct": 0.0,
+      "rank_aum": 135,
+      "rank_followers": 142
+    },
+    "3C7CFC068A890A05": {
+      "name": "bhghug",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 673,
+      "roi_pct": -29.96,
+      "rank_aum": 121,
+      "rank_followers": 126
+    },
+    "A08235B3C7F48634": {
+      "name": "Happy tails",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 656,
+      "roi_pct": 0.0,
+      "rank_aum": 138,
+      "rank_followers": 146
+    },
+    "EA315ECC2A50F8B6": {
+      "name": "用户1118",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 652,
+      "roi_pct": -24.55,
+      "rank_aum": 117,
+      "rank_followers": 122
+    },
+    "D286B322B8A241B7": {
+      "name": "HWAN100",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 631,
+      "roi_pct": 4.85,
+      "rank_aum": 98,
+      "rank_followers": 99
+    },
+    "413B9424501C4F9D": {
+      "name": "as1***@163.com",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 615,
+      "roi_pct": -32.33,
+      "rank_aum": 124,
+      "rank_followers": 129
+    },
+    "C4BA2287D1A9D8F4": {
+      "name": "Apexmirror",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 594,
+      "roi_pct": -10.54,
+      "rank_aum": 122,
+      "rank_followers": 127
+    },
+    "37131D5541108735": {
+      "name": "保护我啊露露！",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 540,
+      "roi_pct": -0.06,
+      "rank_aum": 106,
+      "rank_followers": 109
+    },
+    "F2EDD3086F9A651F": {
+      "name": "唠叨",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 539,
+      "roi_pct": -5.98,
+      "rank_aum": 118,
+      "rank_followers": 123
+    },
+    "295A1BF48E253EF8": {
+      "name": "188***@163.com",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 505,
+      "roi_pct": -29.87,
+      "rank_aum": 103,
+      "rank_followers": 104
+    },
+    "2EE400117A13BEDF": {
+      "name": "181***9821",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 477,
+      "roi_pct": 0.0,
+      "rank_aum": 133,
+      "rank_followers": 139
+    },
+    "E24572C6BF759088": {
+      "name": "137***2806",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 475,
+      "roi_pct": -0.28,
+      "rank_aum": 130,
+      "rank_followers": 135
+    },
+    "5104082E16D70D9D": {
+      "name": "Alpha哥",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 474,
+      "roi_pct": -0.78,
+      "rank_aum": 110,
+      "rank_followers": 115
+    },
+    "2FFE9D537E04AE7B": {
+      "name": "另一面的星球",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 461,
+      "roi_pct": 0.15,
+      "rank_aum": 97,
+      "rank_followers": 98
+    },
+    "C2132ED18D9D054C": {
+      "name": "Dreamwastaken",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 451,
+      "roi_pct": 0.0,
+      "rank_aum": 126,
+      "rank_followers": 131
+    },
+    "D5D1725ABE3958B0": {
+      "name": "182***7573",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 422,
+      "roi_pct": -13.2,
+      "rank_aum": 116,
+      "rank_followers": 121
+    },
+    "8DA0CE922AFACC77": {
+      "name": "骚猴子",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 408,
+      "roi_pct": -4.0,
+      "rank_aum": 112,
+      "rank_followers": 117
+    },
+    "36A47C886FB953EA": {
+      "name": "DDW",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 394,
+      "roi_pct": 0.0,
+      "rank_aum": 142,
+      "rank_followers": 150
+    },
+    "31742980DA233D54": {
+      "name": "糖朝丽子",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 383,
+      "roi_pct": 11.74,
+      "rank_aum": 91,
+      "rank_followers": 91
+    },
+    "418175BB996A663D": {
+      "name": "鬼神棋手",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 356,
+      "roi_pct": 2.52,
+      "rank_aum": 101,
+      "rank_followers": 102
+    },
+    "777901231196176970": {
+      "name": "NQRnianiqngren",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 337,
+      "roi_pct": 53.01,
+      "rank_aum": 147,
+      "rank_followers": 95
+    },
+    "5251484445FC52D8": {
+      "name": "金风$",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 334,
+      "roi_pct": -3.17,
+      "rank_aum": 109,
+      "rank_followers": 112
+    },
+    "86432F983B99BA1C": {
+      "name": "Rational Yield",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 311,
+      "roi_pct": 73.24,
+      "rank_aum": 93,
+      "rank_followers": 93
+    },
+    "1761D578C7A15813": {
+      "name": "123565",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 288,
+      "roi_pct": -19.06,
+      "rank_aum": 102,
+      "rank_followers": 103
+    },
+    "776702727568356955": {
+      "name": "6nt",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 264,
+      "roi_pct": 0.04,
+      "rank_aum": 151,
+      "rank_followers": 114
+    },
+    "D503A7FA37549816": {
+      "name": "闪闪留住光",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 221,
+      "roi_pct": 4.91,
+      "rank_aum": 108,
+      "rank_followers": 111
+    },
+    "764043965032509720": {
+      "name": "只做日线的阿东",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 186,
+      "roi_pct": -9.53,
+      "rank_aum": 150,
+      "rank_followers": 113
+    },
+    "849654629733718232": {
+      "name": "العمدة_94",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 181,
+      "roi_pct": -58.42,
+      "rank_aum": 154,
+      "rank_followers": 143
+    },
+    "69144642F0D07086": {
+      "name": "小明玩区块链",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 171,
+      "roi_pct": -64.85,
+      "rank_aum": 100,
+      "rank_followers": 101
+    },
+    "869309567220652934": {
+      "name": "****4d9",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 126,
+      "roi_pct": -45.79,
+      "rank_aum": 153,
+      "rank_followers": 141
+    },
+    "513536981821738399": {
+      "name": "AmigoFly",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 99,
+      "roi_pct": -3.21,
+      "rank_aum": 152,
+      "rank_followers": 138
+    },
+    "0A12DAEADE02B172": {
+      "name": "tututu财来",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 98,
+      "roi_pct": -13.09,
+      "rank_aum": 115,
+      "rank_followers": 120
+    },
+    "0C7A3E57EF3492EE": {
+      "name": "Mr.Hong",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 95,
+      "roi_pct": -29.12,
+      "rank_aum": 123,
+      "rank_followers": 128
+    },
+    "EDC2CA66E137873B": {
+      "name": "新手一枚--求带！",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 78,
+      "roi_pct": -10.64,
+      "rank_aum": 99,
+      "rank_followers": 100
+    },
+    "65B684BB90B564F8": {
+      "name": "IOS签名",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 42,
+      "roi_pct": -0.7,
+      "rank_aum": 145,
+      "rank_followers": 154
+    },
+    "756866544810197072": {
+      "name": "闪闪🍄",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 40,
+      "roi_pct": 0.05,
+      "rank_aum": 148,
+      "rank_followers": 107
+    },
+    "A72B4B9C78845C00": {
+      "name": "芝士狍狍",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 34,
+      "roi_pct": 0.0,
+      "rank_aum": 146,
+      "rank_followers": 155
+    },
+    "785520338984853602": {
+      "name": "一道者八",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 22,
+      "roi_pct": 0.0,
+      "rank_aum": 155,
+      "rank_followers": 152
+    },
+    "05F41A1FD4A0C520": {
+      "name": "路遥 Trader",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 12,
+      "roi_pct": -2.03,
+      "rank_aum": 132,
+      "rank_followers": 137
+    },
+    "18A6CCB6BA931D7E": {
+      "name": "UnicornBTC",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 5,
+      "roi_pct": -15.86,
+      "rank_aum": 120,
+      "rank_followers": 125
+    },
+    "8C13B81A866891F1": {
+      "name": "苍苍红",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 5,
+      "roi_pct": 0.29,
+      "rank_aum": 129,
+      "rank_followers": 134
+    },
+    "867331903538650384": {
+      "name": "940***@qq.com",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 1,
+      "roi_pct": 1.44,
+      "rank_aum": 149,
+      "rank_followers": 108
+    },
+    "CDFEA829AEBD5967": {
+      "name": "就这么",
+      "aum_usd": 0.0,
+      "followers": 0,
+      "lead_days": 0,
+      "roi_pct": 0.0,
+      "rank_aum": 125,
+      "rank_followers": 130
+    }
+  }
+}
