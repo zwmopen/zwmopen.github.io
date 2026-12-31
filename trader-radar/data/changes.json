@@ -1,354 +1,331 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T07:53:13+00:00",
+  "generated_at": "2026-12-31T07:56:21+00:00",
   "source_dates": {
-    "1d": "2026-12-29",
-    "7d": "2026-12-23",
-    "30d": "2026-11-29"
+    "1d": "2026-12-30",
+    "7d": "2026-12-24",
+    "30d": "2026-12-01"
   },
   "traders": {
     "C419F165132C0C57": {
       "1d": {
-        "aum_usd": 700.0,
-        "followers": 1.0,
-        "roi_pct": 4.02,
-        "aum_pct": 0.0551,
-        "followers_pct": 2.6316,
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": -4.5,
+        "aum_pct": 0.0,
+        "followers_pct": 0.0,
         "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -50347.8389
+        "rank_followers": 0,
+        "estimated_net_flow_usd": 57174.6033
       },
       "7d": {
         "aum_usd": 700.0,
         "followers": 1.0,
-        "roi_pct": -0.55,
+        "roi_pct": 0.57,
         "aum_pct": 0.0551,
         "followers_pct": 2.6316,
         "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 7684.1571
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -6538.1264
       },
       "30d": {
-        "aum_usd": 154.6654,
+        "aum_usd": 94.1243,
         "followers": -1.0,
-        "roi_pct": -28.32,
-        "aum_pct": 0.0122,
+        "roi_pct": -40.43,
+        "aum_pct": 0.0074,
         "followers_pct": -2.5,
         "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 359929.7009
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 513738.1168
       }
     },
     "9C2CB3B2306B28EA": {
       "1d": {
-        "aum_usd": 13565.3843,
-        "followers": -1.0,
-        "roi_pct": 1.02,
-        "aum_pct": 1.3966,
-        "followers_pct": -0.152,
-        "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 3658.206
-      },
-      "7d": {
-        "aum_usd": -33470.2734,
+        "aum_usd": -38241.3067,
         "followers": 0.0,
-        "roi_pct": -1.52,
-        "aum_pct": -3.2868,
+        "roi_pct": -2.52,
+        "aum_pct": -3.8829,
         "followers_pct": 0.0,
         "rank_aum": 0,
         "rank_followers": 0,
-        "estimated_net_flow_usd": -17991.6931
+        "estimated_net_flow_usd": -13422.9008
+      },
+      "7d": {
+        "aum_usd": -70851.981,
+        "followers": -4.0,
+        "roi_pct": -3.89,
+        "aum_pct": -6.9636,
+        "followers_pct": -0.6051,
+        "rank_aum": 0,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -31272.4738
       },
       "30d": {
-        "aum_usd": 251970.6543,
+        "aum_usd": 196846.959,
         "followers": 13.0,
-        "roi_pct": 34.5,
-        "aum_pct": 34.3806,
+        "roi_pct": 28.61,
+        "aum_pct": 26.2543,
         "followers_pct": 2.0186,
         "rank_aum": 0,
         "rank_followers": 0,
-        "estimated_net_flow_usd": -875.2648
+        "estimated_net_flow_usd": -17661.9835
       }
     },
     "35F888C7BB441B2B": {
       "1d": {
-        "aum_usd": 8383.1018,
-        "followers": 2.0,
-        "roi_pct": 0.02,
-        "aum_pct": 1.1645,
-        "followers_pct": 0.4175,
+        "aum_usd": 22650.4596,
+        "followers": 12.0,
+        "roi_pct": 0.75,
+        "aum_pct": 3.1102,
+        "followers_pct": 2.4948,
         "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 8239.1253
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 17188.4684
       },
       "7d": {
-        "aum_usd": 122246.2316,
-        "followers": 20.0,
-        "roi_pct": 5.24,
-        "aum_pct": 20.172,
-        "followers_pct": 4.3384,
+        "aum_usd": 143375.8213,
+        "followers": 29.0,
+        "roi_pct": 5.3,
+        "aum_pct": 23.5994,
+        "followers_pct": 6.25,
         "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 90490.8222
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 111176.1942
       },
       "30d": {
-        "aum_usd": 79244.8599,
-        "followers": -14.0,
-        "roi_pct": 1.0,
-        "aum_pct": 12.2099,
-        "followers_pct": -2.8283,
+        "aum_usd": 127135.554,
+        "followers": 13.0,
+        "roi_pct": 2.18,
+        "aum_pct": 20.3815,
+        "followers_pct": 2.7083,
         "rank_aum": 0,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": 72754.6535
+        "rank_followers": 0,
+        "estimated_net_flow_usd": 113537.1413
       }
     },
     "24D8CE79A97FD35D": {
       "1d": {
-        "aum_usd": -15710.8751,
+        "aum_usd": -17541.2168,
         "followers": -1.0,
-        "roi_pct": -0.1,
-        "aum_pct": -2.8687,
-        "followers_pct": -0.463,
+        "roi_pct": 0.07,
+        "aum_pct": -3.2975,
+        "followers_pct": -0.4651,
         "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -15163.2165
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -17913.5802
       },
       "7d": {
-        "aum_usd": -23315.1519,
-        "followers": 1.0,
-        "roi_pct": -0.32,
-        "aum_pct": -4.1989,
-        "followers_pct": 0.4673,
+        "aum_usd": -40765.7479,
+        "followers": 0.0,
+        "roi_pct": -0.28,
+        "aum_pct": -7.3429,
+        "followers_pct": 0.0,
         "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -21538.3107
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -39211.2656
       },
       "30d": {
-        "aum_usd": -21608.5986,
-        "followers": -12.0,
-        "roi_pct": 2.32,
-        "aum_pct": -3.9036,
-        "followers_pct": -5.2863,
+        "aum_usd": -37518.5783,
+        "followers": -13.0,
+        "roi_pct": 2.58,
+        "aum_pct": -6.7978,
+        "followers_pct": -5.7269,
         "rank_aum": 1,
         "rank_followers": -1,
-        "estimated_net_flow_usd": -34451.1053
+        "estimated_net_flow_usd": -51758.2455
       }
     },
     "9F25A5FBE6CFF912": {
       "1d": {
-        "aum_usd": -20928.5273,
+        "aum_usd": -95.7818,
         "followers": 0.0,
-        "roi_pct": -1.56,
-        "aum_pct": -4.8424,
+        "roi_pct": -3.66,
+        "aum_pct": -0.0233,
         "followers_pct": 0.0,
         "rank_aum": 0,
         "rank_followers": 0,
-        "estimated_net_flow_usd": -14186.2917
+        "estimated_net_flow_usd": 14956.5561
       },
       "7d": {
-        "aum_usd": 30598.4764,
+        "aum_usd": 15357.259,
         "followers": 0.0,
-        "roi_pct": 48.76,
-        "aum_pct": 8.0381,
+        "roi_pct": 36.91,
+        "aum_pct": 3.8799,
         "followers_pct": 0.0,
         "rank_aum": 0,
         "rank_followers": 0,
-        "estimated_net_flow_usd": -155015.0389
-      },
-      "30d": null
-    },
-    "B43249AE7107E26C": {
-      "1d": {
-        "aum_usd": 4349.7901,
-        "followers": -4.0,
-        "roi_pct": 57.5,
-        "aum_pct": 1.6506,
-        "followers_pct": -2.381,
-        "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -147178.9213
-      },
-      "7d": {
-        "aum_usd": -54558.1168,
-        "followers": -31.0,
-        "roi_pct": -264.74,
-        "aum_pct": -16.9206,
-        "followers_pct": -15.8974,
-        "rank_aum": 0,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": 799059.2162
+        "estimated_net_flow_usd": -130737.3276
       },
       "30d": null
     },
     "A24E06C746B022B4": {
       "1d": {
-        "aum_usd": -31.7268,
-        "followers": -1.0,
-        "roi_pct": -0.2,
-        "aum_pct": -0.0135,
-        "followers_pct": -0.3289,
-        "rank_aum": 0,
+        "aum_usd": 338.9055,
+        "followers": 0.0,
+        "roi_pct": 1.24,
+        "aum_pct": 0.1443,
+        "followers_pct": 0.0,
+        "rank_aum": 1,
         "rank_followers": 0,
-        "estimated_net_flow_usd": 437.9956
+        "estimated_net_flow_usd": -2572.9797
       },
       "7d": {
-        "aum_usd": 430.0684,
+        "aum_usd": 923.7948,
         "followers": -2.0,
-        "roi_pct": 2.25,
-        "aum_pct": 0.1835,
+        "roi_pct": 2.77,
+        "aum_pct": 0.3944,
         "followers_pct": -0.6557,
-        "rank_aum": 1,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": -4843.9177
+        "rank_aum": 2,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": -5564.7795
       },
       "30d": {
-        "aum_usd": -4971.0271,
-        "followers": -6.0,
-        "roi_pct": -0.93,
-        "aum_pct": -2.073,
-        "followers_pct": -1.9417,
-        "rank_aum": 1,
+        "aum_usd": -4182.1576,
+        "followers": -4.0,
+        "roi_pct": -0.31,
+        "aum_pct": -1.7473,
+        "followers_pct": -1.3029,
+        "rank_aum": 2,
         "rank_followers": -1,
-        "estimated_net_flow_usd": -2740.8827
+        "estimated_net_flow_usd": -3440.171
       }
     },
     "D442CF34E4AEEAF1": {
       "1d": {
-        "aum_usd": -1359.8238,
-        "followers": -1.0,
-        "roi_pct": -1.73,
-        "aum_pct": -0.6783,
-        "followers_pct": -0.5682,
-        "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 2108.5556
+        "aum_usd": 3.3396,
+        "followers": 0.0,
+        "roi_pct": 2.16,
+        "aum_pct": 0.0017,
+        "followers_pct": 0.0,
+        "rank_aum": 1,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -4297.7504
       },
       "7d": {
-        "aum_usd": 4138.8521,
+        "aum_usd": 3449.5756,
         "followers": -4.0,
-        "roi_pct": 2.24,
-        "aum_pct": 2.1226,
+        "roi_pct": 5.34,
+        "aum_pct": 1.7629,
         "followers_pct": -2.2346,
-        "rank_aum": 2,
-        "rank_followers": 3,
-        "estimated_net_flow_usd": -228.8272
+        "rank_aum": 3,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": -6999.6457
       },
       "30d": {
-        "aum_usd": -140705.5873,
-        "followers": -56.0,
-        "roi_pct": -9.22,
-        "aum_pct": -41.4047,
-        "followers_pct": -24.2424,
-        "rank_aum": -2,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": -109373.2499
+        "aum_usd": -132540.0818,
+        "followers": -47.0,
+        "roi_pct": -12.3,
+        "aum_pct": -39.9617,
+        "followers_pct": -21.1712,
+        "rank_aum": -1,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": -91744.923
       }
     },
     "1173EC858F15E04F": {
       "1d": {
-        "aum_usd": 732.3556,
-        "followers": 2.0,
-        "roi_pct": 2.24,
-        "aum_pct": 0.4102,
-        "followers_pct": 0.6944,
-        "rank_aum": 0,
+        "aum_usd": 13822.355,
+        "followers": 5.0,
+        "roi_pct": 19.19,
+        "aum_pct": 7.7111,
+        "followers_pct": 1.7241,
+        "rank_aum": 1,
         "rank_followers": 0,
-        "estimated_net_flow_usd": -3266.5259
+        "estimated_net_flow_usd": -20576.459
       },
       "7d": {
-        "aum_usd": 16995.3607,
-        "followers": 8.0,
-        "roi_pct": 29.01,
-        "aum_pct": 10.4743,
-        "followers_pct": 2.8369,
-        "rank_aum": 4,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": -30075.8273
+        "aum_usd": 32231.0594,
+        "followers": 15.0,
+        "roi_pct": 45.01,
+        "aum_pct": 20.0386,
+        "followers_pct": 5.3571,
+        "rank_aum": 5,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": -40165.341
       },
       "30d": {
-        "aum_usd": 21718.9405,
-        "followers": 0.0,
-        "roi_pct": 45.96,
-        "aum_pct": 13.7867,
-        "followers_pct": 0.0,
-        "rank_aum": 2,
+        "aum_usd": 37065.6337,
+        "followers": 4.0,
+        "roi_pct": 53.37,
+        "aum_pct": 23.7584,
+        "followers_pct": 1.3746,
+        "rank_aum": 3,
         "rank_followers": 0,
-        "estimated_net_flow_usd": -50684.1042
+        "estimated_net_flow_usd": -46197.2086
       }
     },
     "94FC2CF4A047C10E": {
       "1d": {
-        "aum_usd": -1968.6113,
-        "followers": 1.0,
-        "roi_pct": -0.79,
-        "aum_pct": -1.1162,
-        "followers_pct": 0.2079,
-        "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -575.2694
+        "aum_usd": 11694.3779,
+        "followers": 0.0,
+        "roi_pct": 7.35,
+        "aum_pct": 6.7053,
+        "followers_pct": 0.0,
+        "rank_aum": 1,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": -1124.2997
       },
       "7d": {
-        "aum_usd": 2917.0806,
-        "followers": -1.0,
-        "roi_pct": 5.91,
-        "aum_pct": 1.7011,
-        "followers_pct": -0.207,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -7217.7831
+        "aum_usd": 15288.1871,
+        "followers": 0.0,
+        "roi_pct": 9.31,
+        "aum_pct": 8.9504,
+        "followers_pct": 0.0,
+        "rank_aum": 2,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": -614.2208
       },
       "30d": {
-        "aum_usd": -65996.9546,
-        "followers": -26.0,
-        "roi_pct": -39.11,
-        "aum_pct": -27.4529,
-        "followers_pct": -5.1181,
-        "rank_aum": -3,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": 28023.7712
+        "aum_usd": -57585.3735,
+        "followers": -35.0,
+        "roi_pct": -43.34,
+        "aum_pct": -23.6312,
+        "followers_pct": -6.7698,
+        "rank_aum": -2,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": 48027.0674
       }
     },
     "811846999954962957": {
       "1d": {
-        "aum_usd": 17158.9152,
-        "followers": 4.0,
-        "roi_pct": -10.12,
-        "aum_pct": 11.2696,
-        "followers_pct": 19.0476,
-        "rank_aum": 3,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": 32567.5143
+        "aum_usd": 15701.468,
+        "followers": 1.0,
+        "roi_pct": 18.05,
+        "aum_pct": 9.2679,
+        "followers_pct": 4.0,
+        "rank_aum": 1,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": -14878.4448
       },
       "7d": {
-        "aum_usd": 65001.6945,
-        "followers": 11.0,
-        "roi_pct": 72.78,
-        "aum_pct": 62.2526,
-        "followers_pct": 78.5714,
+        "aum_usd": 74584.8966,
+        "followers": 12.0,
+        "roi_pct": 81.09,
+        "aum_pct": 67.4767,
+        "followers_pct": 85.7143,
         "rank_aum": 6,
         "rank_followers": 10,
-        "estimated_net_flow_usd": -10992.3466
+        "estimated_net_flow_usd": -15047.4246
       },
       "30d": {
-        "aum_usd": 98344.9767,
+        "aum_usd": 91643.9384,
         "followers": 13.0,
-        "roi_pct": -81.52,
-        "aum_pct": 138.3721,
-        "followers_pct": 108.3333,
-        "rank_aum": 11,
-        "rank_followers": 14,
-        "estimated_net_flow_usd": 156283.5417
+        "roi_pct": -150.42,
+        "aum_pct": 98.0408,
+        "followers_pct": 100.0,
+        "rank_aum": 9,
+        "rank_followers": 18,
+        "estimated_net_flow_usd": 232249.5283
       }
     },
     "FEA1F20A4558468F": {
       "1d": {
-        "aum_usd": -0.0,
+        "aum_usd": 0.0,
         "followers": 0.0,
         "roi_pct": 0.0,
-        "aum_pct": -0.0,
+        "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 0,
+        "rank_aum": 1,
         "rank_followers": 1,
         "estimated_net_flow_usd": 0.0
       },
@@ -358,8 +335,8 @@
         "roi_pct": 0.0,
         "aum_pct": -0.0,
         "followers_pct": 0.0,
-        "rank_aum": 0,
-        "rank_followers": 1,
+        "rank_aum": 1,
+        "rank_followers": 2,
         "estimated_net_flow_usd": 0.0
       },
       "30d": {
@@ -369,258 +346,290 @@
         "aum_pct": -0.6064,
         "followers_pct": -0.8929,
         "rank_aum": -2,
-        "rank_followers": 1,
+        "rank_followers": 3,
         "estimated_net_flow_usd": -1000.0
-      }
-    },
-    "89CB0185A6F9BB72": {
-      "1d": {
-        "aum_usd": -13346.0317,
-        "followers": -4.0,
-        "roi_pct": -34.94,
-        "aum_pct": -7.6159,
-        "followers_pct": -5.1948,
-        "rank_aum": -2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 47882.2576
-      },
-      "7d": {
-        "aum_usd": -52461.989,
-        "followers": -17.0,
-        "roi_pct": -102.59,
-        "aum_pct": -24.4744,
-        "followers_pct": -18.8889,
-        "rank_aum": -4,
-        "rank_followers": -2,
-        "estimated_net_flow_usd": 167444.1237
-      },
-      "30d": {
-        "aum_usd": 140260.8446,
-        "followers": 53.0,
-        "roi_pct": 255.57,
-        "aum_pct": 648.4101,
-        "followers_pct": 265.0,
-        "rank_aum": 23,
-        "rank_followers": 22,
-        "estimated_net_flow_usd": 84977.2153
       }
     },
     "A8AF8AFFAB6051B3": {
       "1d": {
-        "aum_usd": 345.6676,
-        "followers": 1.0,
-        "roi_pct": 0.24,
-        "aum_pct": 0.2569,
-        "followers_pct": 0.369,
-        "rank_aum": 1,
+        "aum_usd": 284.5076,
+        "followers": 0.0,
+        "roi_pct": 0.01,
+        "aum_pct": 0.2109,
+        "followers_pct": 0.0,
+        "rank_aum": 2,
         "rank_followers": 0,
-        "estimated_net_flow_usd": 22.7624
+        "estimated_net_flow_usd": 271.0186
       },
       "7d": {
-        "aum_usd": -608.1472,
-        "followers": -6.0,
-        "roi_pct": 0.52,
-        "aum_pct": -0.4488,
-        "followers_pct": -2.1583,
-        "rank_aum": 0,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": -1312.7351
+        "aum_usd": -337.687,
+        "followers": -5.0,
+        "roi_pct": 0.58,
+        "aum_pct": -0.2492,
+        "followers_pct": -1.8051,
+        "rank_aum": 2,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": -1123.655
       },
       "30d": {
-        "aum_usd": -19458.6154,
-        "followers": -27.0,
-        "roi_pct": -2.21,
-        "aum_pct": -12.607,
-        "followers_pct": -9.0301,
-        "rank_aum": -2,
+        "aum_usd": -16052.4467,
+        "followers": -26.0,
+        "roi_pct": -2.16,
+        "aum_pct": -10.6148,
+        "followers_pct": -8.7248,
+        "rank_aum": 0,
         "rank_followers": -2,
-        "estimated_net_flow_usd": -16047.5216
+        "estimated_net_flow_usd": -12785.9548
       }
     },
     "8253D21C046EE47C": {
       "1d": {
-        "aum_usd": -997.1145,
+        "aum_usd": 2419.0785,
         "followers": 0.0,
-        "roi_pct": -0.14,
-        "aum_pct": -0.8484,
+        "roi_pct": 4.83,
+        "aum_pct": 2.0758,
         "followers_pct": 0.0,
-        "rank_aum": 1,
+        "rank_aum": 2,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -832.5646
+        "estimated_net_flow_usd": -3209.731
       },
       "7d": {
-        "aum_usd": -65.8472,
+        "aum_usd": 1916.169,
         "followers": 0.0,
-        "roi_pct": 2.3,
-        "aum_pct": -0.0565,
+        "roi_pct": 6.13,
+        "aum_pct": 1.6372,
         "followers_pct": 0.0,
-        "rank_aum": 0,
+        "rank_aum": 2,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -2747.7471
+        "estimated_net_flow_usd": -5258.4693
       },
       "30d": {
-        "aum_usd": -11504.2759,
+        "aum_usd": -12616.2906,
         "followers": -3.0,
-        "roi_pct": -1.1,
-        "aum_pct": -8.9847,
+        "roi_pct": 1.92,
+        "aum_pct": -9.5888,
         "followers_pct": -8.3333,
-        "rank_aum": -2,
+        "rank_aum": 2,
+        "rank_followers": 4,
+        "estimated_net_flow_usd": -15142.5088
+      }
+    },
+    "89CB0185A6F9BB72": {
+      "1d": {
+        "aum_usd": -48004.5353,
+        "followers": -13.0,
+        "roi_pct": -146.0,
+        "aum_pct": -29.6521,
+        "followers_pct": -17.8082,
+        "rank_aum": -1,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 188358.2905
+      },
+      "7d": {
+        "aum_usd": -88716.2743,
+        "followers": -25.0,
+        "roi_pct": -204.7,
+        "aum_pct": -43.788,
+        "followers_pct": -29.4118,
+        "rank_aum": -5,
         "rank_followers": 0,
-        "estimated_net_flow_usd": -10095.8054
+        "estimated_net_flow_usd": 326014.2886
+      },
+      "30d": {
+        "aum_usd": 90390.4595,
+        "followers": 38.0,
+        "roi_pct": 173.77,
+        "aum_pct": 384.6836,
+        "followers_pct": 172.7273,
+        "rank_aum": 21,
+        "rank_followers": 23,
+        "estimated_net_flow_usd": 49559.1117
       }
     },
     "6DB00779C69B6112": {
       "1d": {
-        "aum_usd": -0.1021,
+        "aum_usd": 0.7644,
         "followers": 0.0,
-        "roi_pct": 1.97,
-        "aum_pct": -0.0001,
+        "roi_pct": -17.46,
+        "aum_pct": 0.0007,
         "followers_pct": 0.0,
         "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -2037.0173
+        "rank_followers": 2,
+        "estimated_net_flow_usd": 18053.8119
       },
       "7d": null,
       "30d": null
     },
-    "31F3288F9B90B496": {
-      "1d": {
-        "aum_usd": -1519.3789,
-        "followers": 0.0,
-        "roi_pct": -3.19,
-        "aum_pct": -1.8838,
-        "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 1053.5373
-      },
-      "7d": {
-        "aum_usd": 637.5876,
-        "followers": 0.0,
-        "roi_pct": -2.82,
-        "aum_pct": 0.8122,
-        "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": 2851.2514
-      },
-      "30d": {
-        "aum_usd": -2492.1408,
-        "followers": -2.0,
-        "roi_pct": -10.76,
-        "aum_pct": -3.053,
-        "followers_pct": -13.3333,
-        "rank_aum": 3,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": 6291.0797
-      }
-    },
     "0487DE6EF26EFE27": {
       "1d": {
-        "aum_usd": -1760.7377,
+        "aum_usd": 19066.0707,
         "followers": 0.0,
-        "roi_pct": -0.25,
-        "aum_pct": -2.2113,
-        "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -1561.6772
-      },
-      "7d": {
-        "aum_usd": 10893.4653,
-        "followers": 0.0,
-        "roi_pct": 0.93,
-        "aum_pct": 16.2662,
+        "roi_pct": 2.04,
+        "aum_pct": 24.4865,
         "followers_pct": 0.0,
         "rank_aum": 2,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": 10270.6444
+        "rank_followers": -2,
+        "estimated_net_flow_usd": 17477.6563
+      },
+      "7d": {
+        "aum_usd": 29283.9094,
+        "followers": 0.0,
+        "roi_pct": 2.54,
+        "aum_pct": 43.2902,
+        "followers_pct": 0.0,
+        "rank_aum": 3,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": 27565.7109
       },
       "30d": {
-        "aum_usd": -45390.1538,
+        "aum_usd": -36610.4438,
         "followers": 0.0,
-        "roi_pct": -13.21,
-        "aum_pct": -36.8266,
+        "roi_pct": -14.62,
+        "aum_pct": -27.4153,
         "followers_pct": 0.0,
-        "rank_aum": -4,
+        "rank_aum": -2,
         "rank_followers": 3,
-        "estimated_net_flow_usd": -29108.3528
+        "estimated_net_flow_usd": -17086.901
+      }
+    },
+    "31F3288F9B90B496": {
+      "1d": {
+        "aum_usd": 3660.1225,
+        "followers": 0.0,
+        "roi_pct": 3.66,
+        "aum_pct": 4.6251,
+        "followers_pct": 0.0,
+        "rank_aum": 0,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": 763.7338
+      },
+      "7d": {
+        "aum_usd": 3456.4905,
+        "followers": 0.0,
+        "roi_pct": -0.61,
+        "aum_pct": 4.3566,
+        "followers_pct": 0.0,
+        "rank_aum": 0,
+        "rank_followers": -3,
+        "estimated_net_flow_usd": 3940.4641
+      },
+      "30d": {
+        "aum_usd": -1886.257,
+        "followers": -2.0,
+        "roi_pct": -10.31,
+        "aum_pct": -2.2274,
+        "followers_pct": -13.3333,
+        "rank_aum": 4,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": 6844.5275
       }
     },
     "B74FC756C8EE894B": {
       "1d": {
-        "aum_usd": 2655.6178,
-        "followers": 2.0,
-        "roi_pct": 3.88,
-        "aum_pct": 3.7471,
-        "followers_pct": 16.6667,
+        "aum_usd": -569.0597,
+        "followers": 0.0,
+        "roi_pct": 0.92,
+        "aum_pct": -0.774,
+        "followers_pct": 0.0,
         "rank_aum": 1,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": -94.1558
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -1245.4996
       },
       "7d": {
-        "aum_usd": 1496.7915,
+        "aum_usd": 1442.5123,
         "followers": 2.0,
-        "roi_pct": 8.15,
-        "aum_pct": 2.078,
+        "roi_pct": 10.6,
+        "aum_pct": 2.0171,
         "followers_pct": 16.6667,
         "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -4373.5948
+        "rank_followers": -1,
+        "estimated_net_flow_usd": -6138.0246
       },
       "30d": {
-        "aum_usd": 16203.127,
+        "aum_usd": 10724.0284,
         "followers": 5.0,
-        "roi_pct": -19.04,
-        "aum_pct": 28.2664,
+        "roi_pct": -20.05,
+        "aum_pct": 17.2321,
         "followers_pct": 55.5556,
         "rank_aum": 4,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": 27117.4156
+        "rank_followers": 8,
+        "estimated_net_flow_usd": 23201.7415
       }
     },
     "744584888019747661": {
       "1d": {
-        "aum_usd": -1323.4713,
-        "followers": -4.0,
-        "roi_pct": -8.72,
-        "aum_pct": -2.1886,
-        "followers_pct": -2.2989,
+        "aum_usd": 3931.6357,
+        "followers": -2.0,
+        "roi_pct": 21.41,
+        "aum_pct": 6.647,
+        "followers_pct": -1.1765,
         "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 3949.7219
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -8732.1498
       },
       "7d": {
-        "aum_usd": -5897.8944,
-        "followers": -9.0,
-        "roi_pct": -23.69,
-        "aum_pct": -9.0672,
-        "followers_pct": -5.0279,
+        "aum_usd": -712.8053,
+        "followers": -3.0,
+        "roi_pct": 15.79,
+        "aum_pct": -1.1174,
+        "followers_pct": -1.7544,
         "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 9511.6979
+        "rank_followers": 2,
+        "estimated_net_flow_usd": -10785.7783
       },
       "30d": {
-        "aum_usd": 19605.2119,
+        "aum_usd": 26141.3814,
         "followers": 106.0,
-        "roi_pct": 68.59,
-        "aum_pct": 49.5786,
-        "followers_pct": 165.625,
-        "rank_aum": 8,
-        "rank_followers": 9,
-        "estimated_net_flow_usd": -7517.8231
+        "roi_pct": 58.47,
+        "aum_pct": 70.7687,
+        "followers_pct": 170.9677,
+        "rank_aum": 10,
+        "rank_followers": 12,
+        "estimated_net_flow_usd": 4543.0414
+      }
+    },
+    "81BF1BF3D18DA13F": {
+      "1d": {
+        "aum_usd": 14403.6079,
+        "followers": 14.0,
+        "roi_pct": 39.86,
+        "aum_pct": 31.3252,
+        "followers_pct": 5.6225,
+        "rank_aum": 4,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -3924.3803
+      },
+      "7d": {
+        "aum_usd": 27811.5651,
+        "followers": 76.0,
+        "roi_pct": 50.58,
+        "aum_pct": 85.3824,
+        "followers_pct": 40.6417,
+        "rank_aum": 7,
+        "rank_followers": 3,
+        "estimated_net_flow_usd": 11336.1688
+      },
+      "30d": {
+        "aum_usd": 58527.0685,
+        "followers": 247.0,
+        "roi_pct": 240.65,
+        "aum_pct": 3150.9482,
+        "followers_pct": 1543.75,
+        "rank_aum": 47,
+        "rank_followers": 42,
+        "estimated_net_flow_usd": 54057.1317
       }
     },
     "3DFF614AE5E0AE92": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.22,
+        "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": -120.5098
+        "rank_aum": 0,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 0.0
       },
       "7d": {
         "aum_usd": -1400.0,
@@ -628,169 +637,137 @@
         "roi_pct": 0.22,
         "aum_pct": -2.4921,
         "followers_pct": -2.9412,
-        "rank_aum": 1,
+        "rank_aum": 0,
         "rank_followers": -1,
         "estimated_net_flow_usd": -1523.5898
       },
       "30d": {
-        "aum_usd": -49297.1265,
-        "followers": -14.0,
-        "roi_pct": -11.0,
-        "aum_pct": -47.3672,
-        "followers_pct": -29.7872,
-        "rank_aum": -5,
-        "rank_followers": -7,
-        "estimated_net_flow_usd": -37848.955
+        "aum_usd": -48318.1706,
+        "followers": -15.0,
+        "roi_pct": -10.52,
+        "aum_pct": -46.8675,
+        "followers_pct": -31.25,
+        "rank_aum": -4,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": -37472.5418
       }
     },
     "4A8AB04BF304EBD8": {
       "1d": {
-        "aum_usd": 39.1239,
-        "followers": 0.0,
-        "roi_pct": 0.1,
-        "aum_pct": 0.0725,
-        "followers_pct": 0.0,
-        "rank_aum": 2,
+        "aum_usd": -2774.2237,
+        "followers": -2.0,
+        "roi_pct": -2.56,
+        "aum_pct": -5.1388,
+        "followers_pct": -3.5714,
+        "rank_aum": 0,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -14.8225
+        "estimated_net_flow_usd": -1392.1945
       },
       "7d": {
-        "aum_usd": -1168.9631,
-        "followers": -1.0,
-        "roi_pct": 1.07,
-        "aum_pct": -2.1194,
-        "followers_pct": -1.7544,
-        "rank_aum": 1,
+        "aum_usd": -3994.2705,
+        "followers": -3.0,
+        "roi_pct": -1.28,
+        "aum_pct": -7.2353,
+        "followers_pct": -5.2632,
+        "rank_aum": 0,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -1759.116
+        "estimated_net_flow_usd": -3287.6393
       },
       "30d": {
-        "aum_usd": -2496.13,
-        "followers": -7.0,
-        "roi_pct": 4.52,
-        "aum_pct": -4.4194,
-        "followers_pct": -11.1111,
-        "rank_aum": 2,
+        "aum_usd": -7563.3895,
+        "followers": -11.0,
+        "roi_pct": -0.09,
+        "aum_pct": -12.8684,
+        "followers_pct": -16.9231,
+        "rank_aum": 1,
         "rank_followers": -3,
-        "estimated_net_flow_usd": -5049.1005
+        "estimated_net_flow_usd": -7510.4923
       }
     },
     "3171A24BFFB3B4FD": {
       "1d": {
-        "aum_usd": 0.4708,
+        "aum_usd": -7.0971,
         "followers": 0.0,
-        "roi_pct": 0.29,
-        "aum_pct": 0.0009,
+        "roi_pct": -2.64,
+        "aum_pct": -0.0141,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 4,
-        "estimated_net_flow_usd": -145.6321
+        "rank_aum": 0,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": 1322.9551
       },
       "7d": {
-        "aum_usd": 2.1127,
+        "aum_usd": -4.9418,
         "followers": 0.0,
-        "roi_pct": 1.02,
-        "aum_pct": 0.0042,
+        "roi_pct": -2.03,
+        "aum_pct": -0.0098,
+        "followers_pct": 0.0,
+        "rank_aum": 0,
+        "rank_followers": -9,
+        "estimated_net_flow_usd": 1017.744
+      },
+      "30d": {
+        "aum_usd": 11.2695,
+        "followers": 0.0,
+        "roi_pct": 3.41,
+        "aum_pct": 0.0224,
         "followers_pct": 0.0,
         "rank_aum": 1,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": -511.7495
-      },
-      "30d": {
-        "aum_usd": 15.1497,
-        "followers": 0.0,
-        "roi_pct": 4.76,
-        "aum_pct": 0.0301,
-        "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 4,
-        "estimated_net_flow_usd": -2382.2535
-      }
-    },
-    "81BF1BF3D18DA13F": {
-      "1d": {
-        "aum_usd": -10139.0883,
-        "followers": -2.0,
-        "roi_pct": -0.98,
-        "aum_pct": -18.0668,
-        "followers_pct": -0.7968,
-        "rank_aum": -2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -9589.1124
-      },
-      "7d": {
-        "aum_usd": 13243.4305,
-        "followers": 71.0,
-        "roi_pct": 8.09,
-        "aum_pct": 40.4534,
-        "followers_pct": 39.8876,
-        "rank_aum": 4,
-        "rank_followers": 6,
-        "estimated_net_flow_usd": 10594.9689
-      },
-      "30d": {
-        "aum_usd": 45441.325,
-        "followers": 242.0,
-        "roi_pct": 171.22,
-        "aum_pct": 8421.631,
-        "followers_pct": 3457.1429,
-        "rank_aum": 49,
-        "rank_followers": 49,
-        "estimated_net_flow_usd": 44517.4584
+        "rank_followers": 5,
+        "estimated_net_flow_usd": -1706.0882
       }
     },
     "08E31CADCFDDCFB8": {
       "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.01,
-        "aum_pct": 0.0,
-        "followers_pct": 0.0,
+        "aum_usd": -100.0,
+        "followers": -1.0,
+        "roi_pct": -0.28,
+        "aum_pct": -0.2357,
+        "followers_pct": -2.8571,
         "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -4.2429
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 18.8019
       },
       "7d": {
-        "aum_usd": -200.4956,
-        "followers": -1.0,
-        "roi_pct": -0.04,
-        "aum_pct": -0.4703,
-        "followers_pct": -2.7778,
+        "aum_usd": -300.4956,
+        "followers": -2.0,
+        "roi_pct": 0.21,
+        "aum_pct": -0.7049,
+        "followers_pct": -5.5556,
         "rank_aum": 0,
         "rank_followers": 0,
-        "estimated_net_flow_usd": -183.4437
+        "estimated_net_flow_usd": -390.0181
       },
       "30d": {
-        "aum_usd": -100.06,
-        "followers": -1.0,
-        "roi_pct": -8.86,
-        "aum_pct": -0.2353,
-        "followers_pct": -2.7778,
+        "aum_usd": -348.2939,
+        "followers": -3.0,
+        "roi_pct": -12.29,
+        "aum_pct": -0.8161,
+        "followers_pct": -8.1081,
         "rank_aum": 2,
-        "rank_followers": 3,
-        "estimated_net_flow_usd": 3668.0378
+        "rank_followers": 2,
+        "estimated_net_flow_usd": 4896.7775
       }
     },
     "849CAD818B573125": {
       "1d": {
-        "aum_usd": -0.2593,
+        "aum_usd": 2.0976,
         "followers": 0.0,
-        "roi_pct": -0.67,
-        "aum_pct": -0.0006,
+        "roi_pct": 5.59,
+        "aum_pct": 0.0052,
         "followers_pct": 0.0,
         "rank_aum": 1,
         "rank_followers": 1,
-        "estimated_net_flow_usd": 268.1294
+        "estimated_net_flow_usd": -2237.1312
       },
       "7d": {
-        "aum_usd": -1985.1994,
-        "followers": -3.0,
-        "roi_pct": 4.55,
-        "aum_pct": -4.7218,
-        "followers_pct": -3.0303,
+        "aum_usd": -1009.555,
+        "followers": -1.0,
+        "roi_pct": 7.38,
+        "aum_pct": -2.4582,
+        "followers_pct": -1.0309,
         "rank_aum": 0,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -3898.1541
+        "estimated_net_flow_usd": -4040.4776
       },
       "30d": null
     },
@@ -798,499 +775,499 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.0,
+        "roi_pct": 0.96,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 0.0
+        "rank_followers": -4,
+        "estimated_net_flow_usd": -379.3075
       },
       "7d": {
-        "aum_usd": -0.7571,
+        "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.65,
-        "aum_pct": -0.0019,
+        "roi_pct": 1.72,
+        "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": 0,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": -257.5848
+        "rank_followers": -8,
+        "estimated_net_flow_usd": -679.5925
       },
       "30d": {
-        "aum_usd": -5.5556,
+        "aum_usd": -3.7062,
         "followers": 0.0,
-        "roi_pct": -6.28,
-        "aum_pct": -0.0141,
+        "roi_pct": -5.13,
+        "aum_pct": -0.0094,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": 2476.0963
-      }
-    },
-    "37D18BE54F98F099": {
-      "1d": {
-        "aum_usd": 98.1184,
-        "followers": -1.0,
-        "roi_pct": -0.34,
-        "aum_pct": 0.3156,
-        "followers_pct": -4.0,
-        "rank_aum": 2,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": 203.8354
-      },
-      "7d": {
-        "aum_usd": -245.6884,
-        "followers": -1.0,
-        "roi_pct": 0.08,
-        "aum_pct": -0.7815,
-        "followers_pct": -4.0,
         "rank_aum": 1,
-        "rank_followers": -2,
-        "estimated_net_flow_usd": -270.838
-      },
-      "30d": {
-        "aum_usd": -95.1587,
-        "followers": -2.0,
-        "roi_pct": 12.32,
-        "aum_pct": -0.3042,
-        "followers_pct": -7.6923,
-        "rank_aum": 5,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -3949.6566
+        "rank_followers": 2,
+        "estimated_net_flow_usd": 2023.4082
       }
     },
     "14B24FC1CDA23436": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.11,
+        "roi_pct": -0.44,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -34.21
+        "rank_aum": 2,
+        "rank_followers": -3,
+        "estimated_net_flow_usd": 136.84
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.02,
+        "roi_pct": -0.31,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": 2,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": 6.22
+        "rank_followers": -6,
+        "estimated_net_flow_usd": 96.41
       },
       "30d": {
         "aum_usd": -100.0,
         "followers": -1.0,
-        "roi_pct": -2.25,
+        "roi_pct": -2.62,
         "aum_pct": -0.3205,
         "followers_pct": -25.0,
-        "rank_aum": 5,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 602.0
+        "rank_aum": 4,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": 717.44
       }
     },
-    "E1E1885A7FC500D3": {
+    "37D18BE54F98F099": {
       "1d": {
-        "aum_usd": -101.5255,
-        "followers": 0.0,
-        "roi_pct": 0.23,
-        "aum_pct": -0.3436,
-        "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -169.4898
+        "aum_usd": -187.3877,
+        "followers": -4.0,
+        "roi_pct": 5.27,
+        "aum_pct": -0.6008,
+        "followers_pct": -16.6667,
+        "rank_aum": 0,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": -1831.1719
       },
       "7d": {
-        "aum_usd": -630.8731,
-        "followers": -3.0,
-        "roi_pct": 1.87,
-        "aum_pct": -2.0974,
-        "followers_pct": -3.6145,
+        "aum_usd": 133.377,
+        "followers": -4.0,
+        "roi_pct": 6.9,
+        "aum_pct": 0.4321,
+        "followers_pct": -16.6667,
         "rank_aum": 2,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": -1193.3514
+        "rank_followers": -4,
+        "estimated_net_flow_usd": -1996.6934
       },
       "30d": {
-        "aum_usd": -9065.0948,
-        "followers": -55.0,
-        "roi_pct": -23.83,
-        "aum_pct": -23.5376,
-        "followers_pct": -40.7407,
-        "rank_aum": 0,
-        "rank_followers": -7,
-        "estimated_net_flow_usd": 112.6185
+        "aum_usd": -73.9813,
+        "followers": -2.0,
+        "roi_pct": 20.93,
+        "aum_pct": -0.2381,
+        "followers_pct": -9.0909,
+        "rank_aum": 4,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": -6578.595
       }
     },
     "FF48C5939FE6119F": {
       "1d": {
-        "aum_usd": -32.9881,
+        "aum_usd": 608.7041,
         "followers": 0.0,
-        "roi_pct": -0.33,
-        "aum_pct": -0.1142,
+        "roi_pct": 2.06,
+        "aum_pct": 2.1094,
         "followers_pct": 0.0,
-        "rank_aum": 1,
+        "rank_aum": 2,
         "rank_followers": 0,
-        "estimated_net_flow_usd": 62.3481
+        "estimated_net_flow_usd": 14.2547
       },
       "7d": {
-        "aum_usd": -2428.8271,
+        "aum_usd": -1634.7847,
         "followers": -1.0,
-        "roi_pct": -2.96,
-        "aum_pct": -7.7634,
+        "roi_pct": 0.25,
+        "aum_pct": -5.2565,
         "followers_pct": -6.25,
         "rank_aum": -1,
-        "rank_followers": -5,
-        "estimated_net_flow_usd": -1502.7735
+        "rank_followers": -6,
+        "estimated_net_flow_usd": -1712.5353
       },
       "30d": {
-        "aum_usd": -991.0821,
+        "aum_usd": -293.4132,
         "followers": -2.0,
-        "roi_pct": -6.39,
-        "aum_pct": -3.3204,
+        "roi_pct": -14.35,
+        "aum_pct": -0.986,
         "followers_pct": -11.7647,
         "rank_aum": 4,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": 916.1956
+        "rank_followers": -1,
+        "estimated_net_flow_usd": 3976.9869
       }
     },
-    "922541685253702917": {
+    "E1E1885A7FC500D3": {
       "1d": {
-        "aum_usd": 36.9402,
-        "followers": 0.0,
-        "roi_pct": 0.24,
-        "aum_pct": 0.1359,
-        "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -28.3179
+        "aum_usd": -310.9463,
+        "followers": -1.0,
+        "roi_pct": -3.35,
+        "aum_pct": -1.0559,
+        "followers_pct": -1.25,
+        "rank_aum": 0,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 675.5677
       },
-      "7d": null,
-      "30d": null
+      "7d": {
+        "aum_usd": -941.8194,
+        "followers": -4.0,
+        "roi_pct": -1.02,
+        "aum_pct": -3.1311,
+        "followers_pct": -4.8193,
+        "rank_aum": 2,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": -635.0131
+      },
+      "30d": {
+        "aum_usd": -7317.8776,
+        "followers": -48.0,
+        "roi_pct": -31.19,
+        "aum_pct": -20.0737,
+        "followers_pct": -37.7953,
+        "rank_aum": 0,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": 4052.4715
+      }
     },
     "3CE34D3FF6F990FC": {
       "1d": {
-        "aum_usd": 1034.791,
-        "followers": -4.0,
-        "roi_pct": 16.52,
-        "aum_pct": 4.227,
-        "followers_pct": -3.4783,
+        "aum_usd": 447.5327,
+        "followers": 6.0,
+        "roi_pct": 4.81,
+        "aum_pct": 1.754,
+        "followers_pct": 5.4054,
         "rank_aum": 2,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -3009.3716
+        "estimated_net_flow_usd": -779.7481
       },
       "7d": {
-        "aum_usd": -1191.9972,
-        "followers": 1.0,
-        "roi_pct": 0.2,
-        "aum_pct": -4.4632,
-        "followers_pct": 0.9091,
-        "rank_aum": 0,
-        "rank_followers": 3,
-        "estimated_net_flow_usd": -1245.4116
+        "aum_usd": 1092.2352,
+        "followers": 4.0,
+        "roi_pct": 27.24,
+        "aum_pct": 4.3917,
+        "followers_pct": 3.5398,
+        "rank_aum": 2,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": -5682.4867
       },
       "30d": {
-        "aum_usd": 22099.1469,
-        "followers": 90.0,
-        "roi_pct": 75.3,
-        "aum_pct": 646.9216,
-        "followers_pct": 428.5714,
-        "rank_aum": 24,
-        "rank_followers": 28,
-        "estimated_net_flow_usd": 19526.8634
+        "aum_usd": 22152.2158,
+        "followers": 87.0,
+        "roi_pct": 66.56,
+        "aum_pct": 581.345,
+        "followers_pct": 290.0,
+        "rank_aum": 28,
+        "rank_followers": 26,
+        "estimated_net_flow_usd": 19615.9397
       }
     },
     "9F09D843E575FA68": {
       "1d": {
-        "aum_usd": -2432.297,
-        "followers": 0.0,
+        "aum_usd": 819.5325,
+        "followers": 1.0,
         "roi_pct": 0.0,
-        "aum_pct": -9.4994,
-        "followers_pct": 0.0,
-        "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -2432.297
+        "aum_pct": 3.5367,
+        "followers_pct": 2.3256,
+        "rank_aum": 2,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": 819.5325
       },
       "7d": {
-        "aum_usd": -2731.1434,
+        "aum_usd": 564.3321,
         "followers": -1.0,
         "roi_pct": 0.0,
-        "aum_pct": -10.5435,
-        "followers_pct": -2.2727,
-        "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -2731.1434
+        "aum_pct": 2.4088,
+        "followers_pct": -2.2222,
+        "rank_aum": 2,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 564.3321
       },
       "30d": {
-        "aum_usd": -80496.5974,
-        "followers": -75.0,
-        "roi_pct": -127.16,
-        "aum_pct": -77.6478,
-        "followers_pct": -63.5593,
-        "rank_aum": -17,
-        "rank_followers": -13,
-        "estimated_net_flow_usd": 51328.8088
+        "aum_usd": -85421.6134,
+        "followers": -68.0,
+        "roi_pct": -212.82,
+        "aum_pct": -78.0723,
+        "followers_pct": -60.7143,
+        "rank_aum": -16,
+        "rank_followers": -10,
+        "estimated_net_flow_usd": 147432.1429
+      }
+    },
+    "A83A52C0C7F33A43": {
+      "1d": {
+        "aum_usd": 51.6267,
+        "followers": 0.0,
+        "roi_pct": -1.94,
+        "aum_pct": 0.2395,
+        "followers_pct": 0.0,
+        "rank_aum": 3,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 469.7557
+      },
+      "7d": {
+        "aum_usd": 4971.2035,
+        "followers": 15.0,
+        "roi_pct": -10.38,
+        "aum_pct": 29.8868,
+        "followers_pct": 17.0455,
+        "rank_aum": 2,
+        "rank_followers": 4,
+        "estimated_net_flow_usd": 6697.7573
+      },
+      "30d": {
+        "aum_usd": 18599.7631,
+        "followers": 72.0,
+        "roi_pct": 34.99,
+        "aum_pct": 618.9796,
+        "followers_pct": 232.2581,
+        "rank_aum": 29,
+        "rank_followers": 23,
+        "estimated_net_flow_usd": 17548.3461
       }
     },
     "9FFFBE300C50AE8C": {
       "1d": {
-        "aum_usd": 640.2519,
-        "followers": 2.0,
-        "roi_pct": -1.68,
-        "aum_pct": 2.9433,
-        "followers_pct": 3.2787,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 1005.6973
+        "aum_usd": -3130.3691,
+        "followers": -5.0,
+        "roi_pct": -3.68,
+        "aum_pct": -13.9793,
+        "followers_pct": -7.9365,
+        "rank_aum": 1,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -2306.3084
       },
       "7d": {
-        "aum_usd": 3456.0178,
-        "followers": -7.0,
-        "roi_pct": -6.73,
-        "aum_pct": 18.2501,
-        "followers_pct": -10.0,
-        "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 4730.4735
+        "aum_usd": -11549.3227,
+        "followers": -12.0,
+        "roi_pct": -7.94,
+        "aum_pct": -37.4833,
+        "followers_pct": -17.1429,
+        "rank_aum": -3,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -9102.8573
       },
       "30d": null
     },
-    "A83A52C0C7F33A43": {
-      "1d": {
-        "aum_usd": -212.3257,
-        "followers": -4.0,
-        "roi_pct": -11.64,
-        "aum_pct": -0.9755,
-        "followers_pct": -3.7383,
-        "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 2321.1633
-      },
-      "7d": {
-        "aum_usd": 4520.3302,
-        "followers": 15.0,
-        "roi_pct": -8.76,
-        "aum_pct": 26.5391,
-        "followers_pct": 17.0455,
-        "rank_aum": 0,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": 6012.3959
-      },
-      "30d": {
-        "aum_usd": 18372.8392,
-        "followers": 73.0,
-        "roi_pct": 20.98,
-        "aum_pct": 577.7251,
-        "followers_pct": 243.3333,
-        "rank_aum": 23,
-        "rank_followers": 22,
-        "estimated_net_flow_usd": 17705.6323
-      }
-    },
     "70923A619CCB8F2F": {
       "1d": {
-        "aum_usd": -8.1289,
+        "aum_usd": 74.7928,
         "followers": 0.0,
         "roi_pct": 0.0,
-        "aum_pct": -0.0561,
+        "aum_pct": 0.5169,
         "followers_pct": 0.0,
-        "rank_aum": 1,
+        "rank_aum": 2,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -8.1289
+        "estimated_net_flow_usd": 74.7928
       },
       "7d": {
-        "aum_usd": 20.9761,
+        "aum_usd": 84.7334,
         "followers": 0.0,
         "roi_pct": 0.0,
-        "aum_pct": 0.1452,
+        "aum_pct": 0.5859,
         "followers_pct": 0.0,
-        "rank_aum": 0,
+        "rank_aum": 1,
         "rank_followers": 1,
-        "estimated_net_flow_usd": 20.9761
+        "estimated_net_flow_usd": 84.7334
       },
       "30d": {
-        "aum_usd": -553.2584,
+        "aum_usd": -516.321,
         "followers": -1.0,
         "roi_pct": 0.0,
-        "aum_pct": -3.6825,
+        "aum_pct": -3.428,
         "followers_pct": -1.0526,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -553.2584
+        "rank_aum": 4,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": -516.321
       }
     },
     "C2B269D649346A25": {
       "1d": {
-        "aum_usd": -766.5816,
-        "followers": 0.0,
-        "roi_pct": -1.55,
-        "aum_pct": -5.6726,
-        "followers_pct": 0.0,
-        "rank_aum": 1,
+        "aum_usd": 922.8896,
+        "followers": 4.0,
+        "roi_pct": -5.01,
+        "aum_pct": 7.2399,
+        "followers_pct": 5.0,
+        "rank_aum": 2,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -557.1171
+        "estimated_net_flow_usd": 1561.527
       },
       "7d": null,
       "30d": {
-        "aum_usd": 8859.2433,
-        "followers": 46.0,
-        "roi_pct": 23.8,
-        "aum_pct": 227.8606,
-        "followers_pct": 135.2941,
-        "rank_aum": 17,
-        "rank_followers": 16,
-        "estimated_net_flow_usd": 7933.8968
+        "aum_usd": 9689.5829,
+        "followers": 50.0,
+        "roi_pct": 20.91,
+        "aum_pct": 243.4226,
+        "followers_pct": 147.0588,
+        "rank_aum": 21,
+        "rank_followers": 18,
+        "estimated_net_flow_usd": 8857.2477
       }
     },
     "732E9FB606D9ADBE": {
       "1d": {
-        "aum_usd": -54.9774,
-        "followers": -1.0,
-        "roi_pct": -2.62,
-        "aum_pct": -0.5123,
-        "followers_pct": -9.0909,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 226.1615
+        "aum_usd": -35.6764,
+        "followers": 0.0,
+        "roi_pct": -13.13,
+        "aum_pct": -0.3342,
+        "followers_pct": 0.0,
+        "rank_aum": 2,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": 1366.0185
       },
       "7d": {
-        "aum_usd": -395.5118,
-        "followers": -3.0,
-        "roi_pct": -17.49,
-        "aum_pct": -3.5725,
-        "followers_pct": -23.0769,
-        "rank_aum": -1,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": 1540.8105
+        "aum_usd": -339.6152,
+        "followers": -4.0,
+        "roi_pct": -12.78,
+        "aum_pct": -3.0932,
+        "followers_pct": -28.5714,
+        "rank_aum": 0,
+        "rank_followers": -7,
+        "estimated_net_flow_usd": 1063.5588
       },
+      "30d": null
+    },
+    "18159C7ACC570261": {
+      "1d": {
+        "aum_usd": 10000.0,
+        "followers": 0.0,
+        "roi_pct": -4.72,
+        "aum_pct": null,
+        "followers_pct": 0.0,
+        "rank_aum": 73,
+        "rank_followers": -12,
+        "estimated_net_flow_usd": null
+      },
+      "7d": null,
       "30d": null
     },
     "C9B1558F671ED132": {
       "1d": {
-        "aum_usd": -27.4203,
+        "aum_usd": 50.3703,
         "followers": 0.0,
-        "roi_pct": -0.26,
-        "aum_pct": -0.2863,
+        "roi_pct": 1.1,
+        "aum_pct": 0.5274,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -2.515
-      },
-      "7d": {
-        "aum_usd": -95.1711,
-        "followers": 0.0,
-        "roi_pct": -4.02,
-        "aum_pct": -0.9866,
-        "followers_pct": 0.0,
-        "rank_aum": 0,
-        "rank_followers": 3,
-        "estimated_net_flow_usd": 292.6275
-      },
-      "30d": {
-        "aum_usd": -762.1906,
-        "followers": -2.0,
-        "roi_pct": -17.7,
-        "aum_pct": -7.39,
-        "followers_pct": -2.2222,
         "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 1063.3433
-      }
-    },
-    "B31CCBB35ADBF9C0": {
-      "1d": {
-        "aum_usd": -0.0001,
-        "followers": 0.0,
-        "roi_pct": 0.38,
-        "aum_pct": -0.0,
-        "followers_pct": 0.0,
-        "rank_aum": 2,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -34.961
+        "estimated_net_flow_usd": -54.6969
       },
       "7d": {
-        "aum_usd": -0.0003,
+        "aum_usd": -60.2365,
         "followers": 0.0,
-        "roi_pct": 0.31,
-        "aum_pct": -0.0,
+        "roi_pct": -2.34,
+        "aum_pct": -0.6234,
         "followers_pct": 0.0,
         "rank_aum": 0,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": -28.5211
+        "rank_followers": 2,
+        "estimated_net_flow_usd": 165.8582
       },
       "30d": {
-        "aum_usd": -0.0012,
-        "followers": 0.0,
-        "roi_pct": -13.62,
-        "aum_pct": -0.0,
-        "followers_pct": 0.0,
-        "rank_aum": 3,
+        "aum_usd": -980.2061,
+        "followers": -3.0,
+        "roi_pct": -19.36,
+        "aum_pct": -9.2628,
+        "followers_pct": -3.2967,
+        "rank_aum": 2,
         "rank_followers": 1,
-        "estimated_net_flow_usd": 1253.0727
+        "estimated_net_flow_usd": 1068.4956
       }
     },
     "35E22983F436F55B": {
       "1d": {
-        "aum_usd": -10.5761,
+        "aum_usd": 306.1461,
         "followers": 0.0,
-        "roi_pct": -0.13,
-        "aum_pct": -0.1185,
+        "roi_pct": 3.97,
+        "aum_pct": 3.4339,
         "followers_pct": 0.0,
         "rank_aum": 2,
         "rank_followers": 1,
-        "estimated_net_flow_usd": 1.0275
+        "estimated_net_flow_usd": -47.7912
       },
       "7d": {
-        "aum_usd": 40.3228,
+        "aum_usd": 367.0496,
         "followers": -1.0,
-        "roi_pct": 2.62,
-        "aum_pct": 0.4543,
+        "roi_pct": 5.25,
+        "aum_pct": 4.1454,
         "followers_pct": -1.7241,
-        "rank_aum": 0,
+        "rank_aum": 1,
         "rank_followers": 1,
-        "estimated_net_flow_usd": -192.2015
+        "estimated_net_flow_usd": -97.8061
       },
       "30d": {
-        "aum_usd": -622.3535,
+        "aum_usd": -566.7395,
         "followers": -6.0,
-        "roi_pct": -9.76,
-        "aum_pct": -6.5252,
+        "roi_pct": -12.19,
+        "aum_pct": -5.79,
         "followers_pct": -9.5238,
-        "rank_aum": 1,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": 308.5212
+        "rank_aum": 4,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": 626.4399
+      }
+    },
+    "B31CCBB35ADBF9C0": {
+      "1d": {
+        "aum_usd": 0.0002,
+        "followers": 0.0,
+        "roi_pct": 0.33,
+        "aum_pct": 0.0,
+        "followers_pct": 0.0,
+        "rank_aum": 0,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": -30.3606
+      },
+      "7d": {
+        "aum_usd": -0.0001,
+        "followers": 0.0,
+        "roi_pct": 1.16,
+        "aum_pct": -0.0,
+        "followers_pct": 0.0,
+        "rank_aum": -1,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": -106.723
+      },
+      "30d": {
+        "aum_usd": -0.0012,
+        "followers": 0.0,
+        "roi_pct": -15.12,
+        "aum_pct": -0.0,
+        "followers_pct": 0.0,
+        "rank_aum": 4,
+        "rank_followers": 4,
+        "estimated_net_flow_usd": 1391.0765
       }
     },
     "285A1F51A357C8EC": {
       "1d": {
-        "aum_usd": 0.8828,
+        "aum_usd": 3.751,
         "followers": 0.0,
-        "roi_pct": 0.79,
-        "aum_pct": 0.0103,
+        "roi_pct": 1.64,
+        "aum_pct": 0.0438,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -66.7084
+        "rank_aum": 1,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": -136.5793
       },
       "7d": {
-        "aum_usd": 1.9178,
+        "aum_usd": 4.9688,
         "followers": 0.0,
-        "roi_pct": 2.66,
-        "aum_pct": 0.0224,
+        "roi_pct": 1.98,
+        "aum_pct": 0.0581,
         "followers_pct": 0.0,
         "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -225.6401
+        "rank_followers": 2,
+        "estimated_net_flow_usd": -164.4302
       },
       "30d": {
-        "aum_usd": -12.5008,
+        "aum_usd": -13.8551,
         "followers": 0.0,
-        "roi_pct": -20.08,
-        "aum_pct": -0.1459,
+        "roi_pct": -22.26,
+        "aum_pct": -0.1616,
         "followers_pct": 0.0,
-        "rank_aum": 3,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 1708.1997
+        "rank_aum": 5,
+        "rank_followers": 3,
+        "estimated_net_flow_usd": 1894.791
       }
     },
     "0A97BA09396C4DC8": {
@@ -1300,8 +1277,8 @@
         "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
+        "rank_aum": 1,
+        "rank_followers": 0,
         "estimated_net_flow_usd": 0.0
       },
       "7d": {
@@ -1311,7 +1288,7 @@
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": 0,
-        "rank_followers": 2,
+        "rank_followers": 1,
         "estimated_net_flow_usd": 0.0
       },
       "30d": {
@@ -1320,73 +1297,96 @@
         "roi_pct": 0.0,
         "aum_pct": -10.1584,
         "followers_pct": -4.3478,
-        "rank_aum": 1,
-        "rank_followers": 1,
+        "rank_aum": 3,
+        "rank_followers": 2,
         "estimated_net_flow_usd": -900.0
       }
     },
     "74F7C7A53CD18275": {
       "1d": {
-        "aum_usd": -1.7681,
+        "aum_usd": 4.3634,
         "followers": 0.0,
-        "roi_pct": -0.42,
-        "aum_pct": -0.0223,
+        "roi_pct": 0.69,
+        "aum_pct": 0.0551,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 31.5032
+        "rank_aum": 1,
+        "rank_followers": -3,
+        "estimated_net_flow_usd": -50.2843
       },
       "7d": {
-        "aum_usd": -5.2966,
+        "aum_usd": -0.8322,
         "followers": 0.0,
-        "roi_pct": -0.06,
-        "aum_pct": -0.0668,
+        "roi_pct": 0.8,
+        "aum_pct": -0.0105,
         "followers_pct": 0.0,
         "rank_aum": 0,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": -0.5414
+        "rank_followers": -6,
+        "estimated_net_flow_usd": -64.2334
       },
       "30d": {
-        "aum_usd": -12574.6667,
+        "aum_usd": -12520.6082,
         "followers": -1.0,
-        "roi_pct": -2.33,
-        "aum_pct": -61.3559,
+        "roi_pct": -1.2,
+        "aum_pct": -61.2406,
         "followers_pct": -25.0,
-        "rank_aum": -8,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": -12097.1419
+        "rank_aum": -6,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": -12275.269
+      }
+    },
+    "0E59266AC1409761": {
+      "1d": {
+        "aum_usd": 1707.7526,
+        "followers": 5.0,
+        "roi_pct": 15.18,
+        "aum_pct": 29.776,
+        "followers_pct": 14.2857,
+        "rank_aum": 5,
+        "rank_followers": 3,
+        "estimated_net_flow_usd": 837.1291
+      },
+      "7d": null,
+      "30d": {
+        "aum_usd": 5528.4585,
+        "followers": 25.0,
+        "roi_pct": -49.22,
+        "aum_pct": 288.7487,
+        "followers_pct": 166.6667,
+        "rank_aum": 21,
+        "rank_followers": 25,
+        "estimated_net_flow_usd": 6470.8377
       }
     },
     "B15E19173830B674": {
       "1d": {
-        "aum_usd": 121.0735,
+        "aum_usd": -125.6123,
         "followers": 0.0,
-        "roi_pct": 4.62,
-        "aum_pct": 1.6392,
+        "roi_pct": -2.27,
+        "aum_pct": -1.6733,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": -220.157
+        "rank_aum": 0,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": 44.7969
       },
       "7d": {
-        "aum_usd": 364.7516,
+        "aum_usd": 153.6824,
         "followers": 2.0,
-        "roi_pct": -15.9,
-        "aum_pct": 5.1069,
+        "roi_pct": 0.72,
+        "aum_pct": 2.1263,
         "followers_pct": 9.5238,
-        "rank_aum": 2,
-        "rank_followers": -2,
-        "estimated_net_flow_usd": 1500.3714
+        "rank_aum": 0,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 101.6428
       },
       "30d": {
-        "aum_usd": 249.8471,
+        "aum_usd": 124.2348,
         "followers": 2.0,
-        "roi_pct": -9.69,
-        "aum_pct": 3.4428,
+        "roi_pct": -11.96,
+        "aum_pct": 1.7119,
         "followers_pct": 9.5238,
-        "rank_aum": 4,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": 953.0666
+        "rank_aum": 5,
+        "rank_followers": 6,
+        "estimated_net_flow_usd": 992.192
       }
     },
     "5C5AE0DBE8132751": {
@@ -1396,8 +1396,8 @@
         "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 0,
+        "rank_aum": 0,
+        "rank_followers": -1,
         "estimated_net_flow_usd": 0.0
       },
       "7d": {
@@ -1406,8 +1406,8 @@
         "roi_pct": 0.0,
         "aum_pct": -3.339,
         "followers_pct": -10.0,
-        "rank_aum": -1,
-        "rank_followers": -5,
+        "rank_aum": -2,
+        "rank_followers": -7,
         "estimated_net_flow_usd": -250.0
       },
       "30d": {
@@ -1416,283 +1416,260 @@
         "roi_pct": 0.0,
         "aum_pct": -3.339,
         "followers_pct": -10.0,
-        "rank_aum": 2,
-        "rank_followers": -3,
+        "rank_aum": 3,
+        "rank_followers": -1,
         "estimated_net_flow_usd": -250.0
       }
     },
     "0DAEA9C4B40EFEBC": {
       "1d": {
-        "aum_usd": 2.2324,
+        "aum_usd": -23.7726,
         "followers": 0.0,
-        "roi_pct": 0.22,
-        "aum_pct": 0.0325,
+        "roi_pct": -3.77,
+        "aum_pct": -0.3463,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -12.8652
+        "rank_aum": 0,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": 235.0301
       },
       "7d": {
-        "aum_usd": -292.9166,
+        "aum_usd": -312.8508,
         "followers": -1.0,
-        "roi_pct": -1.33,
-        "aum_pct": -4.0923,
+        "roi_pct": -4.08,
+        "aum_pct": -4.3732,
         "followers_pct": -2.5,
         "rank_aum": -1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -197.7191
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -20.9729
       },
       "30d": {
-        "aum_usd": 224.6423,
+        "aum_usd": 202.7162,
         "followers": 0.0,
-        "roi_pct": 2.0,
-        "aum_pct": 3.3831,
+        "roi_pct": -1.82,
+        "aum_pct": 3.0537,
         "followers_pct": 0.0,
-        "rank_aum": 3,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": 91.8393
-      }
-    },
-    "757CC8A7D7FAC010": {
-      "1d": {
-        "aum_usd": 1010.7443,
-        "followers": 2.0,
-        "roi_pct": 0.33,
-        "aum_pct": 21.3212,
-        "followers_pct": 9.0909,
-        "rank_aum": 6,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": 995.1005
-      },
-      "7d": {
-        "aum_usd": 2260.6589,
-        "followers": 5.0,
-        "roi_pct": -4.05,
-        "aum_pct": 64.7634,
-        "followers_pct": 26.3158,
         "rank_aum": 4,
-        "rank_followers": 4,
-        "estimated_net_flow_usd": 2402.03
-      },
-      "30d": {
-        "aum_usd": 5344.138,
-        "followers": 20.0,
-        "roi_pct": 53.51,
-        "aum_pct": 1312.5205,
-        "followers_pct": 500.0,
-        "rank_aum": 28,
-        "rank_followers": 27,
-        "estimated_net_flow_usd": 5126.2634
-      }
-    },
-    "0E59266AC1409761": {
-      "1d": {
-        "aum_usd": 186.1427,
-        "followers": 1.0,
-        "roi_pct": -1.16,
-        "aum_pct": 3.3544,
-        "followers_pct": 2.9412,
-        "rank_aum": 1,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": 250.5133
-      },
-      "7d": null,
-      "30d": {
-        "aum_usd": 3752.1967,
-        "followers": 19.0,
-        "roi_pct": -78.45,
-        "aum_pct": 189.2052,
-        "followers_pct": 118.75,
-        "rank_aum": 13,
-        "rank_followers": 18,
-        "estimated_net_flow_usd": 5307.9666
+        "rank_followers": 3,
+        "estimated_net_flow_usd": 323.5333
       }
     },
     "2ABB569F589FE7A7": {
       "1d": {
-        "aum_usd": -0.0,
+        "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.21,
-        "aum_pct": -0.0,
+        "roi_pct": 3.01,
+        "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 11.6202
+        "rank_aum": 2,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": -166.5565
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 2.62,
+        "roi_pct": 4.69,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -2,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": -144.9761
+        "rank_aum": -1,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": -259.5183
       },
       "30d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -14.7,
-        "aum_pct": 0.0,
-        "followers_pct": 0.0,
-        "rank_aum": 2,
+        "aum_usd": -150.8417,
+        "followers": -1.0,
+        "roi_pct": -12.13,
+        "aum_pct": -2.6537,
+        "followers_pct": -9.0909,
+        "rank_aum": 4,
         "rank_followers": -1,
-        "estimated_net_flow_usd": 813.4157
+        "estimated_net_flow_usd": 538.6617
+      }
+    },
+    "B1CED679464945F4": {
+      "1d": {
+        "aum_usd": 473.634,
+        "followers": 1.0,
+        "roi_pct": 5.69,
+        "aum_pct": 10.2153,
+        "followers_pct": 5.2632,
+        "rank_aum": 4,
+        "rank_followers": 4,
+        "estimated_net_flow_usd": 209.8157
+      },
+      "7d": {
+        "aum_usd": 2082.7969,
+        "followers": 6.0,
+        "roi_pct": 6.66,
+        "aum_pct": 68.799,
+        "followers_pct": 42.8571,
+        "rank_aum": 4,
+        "rank_followers": 4,
+        "estimated_net_flow_usd": 1881.1745
+      },
+      "30d": {
+        "aum_usd": -102.9416,
+        "followers": 5.0,
+        "roi_pct": 15.63,
+        "aum_pct": -1.9747,
+        "followers_pct": 33.3333,
+        "rank_aum": 6,
+        "rank_followers": 10,
+        "estimated_net_flow_usd": -917.7494
       }
     },
     "FE701D3CB0AC0E8F": {
       "1d": {
-        "aum_usd": -52.5029,
-        "followers": -1.0,
-        "roi_pct": 0.5,
-        "aum_pct": -1.0457,
-        "followers_pct": -3.0303,
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 13.93,
+        "aum_pct": 0.0,
+        "followers_pct": 0.0,
         "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -77.6074
+        "rank_followers": 1,
+        "estimated_net_flow_usd": -692.0981
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -23.7,
+        "roi_pct": -15.38,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": -2,
         "rank_followers": 0,
-        "estimated_net_flow_usd": 1177.5108
+        "estimated_net_flow_usd": 764.1399
       },
       "30d": {
-        "aum_usd": -472.847,
-        "followers": -4.0,
-        "roi_pct": -150.97,
-        "aum_pct": -8.69,
-        "followers_pct": -11.1111,
-        "rank_aum": 2,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": 7741.8036
+        "aum_usd": -443.5429,
+        "followers": -5.0,
+        "roi_pct": -132.35,
+        "aum_pct": -8.1956,
+        "followers_pct": -13.5135,
+        "rank_aum": 3,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": 6719.1636
       }
     },
     "B7DF7A52C9C227F6": {
       "1d": {
-        "aum_usd": -5.8452,
+        "aum_usd": 3.9466,
         "followers": 0.0,
-        "roi_pct": -0.69,
-        "aum_pct": -0.1178,
+        "roi_pct": -0.68,
+        "aum_pct": 0.0796,
         "followers_pct": 0.0,
         "rank_aum": 1,
         "rank_followers": 1,
-        "estimated_net_flow_usd": 28.3863
+        "estimated_net_flow_usd": 37.6422
       },
       "7d": {
-        "aum_usd": -11.8203,
+        "aum_usd": -7.832,
         "followers": 0.0,
-        "roi_pct": -1.03,
-        "aum_pct": -0.238,
+        "roi_pct": -2.26,
+        "aum_pct": -0.1577,
         "followers_pct": 0.0,
         "rank_aum": -2,
         "rank_followers": 0,
-        "estimated_net_flow_usd": 39.3404
+        "estimated_net_flow_usd": 104.4226
       },
       "30d": null
     },
-    "B1CED679464945F4": {
+    "757CC8A7D7FAC010": {
       "1d": {
-        "aum_usd": 1090.8341,
-        "followers": 2.0,
-        "roi_pct": 0.0,
-        "aum_pct": 30.7651,
-        "followers_pct": 11.7647,
-        "rank_aum": 3,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": 1090.8341
+        "aum_usd": -997.1373,
+        "followers": -1.0,
+        "roi_pct": 0.49,
+        "aum_pct": -17.3376,
+        "followers_pct": -4.1667,
+        "rank_aum": -4,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": -1025.3187
       },
       "7d": {
-        "aum_usd": 1594.1974,
-        "followers": 4.0,
-        "roi_pct": -0.07,
-        "aum_pct": 52.4006,
-        "followers_pct": 26.6667,
-        "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 1596.327
+        "aum_usd": 983.1965,
+        "followers": 2.0,
+        "roi_pct": 0.58,
+        "aum_pct": 26.0728,
+        "followers_pct": 9.5238,
+        "rank_aum": -1,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": 961.3249
       },
       "30d": {
-        "aum_usd": -1599.6251,
-        "followers": 3.0,
-        "roi_pct": 6.96,
-        "aum_pct": -25.6508,
-        "followers_pct": 18.75,
-        "rank_aum": -2,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": -2033.6612
+        "aum_usd": 4530.9762,
+        "followers": 20.0,
+        "roi_pct": 60.15,
+        "aum_pct": 2030.0923,
+        "followers_pct": 666.6667,
+        "rank_aum": 36,
+        "rank_followers": 39,
+        "estimated_net_flow_usd": 4396.727
       }
-    },
-    "1BAC4D89506DE6D9": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 4.6,
-        "aum_pct": 0.0,
-        "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -203.47
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 4.16,
-        "aum_pct": 0.0,
-        "followers_pct": 0.0,
-        "rank_aum": -3,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -184.0076
-      },
-      "30d": null
     },
     "35CC8AC2468D11BB": {
       "1d": {
-        "aum_usd": 3590.2465,
-        "followers": 7.0,
-        "roi_pct": 21.16,
-        "aum_pct": 2761.5887,
-        "followers_pct": 350.0,
-        "rank_aum": 30,
-        "rank_followers": 21,
-        "estimated_net_flow_usd": 3562.7371
+        "aum_usd": 794.516,
+        "followers": 1.0,
+        "roi_pct": 2.59,
+        "aum_pct": 21.3565,
+        "followers_pct": 11.1111,
+        "rank_aum": 2,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": 698.1614
       },
       "7d": null,
       "30d": null
     },
-    "91CCB52B97C20FA2": {
+    "1BAC4D89506DE6D9": {
       "1d": {
-        "aum_usd": 184.3661,
-        "followers": 3.0,
-        "roi_pct": -2.01,
-        "aum_pct": 5.8186,
-        "followers_pct": 21.4286,
-        "rank_aum": 1,
-        "rank_followers": 3,
-        "estimated_net_flow_usd": 248.0542
+        "aum_usd": -165.0,
+        "followers": -1.0,
+        "roi_pct": 7.36,
+        "aum_pct": -3.7303,
+        "followers_pct": -3.3333,
+        "rank_aum": 0,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": -490.5519
       },
       "7d": {
-        "aum_usd": 3088.1508,
-        "followers": 12.0,
-        "roi_pct": 3.55,
-        "aum_pct": 1166.3258,
-        "followers_pct": 240.0,
+        "aum_usd": -165.0,
+        "followers": -1.0,
+        "roi_pct": 4.83,
+        "aum_pct": -3.7303,
+        "followers_pct": -3.3333,
+        "rank_aum": -4,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -378.6435
+      },
+      "30d": null
+    },
+    "91CCB52B97C20FA2": {
+      "1d": {
+        "aum_usd": 430.3084,
+        "followers": -1.0,
+        "roi_pct": 1.88,
+        "aum_pct": 12.8338,
+        "followers_pct": -5.8824,
+        "rank_aum": 1,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": 367.2734
+      },
+      "7d": {
+        "aum_usd": 3360.7272,
+        "followers": 10.0,
+        "roi_pct": 5.54,
+        "aum_pct": 795.4234,
+        "followers_pct": 166.6667,
         "rank_aum": 17,
-        "rank_followers": 11,
-        "estimated_net_flow_usd": 3078.7513
+        "rank_followers": 10,
+        "estimated_net_flow_usd": 3337.3203
       },
       "30d": {
-        "aum_usd": 3352.9268,
-        "followers": 17.0,
-        "roi_pct": 49.62,
+        "aum_usd": 3783.2352,
+        "followers": 16.0,
+        "roi_pct": 51.84,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 89,
-        "rank_followers": 104,
+        "rank_aum": 100,
+        "rank_followers": 114,
         "estimated_net_flow_usd": null
       }
     },
@@ -1704,7 +1681,7 @@
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": 1,
-        "rank_followers": 0,
+        "rank_followers": 1,
         "estimated_net_flow_usd": 0.0
       },
       "7d": {
@@ -1718,344 +1695,308 @@
         "estimated_net_flow_usd": -37.6632
       },
       "30d": {
-        "aum_usd": -98.2537,
+        "aum_usd": 201.7463,
         "followers": 0.0,
-        "roi_pct": -16.75,
-        "aum_pct": -3.0355,
+        "roi_pct": -17.16,
+        "aum_pct": 6.8695,
         "followers_pct": 0.0,
-        "rank_aum": 0,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": 443.9199
+        "rank_aum": 6,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 705.711
       }
     },
     "EDC2CA66E137873B": {
       "1d": {
-        "aum_usd": 42.6203,
+        "aum_usd": 162.7565,
         "followers": 0.0,
-        "roi_pct": -0.28,
-        "aum_pct": 1.6257,
+        "roi_pct": 21.97,
+        "aum_pct": 6.1087,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 49.9612
+        "rank_aum": 1,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": -422.6033
       },
       "7d": {
-        "aum_usd": 160.8077,
+        "aum_usd": 320.4946,
         "followers": 0.0,
-        "roi_pct": 0.04,
-        "aum_pct": 6.4232,
+        "roi_pct": 21.57,
+        "aum_pct": 12.7859,
         "followers_pct": 0.0,
-        "rank_aum": -3,
-        "rank_followers": -5,
-        "estimated_net_flow_usd": 159.8063
+        "rank_aum": -2,
+        "rank_followers": -8,
+        "estimated_net_flow_usd": -220.1837
       },
       "30d": {
-        "aum_usd": 2664.3597,
+        "aum_usd": 2827.1162,
         "followers": 1.0,
-        "roi_pct": 0.59,
+        "roi_pct": 18.76,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 42,
+        "rank_aum": 46,
         "rank_followers": 18,
         "estimated_net_flow_usd": null
       }
+    },
+    "818313090499674879": {
+      "1d": null,
+      "7d": null,
+      "30d": null
     },
     "F493744FAA6FDEBA": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.0,
+        "roi_pct": 0.86,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 0.0
+        "rank_aum": 0,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -20.6563
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.94,
+        "roi_pct": 0.96,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": -3,
         "rank_followers": -3,
-        "estimated_net_flow_usd": -22.5779
-      },
-      "30d": null
-    },
-    "965AC08BD57AB02B": {
-      "1d": {
-        "aum_usd": 80.0773,
-        "followers": 0.0,
-        "roi_pct": 5.65,
-        "aum_pct": 3.4502,
-        "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": -51.0556
-      },
-      "7d": {
-        "aum_usd": 948.9711,
-        "followers": 2.0,
-        "roi_pct": -3.55,
-        "aum_pct": 65.3542,
-        "followers_pct": 50.0,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 1000.5186
+        "estimated_net_flow_usd": -23.0582
       },
       "30d": null
     },
     "BA1A719B8225DD83": {
       "1d": {
-        "aum_usd": -5.4178,
+        "aum_usd": -38.6292,
         "followers": 0.0,
         "roi_pct": 0.0,
-        "aum_pct": -0.2522,
+        "aum_pct": -1.8028,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -5.4178
+        "rank_aum": 1,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -38.6292
       },
       "7d": {
-        "aum_usd": -4.8837,
+        "aum_usd": -43.4533,
         "followers": 0.0,
         "roi_pct": 0.0,
-        "aum_pct": -0.2274,
+        "aum_pct": -2.0233,
         "followers_pct": 0.0,
-        "rank_aum": -4,
+        "rank_aum": -2,
         "rank_followers": -3,
-        "estimated_net_flow_usd": -4.8837
+        "estimated_net_flow_usd": -43.4533
       },
       "30d": {
-        "aum_usd": 94.0824,
+        "aum_usd": 45.3828,
         "followers": 0.0,
         "roi_pct": 0.0,
-        "aum_pct": 4.5923,
+        "aum_pct": 2.2044,
         "followers_pct": 0.0,
-        "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 94.0824
+        "rank_aum": 4,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 45.3828
       }
+    },
+    "965AC08BD57AB02B": {
+      "1d": {
+        "aum_usd": -316.8883,
+        "followers": 0.0,
+        "roi_pct": -14.48,
+        "aum_pct": -13.1981,
+        "followers_pct": 0.0,
+        "rank_aum": -1,
+        "rank_followers": -3,
+        "estimated_net_flow_usd": 30.7786
+      },
+      "7d": {
+        "aum_usd": -239.8775,
+        "followers": 1.0,
+        "roi_pct": -10.6,
+        "aum_pct": -10.3217,
+        "followers_pct": 20.0,
+        "rank_aum": -4,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": 6.4669
+      },
+      "30d": null
     },
     "EF1CC6F40E834D1A": {
       "1d": {
-        "aum_usd": 0.5968,
+        "aum_usd": 2.4103,
         "followers": 0.0,
-        "roi_pct": -0.58,
-        "aum_pct": 0.0318,
+        "roi_pct": 1.42,
+        "aum_pct": 0.1285,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 11.4731
+        "rank_aum": 0,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -24.2264
       },
       "7d": {
-        "aum_usd": -97.1139,
+        "aum_usd": -44.5777,
         "followers": -1.0,
-        "roi_pct": -1.03,
-        "aum_pct": -4.9223,
+        "roi_pct": -0.41,
+        "aum_pct": -2.3184,
         "followers_pct": -4.7619,
-        "rank_aum": -4,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": -76.7927
-      },
-      "30d": {
-        "aum_usd": -766.1482,
-        "followers": -9.0,
-        "roi_pct": -5.34,
-        "aum_pct": -28.9991,
-        "followers_pct": -31.0345,
-        "rank_aum": -2,
+        "rank_aum": -3,
         "rank_followers": -4,
-        "estimated_net_flow_usd": -625.0669
-      }
-    },
-    "F1344E1B7AE2D41F": {
-      "1d": {
-        "aum_usd": 381.2171,
-        "followers": 2.0,
-        "roi_pct": 2.26,
-        "aum_pct": 27.6922,
-        "followers_pct": 20.0,
-        "rank_aum": 5,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": 350.1054
-      },
-      "7d": {
-        "aum_usd": 717.055,
-        "followers": 6.0,
-        "roi_pct": 5.19,
-        "aum_pct": 68.8956,
-        "followers_pct": 100.0,
-        "rank_aum": 1,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": 663.0382
+        "estimated_net_flow_usd": -36.6942
       },
       "30d": {
-        "aum_usd": 765.1815,
-        "followers": 7.0,
-        "roi_pct": 6.41,
-        "aum_pct": 77.084,
-        "followers_pct": 140.0,
-        "rank_aum": 4,
-        "rank_followers": 9,
-        "estimated_net_flow_usd": 701.552
+        "aum_usd": -1330.6867,
+        "followers": -10.0,
+        "roi_pct": -6.01,
+        "aum_pct": -41.4684,
+        "followers_pct": -33.3333,
+        "rank_aum": -3,
+        "rank_followers": -3,
+        "estimated_net_flow_usd": -1137.8306
       }
     },
     "A69AC87ADD4E76F3": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.08,
+        "roi_pct": -0.12,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 1.3274
+        "rank_followers": -1,
+        "estimated_net_flow_usd": 1.9911
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.06,
+        "roi_pct": -0.27,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -5,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": -0.9955
+        "rank_aum": -3,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": 4.4799
       },
       "30d": null
     },
-    "E10320E5CA23435C": {
+    "F1344E1B7AE2D41F": {
       "1d": {
-        "aum_usd": 592.2121,
-        "followers": 1.0,
-        "roi_pct": 1.04,
-        "aum_pct": 63.6297,
-        "followers_pct": 25.0,
-        "rank_aum": 8,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": 582.5327
+        "aum_usd": -99.0221,
+        "followers": 0.0,
+        "roi_pct": -2.49,
+        "aum_pct": -5.6332,
+        "followers_pct": 0.0,
+        "rank_aum": -1,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -55.2519
       },
       "7d": {
-        "aum_usd": 890.0315,
-        "followers": 2.0,
-        "roi_pct": 10.7,
-        "aum_pct": 140.6282,
-        "followers_pct": 66.6667,
-        "rank_aum": 5,
+        "aum_usd": 387.6522,
+        "followers": 5.0,
+        "roi_pct": 4.14,
+        "aum_pct": 30.4958,
+        "followers_pct": 71.4286,
+        "rank_aum": -2,
         "rank_followers": 1,
-        "estimated_net_flow_usd": 822.3115
+        "estimated_net_flow_usd": 335.0259
       },
-      "30d": null
+      "30d": {
+        "aum_usd": 564.0047,
+        "followers": 5.0,
+        "roi_pct": -2.06,
+        "aum_pct": 51.516,
+        "followers_pct": 71.4286,
+        "rank_aum": 7,
+        "rank_followers": 9,
+        "estimated_net_flow_usd": 586.5579
+      }
     },
     "A0DE062250B4D263": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.38,
+        "roi_pct": 9.65,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -5.6666
+        "rank_followers": -4,
+        "estimated_net_flow_usd": -143.9027
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -10.15,
+        "roi_pct": -0.93,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -6,
-        "rank_followers": -2,
-        "estimated_net_flow_usd": 151.3588
+        "rank_aum": -4,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": 13.8683
       },
+      "30d": null
+    },
+    "786167442472245470": {
+      "1d": null,
+      "7d": null,
       "30d": null
     },
     "5C872B837465159F": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 1.24,
+        "roi_pct": -2.18,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 3,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -13.64
+        "rank_aum": 0,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": 23.98
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -4.18,
+        "roi_pct": -5.15,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": -4,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": 45.98
+        "rank_followers": -8,
+        "estimated_net_flow_usd": 56.65
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.06,
+        "roi_pct": -7.53,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -1,
+        "rank_aum": 3,
         "rank_followers": 2,
-        "estimated_net_flow_usd": -0.66
+        "estimated_net_flow_usd": 82.83
       }
-    },
-    "8C13B81A866891F1": {
-      "1d": {
-        "aum_usd": -1988.2018,
-        "followers": 0.0,
-        "roi_pct": -2.6,
-        "aum_pct": -66.4823,
-        "followers_pct": 0.0,
-        "rank_aum": -9,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": -1910.4469
-      },
-      "7d": {
-        "aum_usd": 1002.3703,
-        "followers": 1.0,
-        "roi_pct": -12.97,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 28,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": null
-      },
-      "30d": null
     },
     "38649778D6442398": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.81,
+        "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": -8.1
+        "rank_aum": 1,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": 0.0
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 4.96,
+        "roi_pct": 3.95,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": -4,
-        "rank_followers": -6,
-        "estimated_net_flow_usd": -49.6
+        "rank_followers": -9,
+        "estimated_net_flow_usd": -39.5
       },
       "30d": {
-        "aum_usd": -299.6563,
-        "followers": 0.0,
-        "roi_pct": -15.9,
-        "aum_pct": -23.0566,
-        "followers_pct": 0.0,
-        "rank_aum": -6,
-        "rank_followers": -2,
-        "estimated_net_flow_usd": -93.0109
+        "aum_usd": -335.5598,
+        "followers": -1.0,
+        "roi_pct": -11.37,
+        "aum_pct": -25.125,
+        "followers_pct": -50.0,
+        "rank_aum": -1,
+        "rank_followers": -12,
+        "estimated_net_flow_usd": -183.7067
       }
     },
     "282D40AEC4D1561C": {
@@ -2065,8 +2006,8 @@
         "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": -1,
+        "rank_aum": 1,
+        "rank_followers": -5,
         "estimated_net_flow_usd": 0.0
       },
       "7d": {
@@ -2075,9 +2016,37 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 73,
-        "rank_followers": 54,
+        "rank_aum": 81,
+        "rank_followers": 57,
         "estimated_net_flow_usd": null
+      },
+      "30d": null
+    },
+    "3ED43396877B8261": {
+      "1d": null,
+      "7d": null,
+      "30d": null
+    },
+    "8C13B81A866891F1": {
+      "1d": {
+        "aum_usd": -194.579,
+        "followers": 0.0,
+        "roi_pct": 0.29,
+        "aum_pct": -19.4119,
+        "followers_pct": 0.0,
+        "rank_aum": -3,
+        "rank_followers": -3,
+        "estimated_net_flow_usd": -197.4859
+      },
+      "7d": {
+        "aum_usd": 507.7913,
+        "followers": 0.0,
+        "roi_pct": -13.14,
+        "aum_pct": 169.2638,
+        "followers_pct": 0.0,
+        "rank_aum": 2,
+        "rank_followers": -15,
+        "estimated_net_flow_usd": 547.2113
       },
       "30d": null
     },
@@ -2088,19 +2057,19 @@
         "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 3,
-        "rank_followers": 1,
+        "rank_aum": -1,
+        "rank_followers": -2,
         "estimated_net_flow_usd": 0.0
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.01,
+        "roi_pct": 0.02,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -5,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": -0.0774
+        "rank_aum": -7,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": -0.1548
       },
       "30d": {
         "aum_usd": -98.8026,
@@ -2108,375 +2077,436 @@
         "roi_pct": 3.42,
         "aum_pct": -11.3232,
         "followers_pct": -12.5,
-        "rank_aum": -3,
-        "rank_followers": -3,
+        "rank_aum": 0,
+        "rank_followers": -1,
         "estimated_net_flow_usd": -128.6445
       }
     },
-    "F61990B585217C24": {
-      "1d": {
-        "aum_usd": -0.2532,
-        "followers": 0.0,
-        "roi_pct": 0.04,
-        "aum_pct": -0.0388,
-        "followers_pct": 0.0,
-        "rank_aum": 3,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": -0.5139
-      },
+    "7DFC14F0CD87C158": {
+      "1d": null,
       "7d": {
-        "aum_usd": 0.1021,
-        "followers": 0.0,
-        "roi_pct": 0.29,
-        "aum_pct": 0.0157,
-        "followers_pct": 0.0,
-        "rank_aum": -5,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": -1.7873
+        "aum_usd": 701.2326,
+        "followers": 5.0,
+        "roi_pct": 5.12,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 19,
+        "rank_followers": 28,
+        "estimated_net_flow_usd": null
       },
+      "30d": null
+    },
+    "517A2A0B4F4C76D6": {
+      "1d": null,
+      "7d": null,
       "30d": {
-        "aum_usd": 101.6148,
-        "followers": 1.0,
-        "roi_pct": 1.08,
-        "aum_pct": 18.4754,
-        "followers_pct": 100.0,
-        "rank_aum": -2,
-        "rank_followers": 14,
-        "estimated_net_flow_usd": 95.6748
+        "aum_usd": -98.3455,
+        "followers": 0.0,
+        "roi_pct": -29.54,
+        "aum_pct": -12.312,
+        "followers_pct": 0.0,
+        "rank_aum": -1,
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 137.6135
       }
     },
     "CCC8ADEDC122BA29": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.17,
+        "roi_pct": -0.42,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 3,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -1.105
+        "rank_aum": -2,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": 2.73
       },
       "7d": {
-        "aum_usd": 0.0,
+        "aum_usd": -75.0,
         "followers": -1.0,
-        "roi_pct": 9.78,
-        "aum_pct": 0.0,
+        "roi_pct": 6.38,
+        "aum_pct": -10.3448,
         "followers_pct": -14.2857,
-        "rank_aum": -5,
-        "rank_followers": -6,
-        "estimated_net_flow_usd": -63.57
+        "rank_aum": -9,
+        "rank_followers": -8,
+        "estimated_net_flow_usd": -121.255
       },
+      "30d": null
+    },
+    "F61990B585217C24": {
+      "1d": {
+        "aum_usd": -101.6148,
+        "followers": -1.0,
+        "roi_pct": 0.36,
+        "aum_pct": -15.5943,
+        "followers_pct": -50.0,
+        "rank_aum": -4,
+        "rank_followers": -15,
+        "estimated_net_flow_usd": -103.9606
+      },
+      "7d": {
+        "aum_usd": -101.5536,
+        "followers": -1.0,
+        "roi_pct": 0.58,
+        "aum_pct": -15.5864,
+        "followers_pct": -50.0,
+        "rank_aum": -8,
+        "rank_followers": -18,
+        "estimated_net_flow_usd": -105.3326
+      },
+      "30d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.48,
+        "aum_pct": 0.0,
+        "followers_pct": 0.0,
+        "rank_aum": -1,
+        "rank_followers": 2,
+        "estimated_net_flow_usd": -2.64
+      }
+    },
+    "2BA85EA9A05057B6": {
+      "1d": null,
+      "7d": null,
       "30d": null
     },
     "6DE7F61BFFD009F6": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.33,
+        "roi_pct": -2.28,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 3,
+        "rank_aum": -4,
         "rank_followers": -1,
-        "estimated_net_flow_usd": -1.7803
+        "estimated_net_flow_usd": 12.3001
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 3.13,
+        "roi_pct": 7.34,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -3,
-        "rank_followers": -6,
-        "estimated_net_flow_usd": -16.8857
+        "rank_aum": -8,
+        "rank_followers": -7,
+        "estimated_net_flow_usd": -39.5978
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -2.16,
+        "roi_pct": -3.29,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": -1,
-        "rank_followers": -2,
-        "estimated_net_flow_usd": 11.6528
+        "rank_followers": 1,
+        "estimated_net_flow_usd": 17.7489
       }
     },
     "D2A8F38CFFF5F992": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.01,
+        "roi_pct": 0.51,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 3,
-        "rank_followers": 4,
-        "estimated_net_flow_usd": 0.0518
+        "rank_aum": -4,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": -2.6422
       },
       "7d": {
-        "aum_usd": -128.0,
-        "followers": -1.0,
-        "roi_pct": -5.2,
-        "aum_pct": -19.8118,
-        "followers_pct": -50.0,
-        "rank_aum": -6,
-        "rank_followers": -13,
-        "estimated_net_flow_usd": -94.4038
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": -1.94,
+        "aum_pct": 0.0,
+        "followers_pct": 0.0,
+        "rank_aum": -8,
+        "rank_followers": -8,
+        "estimated_net_flow_usd": 10.0508
       },
       "30d": {
-        "aum_usd": 318.08,
+        "aum_usd": 316.7964,
         "followers": -1.0,
-        "roi_pct": 15.74,
-        "aum_pct": 159.04,
+        "roi_pct": 19.59,
+        "aum_pct": 157.3881,
         "followers_pct": -50.0,
         "rank_aum": 10,
         "rank_followers": -6,
-        "estimated_net_flow_usd": 286.6
+        "estimated_net_flow_usd": 277.365
       }
     },
     "752001691855442997": {
-      "1d": null,
-      "7d": null,
-      "30d": null
-    },
-    "EA116DBF0E2F5D87": {
       "1d": {
-        "aum_usd": 400.0,
-        "followers": 1.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 42,
-        "rank_followers": 33,
-        "estimated_net_flow_usd": null
+        "aum_usd": -50.9002,
+        "followers": -1.0,
+        "roi_pct": -0.75,
+        "aum_pct": -12.692,
+        "followers_pct": -20.0,
+        "rank_aum": -4,
+        "rank_followers": -3,
+        "estimated_net_flow_usd": -47.8924
       },
-      "7d": {
-        "aum_usd": 400.0,
-        "followers": 1.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 22,
-        "rank_followers": 11,
-        "estimated_net_flow_usd": null
-      },
+      "7d": null,
       "30d": null
     },
     "952071415C9BAD06": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.55,
+        "roi_pct": 0.2,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 1.6295
+        "rank_aum": -3,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": -0.5926
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.28,
+        "roi_pct": -0.04,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": -6,
-        "rank_followers": -7,
-        "estimated_net_flow_usd": -0.8296
+        "rank_followers": -10,
+        "estimated_net_flow_usd": 0.1185
       },
       "30d": {
         "aum_usd": -50.0,
         "followers": -1.0,
-        "roi_pct": -0.26,
+        "roi_pct": -0.36,
         "aum_pct": -14.4392,
         "followers_pct": -50.0,
         "rank_aum": 1,
-        "rank_followers": -14,
-        "estimated_net_flow_usd": -49.0997
+        "rank_followers": -15,
+        "estimated_net_flow_usd": -48.7534
       }
     },
-    "925ED8769F11C215": {
-      "1d": {
-        "aum_usd": 200.1167,
-        "followers": 1.0,
-        "roi_pct": 0.47,
-        "aum_pct": 377.2091,
-        "followers_pct": 100.0,
-        "rank_aum": 12,
-        "rank_followers": 11,
-        "estimated_net_flow_usd": 199.8674
-      },
-      "7d": {
-        "aum_usd": 203.1687,
-        "followers": 1.0,
-        "roi_pct": 4.45,
-        "aum_pct": 406.3373,
-        "followers_pct": 100.0,
-        "rank_aum": 6,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": 200.9437
-      },
+    "748284914910773202": {
+      "1d": null,
+      "7d": null,
       "30d": null
     },
     "104E928646CCD8E9": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.24,
+        "roi_pct": 2.07,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 0,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": 0.6004
+        "rank_aum": -3,
+        "rank_followers": -3,
+        "estimated_net_flow_usd": -5.1787
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.75,
+        "roi_pct": 2.96,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -6,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": -1.8763
+        "rank_aum": -7,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": -7.4053
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -6.47,
+        "roi_pct": -6.6,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
         "rank_aum": 2,
         "rank_followers": 6,
-        "estimated_net_flow_usd": 16.1866
+        "estimated_net_flow_usd": 16.5119
       }
+    },
+    "925ED8769F11C215": {
+      "1d": {
+        "aum_usd": -3.1687,
+        "followers": 0.0,
+        "roi_pct": -10.13,
+        "aum_pct": -1.2516,
+        "followers_pct": 0.0,
+        "rank_aum": -5,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": 22.4773
+      },
+      "7d": {
+        "aum_usd": 200.0,
+        "followers": 1.0,
+        "roi_pct": -3.02,
+        "aum_pct": 400.0,
+        "followers_pct": 100.0,
+        "rank_aum": 3,
+        "rank_followers": 5,
+        "estimated_net_flow_usd": 201.51
+      },
+      "30d": null
     },
     "1499200359BAE11A": {
       "1d": {
-        "aum_usd": -0.013,
+        "aum_usd": 0.0139,
         "followers": 0.0,
-        "roi_pct": 0.23,
-        "aum_pct": -0.0082,
+        "roi_pct": -0.15,
+        "aum_pct": 0.0088,
         "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -0.3782
+        "rank_aum": -4,
+        "rank_followers": -3,
+        "estimated_net_flow_usd": 0.252
       },
       "7d": {
-        "aum_usd": -0.0127,
+        "aum_usd": -0.0138,
         "followers": 0.0,
-        "roi_pct": 0.06,
-        "aum_pct": -0.008,
+        "roi_pct": 0.16,
+        "aum_pct": -0.0087,
         "followers_pct": 0.0,
-        "rank_aum": -5,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": -0.108
+        "rank_aum": -7,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": -0.2678
       },
       "30d": {
-        "aum_usd": -100.1806,
+        "aum_usd": -100.1897,
         "followers": -1.0,
-        "roi_pct": -2.85,
-        "aum_pct": -38.6904,
+        "roi_pct": -3.6,
+        "aum_pct": -38.6905,
         "followers_pct": -25.0,
-        "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -92.8011
+        "rank_aum": -1,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -90.8674
       }
     },
     "A8261E1FD1DE65C6": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.03,
+        "roi_pct": 0.48,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": 0.0453
+        "rank_aum": -4,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -0.7254
       },
       "7d": null,
       "30d": null
     },
     "58D7D205FB591484": {
       "1d": {
-        "aum_usd": 0.4709,
+        "aum_usd": -0.2242,
         "followers": 0.0,
-        "roi_pct": -1.38,
-        "aum_pct": 0.3137,
+        "roi_pct": 0.36,
+        "aum_pct": -0.1489,
         "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": 2.5423
+        "rank_aum": -4,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -0.7663
       },
       "7d": {
-        "aum_usd": 0.5706,
+        "aum_usd": 0.3464,
         "followers": 0.0,
-        "roi_pct": -1.86,
-        "aum_pct": 0.3804,
+        "roi_pct": -1.92,
+        "aum_pct": 0.231,
         "followers_pct": 0.0,
-        "rank_aum": -6,
+        "rank_aum": -8,
         "rank_followers": -4,
-        "estimated_net_flow_usd": 3.3606
+        "estimated_net_flow_usd": 3.2264
       },
       "30d": {
-        "aum_usd": -199.4294,
+        "aum_usd": -199.6536,
         "followers": -1.0,
-        "roi_pct": -4.08,
-        "aum_pct": -56.9798,
+        "roi_pct": -4.04,
+        "aum_pct": -57.0439,
         "followers_pct": -33.3333,
-        "rank_aum": -5,
-        "rank_followers": -5,
-        "estimated_net_flow_usd": -185.1494
+        "rank_aum": -6,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": -185.5136
       }
+    },
+    "A426DA00959F951D": {
+      "1d": null,
+      "7d": null,
+      "30d": null
     },
     "07AB446028582A4E": {
       "1d": {
-        "aum_usd": -49.9254,
-        "followers": -1.0,
-        "roi_pct": 0.06,
-        "aum_pct": -27.979,
-        "followers_pct": -50.0,
-        "rank_aum": -3,
-        "rank_followers": -6,
-        "estimated_net_flow_usd": -50.0325
+        "aum_usd": -0.5453,
+        "followers": 0.0,
+        "roi_pct": -0.41,
+        "aum_pct": -0.4243,
+        "followers_pct": 0.0,
+        "rank_aum": -5,
+        "rank_followers": -12,
+        "estimated_net_flow_usd": -0.0184
       },
       "7d": {
-        "aum_usd": -40.2805,
+        "aum_usd": -40.8352,
         "followers": -1.0,
-        "roi_pct": -0.21,
-        "aum_pct": -23.8637,
+        "roi_pct": -0.52,
+        "aum_pct": -24.191,
         "followers_pct": -50.0,
-        "rank_aum": -9,
-        "rank_followers": -13,
-        "estimated_net_flow_usd": -39.926
+        "rank_aum": -12,
+        "rank_followers": -25,
+        "estimated_net_flow_usd": -39.9574
       },
       "30d": {
-        "aum_usd": 78.5132,
+        "aum_usd": 77.968,
         "followers": 0.0,
-        "roi_pct": -2.74,
-        "aum_pct": 157.0265,
+        "roi_pct": -3.15,
+        "aum_pct": 155.9359,
         "followers_pct": 0.0,
-        "rank_aum": 9,
+        "rank_aum": 7,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": 79.543
+      }
+    },
+    "D503A7FA37549816": {
+      "1d": {
+        "aum_usd": 105.2017,
+        "followers": 1.0,
+        "roi_pct": 3.54,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 7,
+        "rank_followers": 12,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 105.2017,
+        "followers": 1.0,
+        "roi_pct": -2.65,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 5,
         "rank_followers": 8,
-        "estimated_net_flow_usd": 79.8832
+        "estimated_net_flow_usd": null
+      },
+      "30d": {
+        "aum_usd": 0.3807,
+        "followers": 0.0,
+        "roi_pct": 15.31,
+        "aum_pct": 0.3631,
+        "followers_pct": 0.0,
+        "rank_aum": 2,
+        "rank_followers": 5,
+        "estimated_net_flow_usd": -15.6674
       }
     },
     "81739B09A6B5E3E9": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.6,
+        "roi_pct": 7.81,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
+        "rank_aum": -6,
         "rank_followers": 0,
-        "estimated_net_flow_usd": 0.6
+        "estimated_net_flow_usd": -7.81
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 13.0,
+        "roi_pct": 14.44,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -5,
+        "rank_aum": -9,
         "rank_followers": -4,
-        "estimated_net_flow_usd": -13.0
+        "estimated_net_flow_usd": -14.44
       },
       "30d": null
     },
@@ -2487,97 +2517,120 @@
         "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
+        "rank_aum": -7,
+        "rank_followers": -5,
         "estimated_net_flow_usd": 0.0
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.67,
+        "roi_pct": 0.31,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -8,
-        "rank_followers": -7,
-        "estimated_net_flow_usd": -0.67
+        "rank_aum": -13,
+        "rank_followers": -11,
+        "estimated_net_flow_usd": -0.31
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.32,
+        "roi_pct": 0.21,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -0.32
+        "rank_aum": -1,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": -0.21
       }
     },
     "9D3F6C12786B7460": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.57,
+        "roi_pct": 3.54,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": 0.57
+        "rank_aum": -7,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": -3.54
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.54,
+        "roi_pct": 6.24,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -8,
-        "rank_followers": -7,
-        "estimated_net_flow_usd": -0.54
+        "rank_aum": -13,
+        "rank_followers": -10,
+        "estimated_net_flow_usd": -6.24
+      },
+      "30d": null
+    },
+    "EA116DBF0E2F5D87": {
+      "1d": {
+        "aum_usd": -300.0,
+        "followers": 0.0,
+        "roi_pct": 0.0,
+        "aum_pct": -75.0,
+        "followers_pct": 0.0,
+        "rank_aum": -15,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": -300.0
+      },
+      "7d": {
+        "aum_usd": 100.0,
+        "followers": 1.0,
+        "roi_pct": 0.0,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 8,
+        "rank_followers": 8,
+        "estimated_net_flow_usd": null
       },
       "30d": null
     },
     "3A75C0CC5C0EC301": {
       "1d": {
-        "aum_usd": 0.0144,
+        "aum_usd": 0.0816,
         "followers": 0.0,
-        "roi_pct": 0.13,
-        "aum_pct": 0.0265,
+        "roi_pct": 1.74,
+        "aum_pct": 0.1505,
         "followers_pct": 0.0,
-        "rank_aum": 2,
+        "rank_aum": -7,
         "rank_followers": 0,
-        "estimated_net_flow_usd": -0.0561
+        "estimated_net_flow_usd": -0.8621
       },
       "7d": {
-        "aum_usd": 0.074,
+        "aum_usd": 0.1293,
         "followers": 0.0,
-        "roi_pct": 1.39,
-        "aum_pct": 0.1366,
+        "roi_pct": 2.66,
+        "aum_pct": 0.2387,
         "followers_pct": 0.0,
-        "rank_aum": -6,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": -0.6788
+        "rank_aum": -11,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": -1.3121
       },
       "30d": null
     },
     "D0A8052DE6E2D7A7": {
       "1d": {
-        "aum_usd": -0.0001,
+        "aum_usd": 0.0009,
         "followers": 0.0,
         "roi_pct": 0.0,
-        "aum_pct": -0.0002,
+        "aum_pct": 0.0017,
         "followers_pct": 0.0,
-        "rank_aum": 3,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -0.0001
+        "rank_aum": -7,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": 0.0009
       },
       "7d": {
-        "aum_usd": -0.0002,
+        "aum_usd": 0.0006,
         "followers": 0.0,
-        "roi_pct": -1.59,
-        "aum_pct": -0.0004,
+        "roi_pct": -2.52,
+        "aum_pct": 0.0011,
         "followers_pct": 0.0,
-        "rank_aum": -6,
-        "rank_followers": -6,
-        "estimated_net_flow_usd": 0.8429
+        "rank_aum": -11,
+        "rank_followers": -8,
+        "estimated_net_flow_usd": 1.3368
       },
       "30d": null
     },
@@ -2588,8 +2641,8 @@
         "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": -1,
+        "rank_aum": -6,
+        "rank_followers": -5,
         "estimated_net_flow_usd": 0.0
       },
       "7d": {
@@ -2598,8 +2651,8 @@
         "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -6,
-        "rank_followers": -8,
+        "rank_aum": -10,
+        "rank_followers": -11,
         "estimated_net_flow_usd": 0.0
       },
       "30d": {
@@ -2608,15 +2661,10 @@
         "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 0,
-        "rank_followers": -2,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": 0.0
       }
-    },
-    "E9BB0FE3B8797B72": {
-      "1d": null,
-      "7d": null,
-      "30d": null
     },
     "80A2447E1FD16A12": {
       "1d": {
@@ -2625,107 +2673,120 @@
         "roi_pct": 0.0,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": -1,
+        "rank_aum": -6,
+        "rank_followers": -5,
         "estimated_net_flow_usd": 0.0
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 6.85,
+        "roi_pct": 4.92,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -6,
-        "rank_followers": -7,
-        "estimated_net_flow_usd": -3.425
+        "rank_aum": -10,
+        "rank_followers": -10,
+        "estimated_net_flow_usd": -2.46
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -3.27,
+        "roi_pct": -1.8,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -1,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": 1.635
+        "rank_aum": -4,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": 0.9
       }
     },
     "601D07DAAB0F0C95": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.11,
+        "roi_pct": -0.76,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": 2,
-        "rank_followers": 4,
-        "estimated_net_flow_usd": 0.055
+        "rank_aum": -7,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": 0.38
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.23,
+        "roi_pct": -0.74,
         "aum_pct": 0.0,
         "followers_pct": 0.0,
-        "rank_aum": -7,
-        "rank_followers": -5,
-        "estimated_net_flow_usd": 0.615
+        "rank_aum": -12,
+        "rank_followers": -9,
+        "estimated_net_flow_usd": 0.37
       },
       "30d": {
         "aum_usd": -500.0,
         "followers": -1.0,
-        "roi_pct": 6.83,
+        "roi_pct": 4.96,
         "aum_pct": -90.9091,
         "followers_pct": -50.0,
-        "rank_aum": -20,
-        "rank_followers": -5,
-        "estimated_net_flow_usd": -537.565
+        "rank_aum": -22,
+        "rank_followers": -7,
+        "estimated_net_flow_usd": -527.28
       }
     },
     "29E55AD911B5E256": {
-      "1d": null,
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": -0.18,
+        "aum_pct": 0.0,
+        "followers_pct": 0.0,
+        "rank_aum": -7,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": 0.09
+      },
       "7d": null,
       "30d": null
     },
     "E3654BF20F6C758D": {
       "1d": {
-        "aum_usd": -0.0251,
+        "aum_usd": 0.1133,
         "followers": 0.0,
-        "roi_pct": 0.08,
-        "aum_pct": -0.7291,
-        "followers_pct": 0.0,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": -0.0279
-      },
-      "7d": {
-        "aum_usd": -0.0162,
-        "followers": 0.0,
-        "roi_pct": 0.9,
-        "aum_pct": -0.4701,
+        "roi_pct": 0.73,
+        "aum_pct": 3.31,
         "followers_pct": 0.0,
         "rank_aum": -6,
-        "rank_followers": -5,
-        "estimated_net_flow_usd": -0.0472
+        "rank_followers": -2,
+        "estimated_net_flow_usd": 0.0883
+      },
+      "7d": {
+        "aum_usd": 0.0741,
+        "followers": 0.0,
+        "roi_pct": 1.31,
+        "aum_pct": 2.1402,
+        "followers_pct": 0.0,
+        "rank_aum": -10,
+        "rank_followers": -7,
+        "estimated_net_flow_usd": 0.0287
       },
       "30d": {
-        "aum_usd": -0.4265,
+        "aum_usd": -0.4353,
         "followers": 0.0,
-        "roi_pct": -7.51,
-        "aum_pct": -11.0805,
+        "roi_pct": -8.2,
+        "aum_pct": -10.9614,
         "followers_pct": 0.0,
-        "rank_aum": 0,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": -0.1374
+        "rank_aum": -2,
+        "rank_followers": 0,
+        "estimated_net_flow_usd": -0.1096
       }
     },
     "68A3B17F41DE9171": {
-      "1d": null,
-      "7d": null,
-      "30d": null
-    },
-    "18159C7ACC570261": {
-      "1d": null,
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 98.25,
+        "aum_pct": null,
+        "followers_pct": 0.0,
+        "rank_aum": -3,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": null
+      },
       "7d": null,
       "30d": null
     },
@@ -2736,8 +2797,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 2,
-        "rank_followers": 3,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -2746,8 +2807,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -6,
-        "rank_followers": -6,
+        "rank_aum": -4,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "30d": {
@@ -2756,8 +2817,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -18,
-        "rank_followers": -21,
+        "rank_aum": -11,
+        "rank_followers": -15,
         "estimated_net_flow_usd": null
       }
     },
@@ -2765,11 +2826,11 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.01,
+        "roi_pct": 0.05,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 3,
+        "rank_aum": -5,
+        "rank_followers": -6,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -2778,18 +2839,18 @@
         "roi_pct": 0.07,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -5,
+        "rank_aum": -4,
+        "rank_followers": -7,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.59,
+        "roi_pct": -0.64,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 5,
-        "rank_followers": 4,
+        "rank_aum": 9,
+        "rank_followers": 7,
         "estimated_net_flow_usd": null
       }
     },
@@ -2800,8 +2861,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 2,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -2810,8 +2871,8 @@
         "roi_pct": 0.4,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -7,
-        "rank_followers": -7,
+        "rank_aum": -5,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": {
@@ -2820,8 +2881,8 @@
         "roi_pct": 1.64,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -20,
-        "rank_followers": -23,
+        "rank_aum": -13,
+        "rank_followers": -15,
         "estimated_net_flow_usd": null
       }
     },
@@ -2829,31 +2890,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.21,
+        "roi_pct": 2.34,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 2,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.74,
+        "roi_pct": 2.97,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -8,
-        "rank_followers": -8,
+        "rank_aum": -6,
+        "rank_followers": -6,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -2.47,
+        "roi_pct": -1.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 2,
+        "rank_aum": 15,
+        "rank_followers": 14,
         "estimated_net_flow_usd": null
       }
     },
@@ -2864,18 +2925,18 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 2,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.01,
+        "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -8,
-        "rank_followers": -8,
+        "rank_aum": -5,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": null
@@ -2884,15 +2945,33 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.16,
+        "roi_pct": 3.92,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 3,
+        "rank_aum": -4,
+        "rank_followers": -3,
         "estimated_net_flow_usd": null
       },
-      "7d": null,
-      "30d": null
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 5.03,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -5,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": null
+      },
+      "30d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 2.58,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 5,
+        "rank_followers": 4,
+        "estimated_net_flow_usd": null
+      }
     },
     "B0AB6185626C5752": {
       "1d": {
@@ -2901,8 +2980,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 6,
+        "rank_aum": -1,
+        "rank_followers": -2,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -2911,8 +2990,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -11,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": null
@@ -2924,8 +3003,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 6,
+        "rank_aum": -1,
+        "rank_followers": -2,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -2934,8 +3013,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -11,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": null
@@ -2944,22 +3023,22 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.37,
+        "roi_pct": -0.46,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -21,
-        "rank_followers": -23,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": null,
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.93,
+        "roi_pct": -1.39,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 18,
-        "rank_followers": 20,
+        "rank_aum": 29,
+        "rank_followers": 30,
         "estimated_net_flow_usd": null
       }
     },
@@ -2967,31 +3046,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.14,
+        "roi_pct": 3.08,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 2,
-        "rank_followers": 2,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 1.41,
+        "roi_pct": 3.33,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -26,
-        "rank_followers": -30,
+        "rank_aum": -27,
+        "rank_followers": -32,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -9.11,
+        "roi_pct": -8.33,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -20,
-        "rank_followers": -23,
+        "rank_aum": -16,
+        "rank_followers": -21,
         "estimated_net_flow_usd": null
       }
     },
@@ -2999,31 +3078,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.1,
+        "roi_pct": 0.84,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 3,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.49,
+        "roi_pct": 1.33,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -6,
-        "rank_followers": -6,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.93,
+        "roi_pct": -1.33,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 12,
-        "rank_followers": 12,
+        "rank_aum": 13,
+        "rank_followers": 13,
         "estimated_net_flow_usd": null
       }
     },
@@ -3034,8 +3113,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 6,
+        "rank_aum": -1,
+        "rank_followers": -2,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -3044,14 +3123,23 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -9,
-        "rank_followers": -10,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "30d": null
     },
     "17C6A37977BE4BB7": {
-      "1d": null,
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.0,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -4,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": null
+      },
       "7d": null,
       "30d": null
     },
@@ -3059,31 +3147,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.0,
+        "roi_pct": 0.02,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 4,
+        "rank_aum": -2,
+        "rank_followers": -3,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.01,
+        "roi_pct": 0.03,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -9,
-        "rank_followers": -10,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.19,
+        "roi_pct": -0.2,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 5,
-        "rank_followers": 4,
+        "rank_aum": 18,
+        "rank_followers": 16,
         "estimated_net_flow_usd": null
       }
     },
@@ -3091,17 +3179,49 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.09,
+        "roi_pct": -0.2,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 0,
+        "rank_aum": -7,
+        "rank_followers": -6,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.26,
+        "roi_pct": -0.24,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -9,
+        "rank_followers": -9,
+        "estimated_net_flow_usd": null
+      },
+      "30d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 2.0,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 47,
+        "rank_followers": 52,
+        "estimated_net_flow_usd": null
+      }
+    },
+    "6DC8B73158E4ED70": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.77,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -4,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 1.01,
         "aum_pct": null,
         "followers_pct": null,
         "rank_aum": -3,
@@ -3111,42 +3231,10 @@
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 1.99,
+        "roi_pct": -2.74,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 21,
-        "rank_followers": 22,
-        "estimated_net_flow_usd": null
-      }
-    },
-    "6DC8B73158E4ED70": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -0.03,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 4,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -0.2,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -4,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": null
-      },
-      "30d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -1.99,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -13,
+        "rank_aum": -11,
         "rank_followers": -14,
         "estimated_net_flow_usd": null
       }
@@ -3158,8 +3246,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 2,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -3168,8 +3256,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -7,
-        "rank_followers": -7,
+        "rank_aum": -5,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": {
@@ -3178,8 +3266,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 8,
-        "rank_followers": 8,
+        "rank_aum": 15,
+        "rank_followers": 14,
         "estimated_net_flow_usd": null
       }
     },
@@ -3190,8 +3278,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 2,
-        "rank_followers": 3,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -3200,8 +3288,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -6,
-        "rank_followers": -6,
+        "rank_aum": -4,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "30d": {
@@ -3210,8 +3298,8 @@
         "roi_pct": 0.01,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 7,
-        "rank_followers": 7,
+        "rank_aum": 14,
+        "rank_followers": 13,
         "estimated_net_flow_usd": null
       }
     },
@@ -3219,31 +3307,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.58,
+        "roi_pct": 1.25,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 2,
+        "rank_aum": -7,
+        "rank_followers": -8,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.26,
+        "roi_pct": 4.69,
         "aum_pct": null,
         "followers_pct": null,
         "rank_aum": 11,
-        "rank_followers": 13,
+        "rank_followers": 12,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -18.74,
+        "roi_pct": -20.99,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 13,
-        "rank_followers": 13,
+        "rank_aum": 22,
+        "rank_followers": 24,
         "estimated_net_flow_usd": null
       }
     },
@@ -3254,8 +3342,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 6,
+        "rank_aum": -1,
+        "rank_followers": -2,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -3264,8 +3352,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -11,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": {
@@ -3274,8 +3362,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 7,
-        "rank_followers": 6,
+        "rank_aum": 21,
+        "rank_followers": 19,
         "estimated_net_flow_usd": null
       }
     },
@@ -3283,22 +3371,22 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.13,
+        "roi_pct": 4.45,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 2,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": null,
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -8.17,
+        "roi_pct": -7.36,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 0,
-        "rank_followers": -1,
+        "rank_aum": 7,
+        "rank_followers": 5,
         "estimated_net_flow_usd": null
       }
     },
@@ -3309,8 +3397,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 4,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -3319,18 +3407,18 @@
         "roi_pct": -0.15,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -4,
+        "rank_aum": -4,
+        "rank_followers": -6,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.08,
+        "roi_pct": -0.04,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -11,
+        "rank_aum": -11,
+        "rank_followers": -14,
         "estimated_net_flow_usd": null
       }
     },
@@ -3338,35 +3426,21 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.38,
+        "roi_pct": 5.97,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 3,
-        "estimated_net_flow_usd": null
-      },
-      "7d": null,
-      "30d": null
-    },
-    "FD805C99D384C92C": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 2,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.0,
+        "roi_pct": 5.86,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -8,
-        "rank_followers": -8,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "30d": null
@@ -3378,8 +3452,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 3,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": null,
@@ -3392,8 +3466,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 6,
+        "rank_aum": -1,
+        "rank_followers": -2,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -3402,8 +3476,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -11,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": {
@@ -3412,8 +3486,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 7,
-        "rank_followers": 6,
+        "rank_aum": 21,
+        "rank_followers": 19,
         "estimated_net_flow_usd": null
       }
     },
@@ -3421,31 +3495,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.0,
+        "roi_pct": -0.67,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": -1,
+        "rank_aum": -8,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.59,
+        "roi_pct": -1.91,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -7,
-        "rank_followers": -10,
+        "rank_aum": -13,
+        "rank_followers": -13,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 2.39,
+        "roi_pct": 0.22,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 9,
-        "rank_followers": 8,
+        "rank_aum": -4,
+        "rank_followers": -3,
         "estimated_net_flow_usd": null
       }
     },
@@ -3453,21 +3527,21 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.5,
+        "roi_pct": 9.38,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 3,
+        "rank_aum": 15,
+        "rank_followers": 16,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 5.67,
+        "roi_pct": 12.76,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -3,
+        "rank_aum": 18,
+        "rank_followers": 20,
         "estimated_net_flow_usd": null
       },
       "30d": null
@@ -3476,45 +3550,54 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.33,
+        "roi_pct": -1.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 3,
+        "rank_aum": -5,
+        "rank_followers": -6,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.92,
+        "roi_pct": -1.93,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -3,
+        "rank_aum": -2,
         "rank_followers": -2,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 3.34,
+        "roi_pct": 3.19,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 11,
-        "rank_followers": 11,
+        "rank_aum": 15,
+        "rank_followers": 15,
         "estimated_net_flow_usd": null
       }
     },
     "9A07C62A15E47307": {
-      "1d": null,
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": -6.62,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -19,
+        "rank_followers": -21,
+        "estimated_net_flow_usd": null
+      },
       "7d": null,
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 16.67,
+        "roi_pct": 9.73,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 35,
-        "rank_followers": 37,
+        "rank_aum": 23,
+        "rank_followers": 24,
         "estimated_net_flow_usd": null
       }
     },
@@ -3522,22 +3605,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.2,
+        "roi_pct": -0.19,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 2,
+        "rank_aum": -23,
+        "rank_followers": -25,
         "estimated_net_flow_usd": null
       },
-      "7d": null,
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 1.21,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -26,
+        "rank_followers": -30,
+        "estimated_net_flow_usd": null
+      },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 7.05,
+        "roi_pct": 3.26,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 26,
-        "rank_followers": 27,
+        "rank_aum": -16,
+        "rank_followers": -20,
         "estimated_net_flow_usd": null
       }
     },
@@ -3548,8 +3640,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 4,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -3558,8 +3650,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -16,
-        "rank_followers": -18,
+        "rank_aum": -4,
+        "rank_followers": -6,
         "estimated_net_flow_usd": null
       },
       "30d": {
@@ -3568,8 +3660,8 @@
         "roi_pct": 0.09,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -11,
+        "rank_aum": -11,
+        "rank_followers": -14,
         "estimated_net_flow_usd": null
       }
     },
@@ -3580,8 +3672,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 4,
+        "rank_aum": -2,
+        "rank_followers": -3,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -3590,23 +3682,32 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -8,
-        "rank_followers": -9,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 6.21,
+        "roi_pct": 6.2,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 6,
-        "rank_followers": 5,
+        "rank_aum": 19,
+        "rank_followers": 17,
         "estimated_net_flow_usd": null
       }
     },
     "B6134085D51B136B": {
-      "1d": null,
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.0,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -1,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": null
+      },
       "7d": null,
       "30d": null
     },
@@ -3614,31 +3715,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 1.6,
+        "roi_pct": -2.18,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 4,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.71,
+        "roi_pct": -3.98,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -3,
+        "rank_aum": -1,
+        "rank_followers": -1,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -31.49,
+        "roi_pct": -39.07,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -20,
-        "rank_followers": -23,
+        "rank_aum": -16,
+        "rank_followers": -21,
         "estimated_net_flow_usd": null
       }
     },
@@ -3646,31 +3747,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.18,
+        "roi_pct": -0.43,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 4,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 2.46,
+        "roi_pct": 1.71,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -5,
-        "rank_followers": -5,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -5.05,
+        "roi_pct": -7.21,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 8,
-        "rank_followers": 7,
+        "rank_aum": 39,
+        "rank_followers": 41,
         "estimated_net_flow_usd": null
       }
     },
@@ -3678,31 +3779,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.0,
+        "roi_pct": 0.01,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 5,
+        "rank_aum": -1,
+        "rank_followers": -2,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.02,
+        "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -11,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.45,
+        "roi_pct": -0.44,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -11,
-        "rank_followers": -15,
+        "rank_aum": -2,
+        "rank_followers": -7,
         "estimated_net_flow_usd": null
       }
     },
@@ -3710,11 +3811,231 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
+        "roi_pct": 0.15,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -4,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.28,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -3,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": null
+      },
+      "30d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 2.62,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 38,
+        "rank_followers": 39,
+        "estimated_net_flow_usd": null
+      }
+    },
+    "754310169626158857": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": -4.96,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -1,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": null
+      },
+      "7d": null,
+      "30d": null
+    },
+    "3EE04B241CA3CCD5": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.2,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 3,
+        "rank_followers": 6,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.28,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 2,
+        "rank_followers": 3,
+        "estimated_net_flow_usd": null
+      },
+      "30d": null
+    },
+    "D5D1725ABE3958B0": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.6,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -4,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.84,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -4,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": null
+      },
+      "30d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": -6.44,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 13,
+        "rank_followers": 13,
+        "estimated_net_flow_usd": null
+      }
+    },
+    "8DA0CE922AFACC77": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.64,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -7,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.84,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 2,
+        "rank_followers": 3,
+        "estimated_net_flow_usd": null
+      },
+      "30d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 4.72,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 29,
+        "rank_followers": 34,
+        "estimated_net_flow_usd": null
+      }
+    },
+    "7D34F0975D241797": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": -0.63,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -6,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": -0.23,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -9,
+        "rank_followers": -9,
+        "estimated_net_flow_usd": null
+      },
+      "30d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 1.06,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -1,
+        "rank_followers": -1,
+        "estimated_net_flow_usd": null
+      }
+    },
+    "772115527639994657": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.98,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -1,
+        "rank_followers": -6,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 1.6,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 1,
+        "rank_followers": 21,
+        "estimated_net_flow_usd": null
+      },
+      "30d": null
+    },
+    "36A47C886FB953EA": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 5,
-        "rank_followers": 5,
+        "rank_aum": -1,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.0,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -3,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": null
+      },
+      "30d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.0,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 19,
+        "rank_followers": 17,
+        "estimated_net_flow_usd": null
+      }
+    },
+    "247FE3434DA88B0D": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.11,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -4,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -3730,222 +4051,11 @@
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 2.68,
+        "roi_pct": 0.71,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 8,
-        "rank_followers": 7,
-        "estimated_net_flow_usd": null
-      }
-    },
-    "754310169626158857": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -4.77,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 3,
-        "estimated_net_flow_usd": null
-      },
-      "7d": null,
-      "30d": null
-    },
-    "3EE04B241CA3CCD5": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 3,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.15,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -5,
-        "estimated_net_flow_usd": null
-      },
-      "30d": null
-    },
-    "D5D1725ABE3958B0": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -0.11,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 4,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.69,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -5,
-        "rank_followers": -5,
-        "estimated_net_flow_usd": null
-      },
-      "30d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -1.76,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 6,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": null
-      }
-    },
-    "8DA0CE922AFACC77": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.17,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 0,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 2.03,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 6,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": null
-      },
-      "30d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 13.04,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 32,
-        "rank_followers": 34,
-        "estimated_net_flow_usd": null
-      }
-    },
-    "7D34F0975D241797": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.24,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 0,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.39,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": null
-      },
-      "30d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 1.84,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": null
-      }
-    },
-    "772115527639994657": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -0.07,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": null
-      },
-      "7d": null,
-      "30d": null
-    },
-    "36A47C886FB953EA": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 6,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -9,
-        "rank_followers": -10,
-        "estimated_net_flow_usd": null
-      },
-      "30d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 6,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": null
-      }
-    },
-    "247FE3434DA88B0D": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -0.01,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 5,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -0.03,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": null
-      },
-      "30d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.53,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 9,
-        "rank_followers": 8,
+        "rank_aum": 12,
+        "rank_followers": 12,
         "estimated_net_flow_usd": null
       }
     },
@@ -3953,31 +4063,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.06,
+        "roi_pct": 0.71,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 7,
-        "rank_followers": 6,
+        "rank_aum": -9,
+        "rank_followers": -7,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.87,
+        "roi_pct": -0.19,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -5,
+        "rank_aum": -7,
+        "rank_followers": -6,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 3.77,
+        "roi_pct": 5.48,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 2,
-        "rank_followers": 2,
+        "rank_aum": 0,
+        "rank_followers": 1,
         "estimated_net_flow_usd": null
       }
     },
@@ -3985,31 +4095,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.16,
+        "roi_pct": -0.64,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -13,
-        "rank_followers": -16,
+        "rank_aum": -7,
+        "rank_followers": -8,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 1.11,
+        "roi_pct": -0.49,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -18,
-        "rank_followers": -21,
+        "rank_aum": -23,
+        "rank_followers": -27,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 1.76,
+        "roi_pct": -0.82,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -9,
-        "rank_followers": -11,
+        "rank_aum": -5,
+        "rank_followers": -8,
         "estimated_net_flow_usd": null
       }
     },
@@ -4017,21 +4127,21 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.56,
+        "roi_pct": 0.88,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 3,
+        "rank_aum": -5,
+        "rank_followers": -6,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 4.85,
+        "roi_pct": 4.02,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -6,
-        "rank_followers": -6,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "30d": null
@@ -4040,31 +4150,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.17,
+        "roi_pct": -2.07,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": -1,
+        "rank_aum": 0,
+        "rank_followers": -11,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.22,
+        "roi_pct": -3.29,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -9,
-        "rank_followers": -5,
+        "rank_aum": -2,
+        "rank_followers": -15,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -16.21,
+        "roi_pct": -21.19,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": -1,
+        "rank_aum": 18,
+        "rank_followers": -9,
         "estimated_net_flow_usd": null
       }
     },
@@ -4072,31 +4182,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.09,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 4,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.39,
+        "roi_pct": 0.48,
         "aum_pct": null,
         "followers_pct": null,
         "rank_aum": -4,
         "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.58,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -3,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": null
+      },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -3.59,
+        "roi_pct": -4.02,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 30,
-        "rank_followers": 33,
+        "rank_aum": 40,
+        "rank_followers": 42,
         "estimated_net_flow_usd": null
       }
     },
@@ -4104,13 +4214,18 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.06,
+        "roi_pct": 9.25,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -12,
+        "rank_aum": 13,
+        "rank_followers": 16,
         "estimated_net_flow_usd": null
       },
+      "7d": null,
+      "30d": null
+    },
+    "800752846060082656": {
+      "1d": null,
       "7d": null,
       "30d": null
     },
@@ -4121,7 +4236,7 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -3,
+        "rank_aum": -1,
         "rank_followers": -2,
         "estimated_net_flow_usd": null
       },
@@ -4131,8 +4246,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -6,
-        "rank_followers": -7,
+        "rank_aum": -2,
+        "rank_followers": -3,
         "estimated_net_flow_usd": null
       },
       "30d": null
@@ -4144,8 +4259,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 4,
+        "rank_aum": -1,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -4154,8 +4269,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -9,
-        "rank_followers": -5,
+        "rank_aum": -3,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "30d": {
@@ -4164,72 +4279,40 @@
         "roi_pct": 0.04,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 7,
-        "rank_followers": 32,
+        "rank_aum": 20,
+        "rank_followers": 41,
         "estimated_net_flow_usd": null
-      }
-    },
-    "D503A7FA37549816": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -2.33,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": -1,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": -1240.6919,
-        "followers": -1.0,
-        "roi_pct": -3.5,
-        "aum_pct": -100.0,
-        "followers_pct": -100.0,
-        "rank_aum": -35,
-        "rank_followers": -22,
-        "estimated_net_flow_usd": -1197.2677
-      },
-      "30d": {
-        "aum_usd": -103.4672,
-        "followers": -1.0,
-        "roi_pct": 14.99,
-        "aum_pct": -100.0,
-        "followers_pct": -100.0,
-        "rank_aum": -9,
-        "rank_followers": -12,
-        "estimated_net_flow_usd": -118.9769
       }
     },
     "764043965032509720": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 1.39,
+        "roi_pct": -6.23,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 4,
+        "rank_aum": -1,
+        "rank_followers": -7,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -7.15,
+        "roi_pct": -13.61,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -9,
-        "rank_followers": -5,
+        "rank_aum": -3,
+        "rank_followers": -6,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -25.91,
+        "roi_pct": -31.98,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 2,
-        "rank_followers": -5,
+        "rank_aum": 17,
+        "rank_followers": -2,
         "estimated_net_flow_usd": null
       }
     },
@@ -4237,11 +4320,11 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.58,
+        "roi_pct": 5.14,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 2,
+        "rank_aum": -2,
+        "rank_followers": -4,
         "estimated_net_flow_usd": null
       },
       "7d": null,
@@ -4251,68 +4334,54 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 12.75,
+        "roi_pct": 91.56,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": 0,
+        "rank_aum": -7,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 25.68,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": null
-      },
-      "30d": null
-    },
-    "EA36E1029E570D36": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -1.64,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 2,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": null
-      },
-      "7d": null,
-      "30d": null
-    },
-    "869309567220652934": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 1.87,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 2,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 4.1,
+        "roi_pct": 111.02,
         "aum_pct": null,
         "followers_pct": null,
         "rank_aum": -10,
         "rank_followers": -9,
         "estimated_net_flow_usd": null
       },
+      "30d": null
+    },
+    "869309567220652934": {
+      "1d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": -2.24,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": 0,
+        "rank_followers": -2,
+        "estimated_net_flow_usd": null
+      },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.85,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -2,
+        "rank_followers": -4,
+        "estimated_net_flow_usd": null
+      },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -14.3,
+        "roi_pct": -18.68,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 1,
-        "rank_followers": -8,
+        "rank_aum": 14,
+        "rank_followers": -22,
         "estimated_net_flow_usd": null
       }
     },
@@ -4320,31 +4389,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.01,
+        "roi_pct": -0.24,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 2,
+        "rank_aum": -1,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.08,
+        "roi_pct": -0.35,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -9,
-        "rank_followers": -7,
+        "rank_aum": -2,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 1.14,
+        "roi_pct": 0.46,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 8,
+        "rank_aum": 17,
+        "rank_followers": 14,
         "estimated_net_flow_usd": null
       }
     },
@@ -4352,20 +4421,20 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.55,
+        "roi_pct": 2.34,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 2,
-        "rank_followers": 2,
+        "rank_aum": -2,
+        "rank_followers": -3,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 1.33,
+        "roi_pct": 2.29,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -5,
+        "rank_aum": -4,
         "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
@@ -4375,91 +4444,31 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -1.0,
+        "roi_pct": -2.76,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 2,
+        "rank_aum": -5,
+        "rank_followers": -5,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 7.15,
+        "roi_pct": 3.25,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -3,
-        "estimated_net_flow_usd": null
-      },
-      "30d": null
-    },
-    "F2C0D574186E728F": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 4,
-        "estimated_net_flow_usd": null
-      },
-      "7d": null,
-      "30d": null
-    },
-    "1E2F86968B5301B3": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 1.91,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 2,
-        "rank_followers": 1,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": -4.21,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -3,
-        "rank_followers": -4,
-        "estimated_net_flow_usd": null
-      },
-      "30d": null
-    },
-    "A72B4B9C78845C00": {
-      "1d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 5,
-        "estimated_net_flow_usd": null
-      },
-      "7d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 0.0,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -11,
+        "rank_aum": -2,
+        "rank_followers": -1,
         "estimated_net_flow_usd": null
       },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.0,
+        "roi_pct": -20.58,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 3,
+        "rank_aum": 9,
+        "rank_followers": 9,
         "estimated_net_flow_usd": null
       }
     },
@@ -4470,8 +4479,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 5,
-        "rank_followers": 7,
+        "rank_aum": -1,
+        "rank_followers": -2,
         "estimated_net_flow_usd": null
       },
       "7d": {
@@ -4480,8 +4489,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -10,
-        "rank_followers": -9,
+        "rank_aum": -3,
+        "rank_followers": -3,
         "estimated_net_flow_usd": null
       },
       "30d": {
@@ -4490,8 +4499,8 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 6,
+        "rank_aum": 16,
+        "rank_followers": 18,
         "estimated_net_flow_usd": null
       }
     },
@@ -4502,19 +4511,28 @@
         "roi_pct": 0.0,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 3,
-        "rank_followers": 4,
+        "rank_aum": -2,
+        "rank_followers": -3,
         "estimated_net_flow_usd": null
       },
-      "7d": null,
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 6.89,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -4,
+        "rank_followers": -5,
+        "estimated_net_flow_usd": null
+      },
       "30d": {
         "aum_usd": 0.0,
         "followers": 0.0,
         "roi_pct": -2.11,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 13,
-        "rank_followers": 12,
+        "rank_aum": 25,
+        "rank_followers": 23,
         "estimated_net_flow_usd": null
       }
     },
@@ -4522,45 +4540,50 @@
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -0.74,
+        "roi_pct": -2.99,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 4,
-        "rank_followers": 4,
+        "rank_aum": -5,
+        "rank_followers": -7,
         "estimated_net_flow_usd": null
       },
       "7d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": -2.54,
+        "roi_pct": -5.47,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": -9,
-        "rank_followers": -10,
+        "rank_aum": -10,
+        "rank_followers": -13,
         "estimated_net_flow_usd": null
       },
-      "30d": {
-        "aum_usd": 0.0,
-        "followers": 0.0,
-        "roi_pct": 1.61,
-        "aum_pct": null,
-        "followers_pct": null,
-        "rank_aum": 38,
-        "rank_followers": 42,
-        "estimated_net_flow_usd": null
-      }
+      "30d": null
     },
     "D056E7354ACC3B93": {
       "1d": {
         "aum_usd": 0.0,
         "followers": 0.0,
-        "roi_pct": 0.01,
+        "roi_pct": -0.55,
         "aum_pct": null,
         "followers_pct": null,
-        "rank_aum": 2,
-        "rank_followers": 1,
+        "rank_aum": -8,
+        "rank_followers": -7,
         "estimated_net_flow_usd": null
       },
+      "7d": {
+        "aum_usd": 0.0,
+        "followers": 0.0,
+        "roi_pct": 0.19,
+        "aum_pct": null,
+        "followers_pct": null,
+        "rank_aum": -9,
+        "rank_followers": -9,
+        "estimated_net_flow_usd": null
+      },
+      "30d": null
+    },
+    "C2FDE8C36A75DA67": {
+      "1d": null,
       "7d": null,
       "30d": null
     }
